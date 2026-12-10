@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Play, Pause, ChevronLeft, ChevronRight, Clock, User, ArrowUpRight } from 'lucide-react';
+import { Play, Pause, ChevronLeft, ChevronRight, ArrowRight } from 'lucide-react';
 import { NewsItem } from '@/types/content';
 
 interface NewsCarouselProps {
@@ -15,6 +15,7 @@ export const NewsCarousel: React.FC<NewsCarouselProps> = ({
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isPlaying, setIsPlaying] = useState(true);
   const [isHovered, setIsHovered] = useState(false);
+  const [failedImages, setFailedImages] = useState<Record<string, boolean>>({});
   const touchStartX = useRef<number | null>(null);
 
   // High-performance progress tracking without React re-renders
@@ -98,6 +99,7 @@ export const NewsCarousel: React.FC<NewsCarouselProps> = ({
   }
 
   const current = newsItems[currentIndex];
+  const hasCoverImage = Boolean(current.coverImage) && !failedImages[current.slug];
 
   const formatPublishDate = (dateString: string) => {
     try {
@@ -146,7 +148,7 @@ export const NewsCarousel: React.FC<NewsCarouselProps> = ({
   return (
     <div
       data-ui="news-carousel"
-      className="relative w-full max-w-5xl mx-auto rounded-2xl bg-[#0e1014] dark:bg-[#111317] border border-[#222631] overflow-hidden select-none"
+      className="relative flex-1 min-h-[300px] rounded-[28px] bg-[#111318] text-white overflow-hidden flex flex-col justify-between p-7 select-none border border-transparent dark:border-[#252832]"
       onMouseEnter={() => setIsHovered(true)}
       onMouseLeave={() => setIsHovered(false)}
       onTouchStart={handleTouchStart}
@@ -154,164 +156,151 @@ export const NewsCarousel: React.FC<NewsCarouselProps> = ({
       aria-roledescription="carousel"
       aria-label="Daily AI News Carousel"
     >
-      {/* 1. Image Banner Area */}
-      <div className="relative aspect-[16/9] sm:aspect-[21/9] w-full overflow-hidden bg-[#090a0d]">
-        <Link
-          to={`/news/${current.slug}`}
-          className="block w-full h-full group"
-          aria-label={`Read full story: ${current.title}`}
-        >
+      {/* Subtle blended cover image backdrop behind strong #111318 scrim */}
+      {hasCoverImage && (
+        <>
           <img
             src={current.coverImage}
-            alt={current.title}
-            className="w-full h-full object-cover transform group-hover:scale-102 transition-transform duration-700 ease-out"
+            alt=""
+            aria-hidden="true"
             loading="eager"
+            onError={() =>
+              setFailedImages((prev) => ({ ...prev, [current.slug]: true }))
+            }
+            className="absolute inset-0 w-full h-full object-cover opacity-[0.09] blur-[1px] pointer-events-none"
           />
-        </Link>
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 bg-gradient-to-t from-[#111318] via-[#111318]/90 to-[#111318]/75 pointer-events-none"
+          />
+        </>
+      )}
 
-        {/* Category Pill Tag (top-left) */}
-        <div className="absolute top-4 left-4 z-10">
-          <span className="inline-flex items-center px-3 py-1 rounded bg-[#000000] text-[#fbbf24] border border-white/10 text-xs font-semibold">
-            {current.category}
-          </span>
-        </div>
+      {/* Iconic Signal Blue ring motif in top-right */}
+      <div
+        aria-hidden="true"
+        className="absolute -right-[60px] -top-[60px] w-[280px] h-[280px] rounded-full border-[40px] border-[#2B59FF] opacity-90 pointer-events-none"
+      />
 
-        {/* Carousel Prev / Next Chevron Arrows */}
+      {/* Top Row: Badge + Compact Controls */}
+      <div className="relative z-10 flex items-center justify-between gap-3 mb-6">
+        <span className="inline-flex items-center bg-white text-[#111318] h-7 px-3 rounded-full text-[13px] font-semibold">
+          Today&apos;s AI News
+        </span>
+
         {total > 1 && (
-          <div className="absolute inset-y-0 inset-x-3 flex items-center justify-between pointer-events-none z-10 opacity-0 group-hover:opacity-100 sm:opacity-75 transition-opacity">
+          <div className="flex items-center gap-1.5">
             <button
               type="button"
-              onClick={(e) => {
-                e.preventDefault();
-                prevSlide();
-              }}
-              className="p-2 rounded-full bg-[#111215] hover:bg-[#1a1e27] text-white pointer-events-auto transition-transform active:scale-95"
+              onClick={prevSlide}
+              className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white inline-flex items-center justify-center transition-colors"
               aria-label="Previous news slide"
             >
-              <ChevronLeft className="w-5 h-5" />
+              <ChevronLeft className="w-4 h-4" aria-hidden="true" />
             </button>
             <button
               type="button"
-              onClick={(e) => {
-                e.preventDefault();
-                nextSlide();
-              }}
-              className="p-2 rounded-full bg-[#111215] hover:bg-[#1a1e27] text-white pointer-events-auto transition-transform active:scale-95"
+              onClick={() => setIsPlaying((prev) => !prev)}
+              className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white inline-flex items-center justify-center transition-colors"
+              aria-label={isPlaying ? 'Pause auto-slide' : 'Resume auto-slide'}
+              title={isPlaying ? 'Pause auto-play' : 'Resume auto-play'}
+            >
+              {isPlaying ? (
+                <Pause className="w-3.5 h-3.5 fill-current" aria-hidden="true" />
+              ) : (
+                <Play className="w-3.5 h-3.5 fill-current ml-0.5" aria-hidden="true" />
+              )}
+            </button>
+            <button
+              type="button"
+              onClick={nextSlide}
+              className="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 text-white inline-flex items-center justify-center transition-colors"
               aria-label="Next news slide"
             >
-              <ChevronRight className="w-5 h-5" />
+              <ChevronRight className="w-4 h-4" aria-hidden="true" />
             </button>
           </div>
         )}
       </div>
 
-      {/* 2. Headline & Meta Description Section */}
-      <div className="p-5 sm:p-7 space-y-4">
-        {/* Title */}
-        <h2 className="text-xl sm:text-2xl md:text-3xl font-extrabold text-[#f4f4f5] leading-snug tracking-tight">
+      {/* Bottom Content */}
+      <div className="relative z-10">
+        <div className="flex items-center gap-3 mb-2">
+          {hasCoverImage && (
+            <Link
+              to={`/news/${current.slug}`}
+              aria-label={`Preview for ${current.title}`}
+              className="w-11 h-7 rounded-[8px] overflow-hidden border border-white/20 bg-[#181B22] flex-shrink-0 hidden sm:block"
+            >
+              <img
+                src={current.coverImage}
+                alt={current.title}
+                className="w-full h-full object-cover"
+              />
+            </Link>
+          )}
+          <p className="text-[13px] text-[#A3A6AF] truncate">
+            {current.category} · {current.readingTime} · {formatPublishDate(current.publishedAt)}
+          </p>
+        </div>
+
+        <h2 className="text-2xl sm:text-[27px] font-semibold leading-[1.2] tracking-[-0.02em] text-white mb-4 line-clamp-3">
           <Link
             to={`/news/${current.slug}`}
-            className="hover:text-[#3b82f6] dark:hover:text-[#60a5fa] transition-colors line-clamp-2"
+            className="hover:text-[#9DB7FF] transition-colors"
           >
             {current.title}
           </Link>
         </h2>
 
-        {/* Short Summary Teaser */}
-        <p className="text-sm sm:text-base text-[#9ca3af] leading-relaxed line-clamp-2">
-          {current.summary}
-        </p>
-
-        {/* Timestamp & Author Meta line */}
-        <div className="flex flex-wrap items-center gap-y-1 gap-x-3 text-xs sm:text-sm text-[#888d99] dark:text-[#787f90]">
-          <span className="flex items-center">
-            <Clock className="w-3.5 h-3.5 mr-1 text-[#fbbf24]" />
-            {formatPublishDate(current.publishedAt)}
-          </span>
-          <span>•</span>
-          <span className="flex items-center">
-            <User className="w-3.5 h-3.5 mr-1" />
-            By {current.author}
-          </span>
-          {current.readingTime && (
-            <>
-              <span>•</span>
-              <span>{current.readingTime}</span>
-            </>
-          )}
-          {current.source && (
-            <>
-              <span>•</span>
-              <span className="text-[#3b82f6] font-medium inline-flex items-center">
-                <span>{current.source.name}</span>
-                <ArrowUpRight className="w-3 h-3 ml-0.5" />
-              </span>
-            </>
-          )}
-        </div>
-
-        {/* 3. Bottom Indicator Bar: Pagination Dots + Pause/Play Button */}
-        <div className="pt-2 flex items-center justify-between">
-          {/* Pagination Dots with Active Progress Bar Indicator */}
-          <div
-            className="flex items-center space-x-2"
-            role="tablist"
-            aria-label="News slide selection"
+        <div className="flex items-center justify-between gap-3 flex-wrap">
+          <Link
+            to={`/news/${current.slug}`}
+            className="inline-flex items-center gap-2.5 h-[44px] pl-[18px] pr-2 rounded-full bg-white text-[#111318] font-semibold text-sm hover:bg-[#F4F5F8] transition-colors"
           >
-            {newsItems.map((_, idx) => {
-              const isActive = idx === currentIndex;
-              return (
-                <button
-                  key={idx}
-                  type="button"
-                  onClick={() => goToSlide(idx)}
-                  role="tab"
-                  aria-selected={isActive}
-                  aria-label={`Go to news article ${idx + 1} of ${total}`}
-                  className={`h-2 rounded-full transition-colors duration-300 relative ${
-                    isActive
-                      ? 'w-8 sm:w-10 bg-[#252934] overflow-hidden'
-                      : 'w-2 bg-[#333947] hover:bg-[#4b5563]'
-                  }`}
-                >
-                  {isActive && (
-                    <div
-                      ref={progressFillRef}
-                      className="absolute inset-y-0 left-0 bg-[#f59e0b] rounded-full"
-                      style={{ width: total <= 1 ? '100%' : '0%' }}
-                    />
-                  )}
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Right Action: Pause / Play toggle and Full Story Link */}
-          <div className="flex items-center space-x-3">
-            {total > 1 && (
-              <button
-                type="button"
-                onClick={() => setIsPlaying(!isPlaying)}
-                className="p-1.5 rounded-md text-[#9ca3af] hover:text-white hover:bg-[#1a1e27] transition-colors"
-                aria-label={isPlaying ? 'Pause auto-slide' : 'Resume auto-slide'}
-                title={isPlaying ? 'Pause auto-play' : 'Resume auto-play'}
-              >
-                {isPlaying ? (
-                  <Pause className="w-4 h-4 fill-current text-[#fbbf24]" />
-                ) : (
-                  <Play className="w-4 h-4 fill-current text-[#9ca3af]" />
-                )}
-              </button>
-            )}
-
-            <Link
-              to={`/news/${current.slug}`}
-              className="text-xs sm:text-sm font-semibold text-[#3b82f6] hover:text-[#60a5fa] hover:underline inline-flex items-center"
+            <span>Read the breakdown</span>
+            <span
+              aria-hidden="true"
+              className="w-[30px] h-[30px] rounded-full bg-[#2B59FF] text-white grid place-items-center flex-shrink-0"
             >
-              <span>Read Full Story</span>
-              <ArrowUpRight className="w-3.5 h-3.5 ml-1" />
-            </Link>
-          </div>
+              <ArrowRight className="w-4 h-4" />
+            </span>
+          </Link>
+
+          {total > 1 && (
+            <div
+              className="flex items-center gap-1.5"
+              role="tablist"
+              aria-label="News slide selection"
+            >
+              {newsItems.map((item, idx) => {
+                const isActive = idx === currentIndex;
+                return (
+                  <button
+                    key={item.id || idx}
+                    type="button"
+                    onClick={() => goToSlide(idx)}
+                    role="tab"
+                    aria-selected={isActive}
+                    aria-label={`Go to news article ${idx + 1} of ${total}`}
+                    className={`h-2 rounded-full transition-colors duration-300 relative ${
+                      isActive
+                        ? 'w-8 bg-white/20 overflow-hidden'
+                        : 'w-2 bg-white/30 hover:bg-white/50'
+                    }`}
+                  >
+                    {isActive && (
+                      <div
+                        ref={progressFillRef}
+                        className="absolute inset-y-0 left-0 bg-[#9DB7FF] rounded-full"
+                        style={{ width: total <= 1 ? '100%' : '0%' }}
+                      />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
       </div>
     </div>

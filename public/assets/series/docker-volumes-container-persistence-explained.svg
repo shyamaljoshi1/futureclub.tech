@@ -1,0 +1,220 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="dangerGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7f1d1d" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#450a0a" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="vaultGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" stop-opacity="0.72"/>
+      <stop offset="100%" stop-color="#022c22" stop-opacity="0.90"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="220" cy="180" r="270" fill="#2B59FF" opacity="0.13" filter="blur(85px)"/>
+  <circle cx="940" cy="190" r="240" fill="#ef4444" opacity="0.09" filter="blur(80px)"/>
+  <circle cx="930" cy="460" r="280" fill="#10b981" opacity="0.10" filter="blur(85px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 55)">
+    <!-- Series Badge -->
+    <g transform="translate(0, 0)">
+      <rect width="295" height="32" rx="16" fill="#13192B" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="16" cy="16" r="4.5" fill="#f87171"/>
+      <text x="28" y="21" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 5</text>
+    </g>
+
+    <!-- Hinglish Hook Headline -->
+    <text x="0" y="84" font-family="system-ui, sans-serif" font-size="37" font-weight="900" fill="#E6ECFF" letter-spacing="-0.5">
+      "247 Orders The,
+    </text>
+    <text x="0" y="128" font-family="system-ui, sans-serif" font-size="37" font-weight="900" fill="#f87171" letter-spacing="-0.5">
+      Restart Pe Zero!"
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="168" font-family="system-ui, sans-serif" font-size="18.5" font-weight="700" fill="#9DB7FF">
+      Container Restart Hua, Saara Data Gaya
+    </text>
+
+    <!-- Problem Solved Box -->
+    <g transform="translate(0, 196)">
+      <rect width="475" height="72" rx="8" fill="#450a0a" fill-opacity="0.55" stroke="#ef4444" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="18" y="25" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#fca5a5" letter-spacing="1">PROBLEM #5 SOLVED: HOTEL ROOM DATA LOSS</text>
+      <text x="18" y="48" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#E6ECFF">
+        Container ek kiraye ka kamra hai — checkout pe saara data saaf!
+      </text>
+    </g>
+
+    <!-- 3 Golden Rules -->
+    <g transform="translate(0, 294)">
+      <g transform="translate(0, 0)">
+        <rect width="24" height="24" rx="12" fill="#13192B" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Hotel Room Rule: <tspan font-weight="500" fill="#94a3b8">RAM &amp; writable layer wipe on restart/rm</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 38)">
+        <rect width="24" height="24" rx="12" fill="#13192B" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Pakka Register: <tspan font-weight="500" fill="#94a3b8">Store orders in PostgreSQL, not app memory</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 76)">
+        <rect width="24" height="24" rx="12" fill="#13192B" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Reception Locker: <tspan font-weight="500" fill="#94a3b8">Named Volume + never expose port 5432</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- CLI Command Pill -->
+    <g transform="translate(0, 420)">
+      <rect width="475" height="44" rx="8" fill="#0B0D12" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="16" cy="22" r="4" fill="#ef4444"/>
+      <circle cx="28" cy="22" r="4" fill="#f59e0b"/>
+      <circle cx="40" cy="22" r="4" fill="#10b981"/>
+      <text x="54" y="26" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#9DB7FF">
+        docker run -v bhukkad_pgdata:/var/lib/postgresql/data
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <g transform="translate(0, 510)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748b">
+        @thefutureguyy.ai • Comment "VOLUME" • BhukkadBites Series
+      </text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: Visual Architecture Diagram -->
+  <g transform="translate(585, 45)">
+    <rect width="555" height="585" rx="14" fill="#0D1119" stroke="#1e293b" stroke-width="1.5"/>
+    <text x="24" y="32" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1">
+      HOTEL KA ROOM VS RECEPTION LOCKER (DOCKER VOLUME)
+    </text>
+
+    <!-- PANEL 1: HOTEL ROOM (EPHEMERAL TRAP) -->
+    <g transform="translate(24, 50)">
+      <rect width="507" height="136" rx="10" fill="url(#dangerGrad)" stroke="#ef4444" stroke-width="1.3"/>
+      <rect x="14" y="12" width="154" height="22" rx="4" fill="#450a0a" stroke="#f87171" stroke-width="0.8"/>
+      <text x="91" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#fca5a5">HOTEL ROOM (TRAP)</text>
+      <text x="180" y="27" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#ffffff">
+        In-Memory Array / No Volume
+      </text>
+
+      <g transform="translate(14, 44)">
+        <rect width="146" height="76" rx="6" fill="#0B0D12" stroke="#334155" stroke-width="1"/>
+        <text x="12" y="21" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#9DB7FF">orders = [...]</text>
+        <text x="12" y="41" font-family="system-ui, sans-serif" font-size="10.5" fill="#e2e8f0">Testing writes:</text>
+        <text x="12" y="59" font-family="ui-monospace, monospace" font-size="11" font-weight="bold" fill="#34d399">247 Orders</text>
+      </g>
+
+      <text x="174" y="86" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#f87171">→</text>
+
+      <g transform="translate(188, 44)">
+        <rect width="136" height="76" rx="6" fill="#0B0D12" stroke="#ef4444" stroke-width="1"/>
+        <text x="68" y="24" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#fca5a5">docker restart</text>
+        <text x="68" y="42" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#ef4444">or docker rm</text>
+        <text x="68" y="61" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#94a3b8">Checkout clears room</text>
+      </g>
+
+      <text x="338" y="86" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="bold" fill="#f87171">→</text>
+
+      <g transform="translate(352, 44)">
+        <rect width="141" height="76" rx="6" fill="#1f0909" stroke="#ef4444" stroke-width="1.2"/>
+        <text x="70" y="24" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#f87171">FRESH CONTAINER</text>
+        <text x="70" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" font-weight="900" fill="#ef4444">0 ORDERS!</text>
+        <text x="70" y="65" text-anchor="middle" font-family="system-ui, sans-serif" font-size="9.5" fill="#fca5a5">RAM &amp; layer wiped</text>
+      </g>
+    </g>
+
+    <!-- PANEL 2: RECEPTION LOCKER (POSTGRES + NAMED VOLUME) -->
+    <g transform="translate(24, 200)">
+      <rect width="507" height="236" rx="10" fill="url(#vaultGrad)" stroke="#10b981" stroke-width="1.3"/>
+      <rect x="14" y="12" width="166" height="22" rx="4" fill="#022c22" stroke="#34d399" stroke-width="0.8"/>
+      <text x="97" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#6ee7b7">RECEPTION LOCKER</text>
+      <text x="192" y="27" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#ffffff">
+        PostgreSQL + Persistent Named Volume
+      </text>
+
+      <!-- Old container -> New container -->
+      <g transform="translate(14, 46)">
+        <rect width="218" height="76" rx="6" fill="#0B0D12" stroke="#475569" stroke-width="1" stroke-dasharray="4,3"/>
+        <text x="12" y="21" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#94a3b8">postgres:16-alpine (v1)</text>
+        <text x="12" y="40" font-family="ui-monospace, monospace" font-size="10" fill="#34d399">INSERT 247 orders;</text>
+        <text x="12" y="58" font-family="ui-monospace, monospace" font-size="9.5" fill="#fca5a5">Deleted via docker rm -f</text>
+      </g>
+
+      <text x="253" y="88" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="bold" fill="#9DB7FF">→</text>
+
+      <g transform="translate(274, 46)">
+        <rect width="219" height="76" rx="6" fill="#0B0D12" stroke="#2B59FF" stroke-width="1.4"/>
+        <text x="12" y="21" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#9DB7FF">postgres:16-alpine (v2)</text>
+        <text x="12" y="40" font-family="ui-monospace, monospace" font-size="10" fill="#34d399">SELECT COUNT(*) FROM orders;</text>
+        <text x="12" y="58" font-family="ui-monospace, monospace" font-size="10" font-weight="bold" fill="#E6ECFF">Result: 247 rows intact!</text>
+      </g>
+
+      <!-- Mount Connector Lines -->
+      <line x1="123" y1="122" x2="123" y2="148" stroke="#34d399" stroke-width="2" stroke-dasharray="3,2"/>
+      <line x1="383" y1="122" x2="383" y2="148" stroke="#34d399" stroke-width="2"/>
+
+      <!-- Locked Vault Box -->
+      <g transform="translate(14, 148)">
+        <rect width="479" height="74" rx="8" fill="#07120E" stroke="#34d399" stroke-width="1.5"/>
+        <circle cx="20" cy="22" r="5" fill="#10b981"/>
+        <text x="34" y="26" font-family="ui-monospace, monospace" font-size="11" font-weight="bold" fill="#6ee7b7">
+          VOLUME: bhukkad_pgdata → /var/lib/postgresql/data
+        </text>
+        <text x="20" y="46" font-family="ui-monospace, monospace" font-size="10" fill="#a7f3d0">
+          Host Disk: /var/lib/docker/volumes/bhukkad_pgdata/_data
+        </text>
+        <text x="20" y="63" font-family="system-ui, sans-serif" font-size="9.5" fill="#94a3b8">
+          Survives docker stop, docker rm, &amp; upgrades • Outside OverlayFS writable layer
+        </text>
+      </g>
+    </g>
+
+    <!-- PANEL 3: PRODUCTION GUARDRAILS -->
+    <g transform="translate(24, 452)">
+      <text x="0" y="10" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="0.8">
+        PRODUCTION PERSISTENCE &amp; SECURITY GUARDRAILS
+      </text>
+
+      <!-- Card 1: Survival Test -->
+      <g transform="translate(0, 22)">
+        <rect width="247" height="92" rx="8" fill="#111827" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="14" y="22" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF">Named Volume Proof</text>
+        <text x="14" y="42" font-family="ui-monospace, monospace" font-size="9.5" fill="#34d399">$ docker volume create bhukkad_pgdata</text>
+        <text x="14" y="59" font-family="system-ui, monospace" font-size="9.5" fill="#cbd5e1">• Survives container delete (rm)</text>
+        <text x="14" y="75" font-family="system-ui, monospace" font-size="9.5" fill="#cbd5e1">• Removed only via volume rm</text>
+      </g>
+
+      <!-- Card 2: Never Expose 5432 -->
+      <g transform="translate(260, 22)">
+        <rect width="247" height="92" rx="8" fill="#1b0d12" stroke="#ef4444" stroke-width="1.2"/>
+        <text x="14" y="22" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#f87171">NEVER Expose Port 5432</text>
+        <text x="14" y="42" font-family="ui-monospace, monospace" font-size="9.5" fill="#fca5a5">BAD:  -p 0.0.0.0:5432:5432</text>
+        <text x="14" y="59" font-family="ui-monospace, monospace" font-size="9.5" fill="#34d399">GOOD: Private Docker Network</text>
+        <text x="14" y="75" font-family="system-ui, sans-serif" font-size="9.5" fill="#cbd5e1">Only backend API talks to Postgres</text>
+      </g>
+    </g>
+  </g>
+</svg>

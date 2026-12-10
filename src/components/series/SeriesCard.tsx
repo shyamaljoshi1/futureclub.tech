@@ -1,7 +1,8 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { PlayCircle, Clock, ArrowRight, Instagram } from 'lucide-react';
 import type { SeriesPost } from '@/types/content';
+import { formatReadableDate } from '@/lib/design';
 
 interface SeriesCardProps {
   post: SeriesPost;
@@ -9,73 +10,92 @@ interface SeriesCardProps {
 }
 
 export const SeriesCard: React.FC<SeriesCardProps> = ({ post }) => {
+  const [imageError, setImageError] = useState(false);
+  const postUrl = `/series/${post.seriesSlug}/${post.slug}`;
+  const thumbnail = post.coverImage || post.reelThumbnail;
+
   return (
     <article
       data-ui="series-card"
-      className="group flex flex-col justify-between rounded-lg bg-[#ffffff] dark:bg-[#141619] overflow-hidden transition-transform duration-200 hover:-translate-y-0.5 border border-[#e5e7eb]/60 dark:border-[#22252c]"
+      className="group fc-lift bg-white dark:bg-[#111318] rounded-[24px] p-2.5 flex flex-col justify-between h-full"
     >
-      <div>
-        {/* Thumbnail Container */}
+      <div className="flex flex-col flex-1">
+        {/* Top Visual Thumbnail Box */}
         <Link
-          to={`/series/${post.seriesSlug}/${post.slug}`}
-          className="relative block aspect-[16/9] w-full overflow-hidden bg-[#0d0f12]"
+          to={postUrl}
+          className="relative block aspect-[16/9] w-full rounded-[16px] overflow-hidden bg-[#111318]"
         >
-          <img
-            src={post.coverImage || post.reelThumbnail}
-            alt={post.title}
-            loading="lazy"
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-          />
+          {thumbnail && !imageError ? (
+            <img
+              src={thumbnail}
+              alt={post.title}
+              loading="lazy"
+              onError={() => setImageError(true)}
+              className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            />
+          ) : (
+            <div className="w-full h-full flex items-center justify-center px-4 text-center text-white font-semibold text-sm">
+              {post.seriesTitle} · Ep {post.episodeNumber}
+            </div>
+          )}
 
-          {/* Top Left Badge: Series Name & Episode */}
-          <div className="absolute top-2.5 left-2.5 flex items-center space-x-1.5 px-2.5 py-1 rounded bg-black/90 text-white text-[11px] font-semibold border border-white/10">
-            <span className="w-2 h-2 rounded-full bg-[#f43f5e]"></span>
-            <span>{post.seriesTitle}</span>
-            <span className="text-[#a1a1aa]">•</span>
-            <span className="text-[#f43f5e]">Ep {post.episodeNumber}</span>
+          {/* Top-left Signal Blue Pill */}
+          <div className="absolute top-2.5 left-2.5 inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#2B59FF] text-white text-[11.5px] font-semibold max-w-[calc(100%-6.5rem)]">
+            <PlayCircle className="w-3.5 h-3.5 flex-shrink-0" aria-hidden="true" />
+            <span className="truncate">
+              {post.seriesTitle} · Ep {post.episodeNumber}
+            </span>
           </div>
 
-          {/* Top Right Read Time */}
-          <div className="absolute top-2.5 right-2.5 flex items-center space-x-1 px-2 py-0.5 rounded bg-black/80 text-white text-[11px]">
-            <Clock className="w-3 h-3 text-[#60a5fa]" />
+          {/* Top-right Dark Pill */}
+          <div className="absolute top-2.5 right-2.5 inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-[#111318]/90 text-white text-[11.5px] font-medium">
+            <Clock className="w-3 h-3 text-[#9DB7FF]" aria-hidden="true" />
             <span>{post.readTime}</span>
           </div>
         </Link>
 
         {/* Card Body */}
-        <div className="p-5 space-y-2.5">
-          <div className="flex items-center justify-between text-xs text-[#888d99] dark:text-[#636773]">
-            <span className="font-semibold text-[#1e3a8a] dark:text-[#60a5fa] text-[11px]">
+        <div className="px-2 pt-3.5 pb-2 space-y-2 flex-1">
+          <div className="flex items-center justify-between gap-2 text-[12px]">
+            <span className="font-semibold text-[#2B59FF] dark:text-[#9DB7FF] truncate">
               {post.category}
             </span>
-            <span>{post.publishedAt}</span>
+            <span className="text-[#8A8E98] dark:text-[#7C808A] flex-shrink-0">
+              {formatReadableDate(post.publishedAt)}
+            </span>
           </div>
 
-          <h3 className="text-lg font-bold text-[#111215] dark:text-[#f4f4f5] group-hover:text-[#1e3a8a] dark:group-hover:text-[#60a5fa] transition-colors leading-snug">
-            <Link to={`/series/${post.seriesSlug}/${post.slug}`}>
-              {post.title}
-            </Link>
+          <h3 className="text-[17px] font-semibold leading-[1.3] tracking-[-0.02em] text-[#111318] dark:text-[#F4F5F8] group-hover:text-[#2B59FF] dark:group-hover:text-[#9DB7FF] transition-colors">
+            <Link to={postUrl}>{post.title}</Link>
           </h3>
 
-          <p className="text-xs sm:text-sm text-[#5e626d] dark:text-[#8e93a0] line-clamp-2 leading-relaxed">
+          <p className="line-clamp-2 text-[14px] text-[#62666F] dark:text-[#A3A6AF] leading-relaxed">
             {post.description}
           </p>
         </div>
       </div>
 
-      {/* Footer bar */}
-      <div data-ui="series-card-footer" className="px-5 pb-5 pt-3 flex items-center justify-between text-xs">
-        <span className="text-[#5e626d] dark:text-[#8e93a0] inline-flex items-center">
-          <Instagram className="w-3.5 h-3.5 mr-1 text-[#ec4899]" />
+      {/* Footer */}
+      <div
+        data-ui="series-card-footer"
+        className="px-2 pt-2 pb-1 flex items-center justify-between text-[13.5px] font-semibold"
+      >
+        <span className="text-[#62666F] dark:text-[#A3A6AF] font-medium inline-flex items-center gap-1.5 text-[12.5px]">
+          <Instagram className="w-3.5 h-3.5 text-[#8A8E98] dark:text-[#7C808A]" aria-hidden="true" />
           <span>Reel + Blog</span>
         </span>
 
         <Link
-          to={`/series/${post.seriesSlug}/${post.slug}`}
-          className="font-semibold text-[#111215] dark:text-[#f4f4f5] inline-flex items-center group-hover:translate-x-1 transition-transform"
+          to={postUrl}
+          className="inline-flex items-center gap-2 text-[#111318] dark:text-[#F4F5F8] group-hover:text-[#2B59FF] dark:group-hover:text-[#9DB7FF] transition-colors"
         >
           <span>Watch &amp; Read</span>
-          <ArrowRight className="w-3.5 h-3.5 ml-1 text-[#888d99] dark:text-[#636773]" />
+          <span
+            aria-hidden="true"
+            className="w-7 h-7 rounded-full bg-[#F4F5F8] dark:bg-[#181B22] group-hover:bg-[#2B59FF] group-hover:text-white flex items-center justify-center transition-colors"
+          >
+            <ArrowRight className="w-3.5 h-3.5" />
+          </span>
         </Link>
       </div>
     </article>

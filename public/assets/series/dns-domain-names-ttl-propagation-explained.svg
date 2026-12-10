@@ -1,0 +1,217 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradEp8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="signalBlueEp8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B59FF"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="resolverCardEp8" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13224A"/>
+      <stop offset="100%" stop-color="#0D1630"/>
+    </linearGradient>
+    <pattern id="gridEp8" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background &amp; Subtle Grid -->
+  <rect width="1200" height="675" fill="url(#bgGradEp8)"/>
+  <rect width="1200" height="675" fill="url(#gridEp8)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="210" cy="180" r="270" fill="#2B59FF" opacity="0.14" filter="blur(85px)"/>
+  <circle cx="940" cy="340" r="290" fill="#2B59FF" opacity="0.11" filter="blur(90px)"/>
+  <circle cx="960" cy="540" r="190" fill="#10B981" opacity="0.08" filter="blur(75px)"/>
+
+  <!-- LEFT COLUMN: Hook, Problem Stamp, 3 Golden Rules, Footer -->
+  <g transform="translate(65, 55)">
+    <!-- Series Badge -->
+    <g transform="translate(0, 0)">
+      <rect width="305" height="32" rx="16" fill="#131B2E" stroke="#2B59FF" stroke-width="1.3"/>
+      <circle cx="16" cy="16" r="4.5" fill="#10B981"/>
+      <text x="28" y="20.5" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 8</text>
+    </g>
+
+    <!-- Hinglish Hook Headline -->
+    <text x="0" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "13.233 Nahi,
+    </text>
+    <text x="0" y="120" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      BhukkadBites Dot In Chahiye!"
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="156" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#CBD5E1">
+      DNS Resolution, A vs CNAME, Root/TLD &amp; TTL Caching
+    </text>
+
+    <!-- Problem #8 Solved Box -->
+    <g transform="translate(0, 182)">
+      <rect width="470" height="74" rx="10" fill="#1A1118" stroke="#F87171" stroke-width="1.4" stroke-dasharray="5,3"/>
+      <text x="16" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#F87171" letter-spacing="1">PROBLEM #8 SOLVED: NOBODY REMEMBERS AN IP</text>
+      <text x="16" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#E6ECFF">
+        bhukkadbites.in &lt;1s mein khuli—beech mein 4 servers se poochha gaya!
+      </text>
+    </g>
+
+    <!-- 3 Golden Rules -->
+    <g transform="translate(0, 286)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.1">PHONE KI CONTACT LIST — 3 GOLDEN RULES</text>
+
+      <!-- Rule 1 -->
+      <g transform="translate(0, 18)">
+        <rect width="26" height="26" rx="13" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Name -&gt; Number: <tspan font-weight="500" fill="#94A3B8">A / AAAA (IP) vs CNAME (domain alias)</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 2 -->
+      <g transform="translate(0, 56)">
+        <rect width="26" height="26" rx="13" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">2</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Ask Up Chain: <tspan font-weight="500" fill="#94A3B8">Resolver -&gt; Root (.) -&gt; TLD (.in) -&gt; Auth NS</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 3 -->
+      <g transform="translate(0, 94)">
+        <rect width="26" height="26" rx="13" fill="#064E3B" stroke="#10B981" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#34D399">3</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          TTL Cache: <tspan font-weight="500" fill="#94A3B8">Yaad rakh lo; drop TTL to 60s before deploy</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- CLI Quick Check Box -->
+    <g transform="translate(0, 434)">
+      <rect width="470" height="44" rx="8" fill="#111318" stroke="#2B59FF" stroke-opacity="0.55" stroke-width="1.2"/>
+      <circle cx="16" cy="22" r="4" fill="#EF4444"/>
+      <circle cx="29" cy="22" r="4" fill="#F59E0B"/>
+      <circle cx="42" cy="22" r="4" fill="#10B981"/>
+      <text x="58" y="26.5" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#9DB7FF">
+        dig bhukkadbites.in A +noall +answer
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <text x="0" y="528" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">
+      @thefutureguyy.ai • Comment "DNS" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: 4-Server Hierarchical DNS Lookup + dig Output + TTL Cache -->
+  <g transform="translate(575, 48)">
+    <rect width="560" height="580" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+
+    <text x="24" y="32" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">
+      HIERARCHICAL DNS LOOKUP: BROWSER -&gt; 4 SERVERS (&lt; 1 SEC)
+    </text>
+
+    <!-- Hop 1: Browser -> Recursive Resolver -->
+    <g transform="translate(24, 50)">
+      <rect width="166" height="72" rx="8" fill="#0B0D12" stroke="#334155" stroke-width="1.2"/>
+      <text x="12" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#E6ECFF">BROWSER / OS</text>
+      <text x="12" y="40" font-family="ui-monospace, monospace" font-size="10" fill="#9DB7FF">bhukkadbites.in</text>
+      <text x="12" y="56" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">Local cache miss</text>
+
+      <!-- Arrow -->
+      <line x1="170" y1="36" x2="200" y2="36" stroke="#2B59FF" stroke-width="2"/>
+      <polygon points="200,31 210,36 200,41" fill="#2B59FF"/>
+
+      <rect x="214" y="0" width="298" height="72" rx="8" fill="url(#resolverCardEp8)" stroke="#2B59FF" stroke-width="1.5"/>
+      <rect x="226" y="11" width="114" height="20" rx="4" fill="url(#signalBlueEp8)"/>
+      <text x="283" y="25" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#E6ECFF">1. RESOLVER</text>
+      <text x="348" y="25" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#E6ECFF">1.1.1.1 / ISP DNS</text>
+      <text x="226" y="47" font-family="system-ui, sans-serif" font-size="10.5" fill="#CBD5E1">Walks the DNS tree on browser's behalf</text>
+      <text x="226" y="62" font-family="ui-monospace, monospace" font-size="9.5" fill="#9DB7FF">Stores answer in RAM for TTL seconds</text>
+    </g>
+
+    <!-- Connector down from Resolver -->
+    <line x1="386" y1="124" x2="386" y2="148" stroke="#2B59FF" stroke-width="2"/>
+    <polygon points="381,148 386,158 391,148" fill="#2B59FF"/>
+
+    <!-- Hop 2-4: Root (.) -> TLD (.in) -> Authoritative NS -->
+    <g transform="translate(24, 160)">
+      <!-- Root -->
+      <rect width="152" height="90" rx="8" fill="#0B0D12" stroke="#475569" stroke-width="1.2"/>
+      <text x="12" y="22" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#FBBF24">2. ROOT (.)</text>
+      <text x="12" y="42" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E6ECFF">13 Root Clusters</text>
+      <text x="12" y="60" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">"IP nahi pata—</text>
+      <text x="12" y="75" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">ask .in TLD NS"</text>
+
+      <!-- Arrow -->
+      <line x1="156" y1="45" x2="172" y2="45" stroke="#9DB7FF" stroke-width="1.8"/>
+      <polygon points="172,40 180,45 172,50" fill="#9DB7FF"/>
+
+      <!-- TLD (.in) -->
+      <rect x="182" y="0" width="152" height="90" rx="8" fill="#0B0D12" stroke="#475569" stroke-width="1.2"/>
+      <text x="194" y="22" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#38BDF8">3. TLD (.in)</text>
+      <text x="194" y="42" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E6ECFF">NIXI Registry</text>
+      <text x="194" y="60" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">"NS is Cloudflare</text>
+      <text x="194" y="75" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">ns1.cloudflare"</text>
+
+      <!-- Arrow -->
+      <line x1="338" y1="45" x2="354" y2="45" stroke="#10B981" stroke-width="1.8"/>
+      <polygon points="354,40 362,45 354,50" fill="#10B981"/>
+
+      <!-- Authoritative NS -->
+      <rect x="364" y="0" width="148" height="90" rx="8" fill="#06221A" stroke="#10B981" stroke-width="1.3"/>
+      <text x="376" y="22" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#34D399">4. AUTH NS</text>
+      <text x="376" y="42" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E6ECFF">Zone Truth</text>
+      <text x="376" y="60" font-family="ui-monospace, monospace" font-size="9.5" fill="#A7F3D0">A: 13.233.82.11</text>
+      <text x="376" y="75" font-family="ui-monospace, monospace" font-size="9.5" fill="#6EE7B7">TTL: 300s</text>
+    </g>
+
+    <!-- dig bhukkadbites.in Output Box -->
+    <g transform="translate(24, 270)">
+      <rect width="512" height="148" rx="10" fill="#0B0D12" stroke="#2B59FF" stroke-opacity="0.55" stroke-width="1.2"/>
+      <rect x="0" y="0" width="512" height="28" rx="10" fill="#131B2E"/>
+      <text x="14" y="18.5" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#9DB7FF">
+        $ dig bhukkadbites.in
+      </text>
+      <text x="14" y="48" font-family="ui-monospace, monospace" font-size="10.5" fill="#64748B">
+        ;; ANSWER SECTION:
+      </text>
+      <text x="14" y="68" font-family="ui-monospace, monospace" font-size="10.5" fill="#34D399">
+        bhukkadbites.in.    300   IN   A      13.233.82.11
+      </text>
+      <text x="14" y="88" font-family="ui-monospace, monospace" font-size="10.5" fill="#38BDF8">
+        www.bhukkadbites.in. 300  IN   CNAME  bhukkadbites.in.
+      </text>
+      <text x="14" y="108" font-family="ui-monospace, monospace" font-size="10.5" fill="#A78BFA">
+        bhukkadbites.in.    300   IN   AAAA   2406:da1a:82:11::1
+      </text>
+      <text x="14" y="132" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">
+        ;; Query time: 24 msec  |  SERVER: 1.1.1.1#53(UDP)
+      </text>
+    </g>
+
+    <!-- TTL Cache &amp; Migration Playbook Box -->
+    <g transform="translate(24, 434)">
+      <rect width="512" height="126" rx="10" fill="#0B0D12" stroke="#334155" stroke-width="1.2"/>
+      <text x="16" y="24" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="0.8">
+        TTL CACHE BOX: ZERO-DOWNTIME SERVER MIGRATION
+      </text>
+
+      <!-- Trap Row -->
+      <rect x="16" y="36" width="480" height="36" rx="6" fill="#1F1218" stroke="#EF4444" stroke-width="1"/>
+      <text x="28" y="58" font-family="system-ui, sans-serif" font-size="11" fill="#E2E8F0">
+        <tspan font-weight="800" fill="#F87171">High TTL (86400s):</tspan> ISP resolvers serve old IP for 24h -&gt; split traffic!
+      </text>
+
+      <!-- Fix Row -->
+      <rect x="16" y="80" width="480" height="36" rx="6" fill="#06221A" stroke="#10B981" stroke-width="1"/>
+      <text x="28" y="102" font-family="system-ui, sans-serif" font-size="11" fill="#E2E8F0">
+        <tspan font-weight="800" fill="#34D399">Lower TTL -&gt; 60s:</tspan> Do 24-48h before switch -&gt; instant clean cutover!
+      </text>
+    </g>
+  </g>
+</svg>

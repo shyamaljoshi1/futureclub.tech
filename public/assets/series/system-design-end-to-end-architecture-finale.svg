@@ -1,0 +1,203 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="blueNode" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111B33"/>
+      <stop offset="100%" stop-color="#0D1426"/>
+    </linearGradient>
+    <linearGradient id="greenNode" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2920"/>
+      <stop offset="100%" stop-color="#071C16"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="200" cy="180" r="270" fill="#2B59FF" opacity="0.12" filter="blur(85px)"/>
+  <circle cx="920" cy="300" r="300" fill="#2B59FF" opacity="0.10" filter="blur(95px)"/>
+  <circle cx="900" cy="540" r="220" fill="#34D399" opacity="0.09" filter="blur(80px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 55)">
+    <!-- Badge -->
+    <rect width="346" height="32" rx="16" fill="#111827" stroke="#34D399" stroke-width="1.3"/>
+    <circle cx="16" cy="16" r="4.5" fill="#34D399"/>
+    <text x="29" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#34D399" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 30 FINALE</text>
+
+    <!-- Hook Headline -->
+    <text x="0" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "29 Episodes, 1 Kahani,
+    </text>
+    <text x="0" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      Sirf 2 Minute Mein!"
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#CBD5E1">
+      End-to-End System Design &amp; Production Blueprint
+    </text>
+
+    <!-- Problem Box -->
+    <g transform="translate(0, 194)">
+      <rect width="470" height="74" rx="8" fill="#111318" stroke="#2B59FF" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <text x="18" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">PROBLEM #30 SOLVED: THE COMPLETE PICTURE</text>
+      <text x="18" y="47" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#E6ECFF">
+        Interview mein 29 buzzwords nahi, ek clear kahani chahiye!
+      </text>
+      <text x="18" y="64" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">
+        Req -&gt; High-Level Design -&gt; Bottlenecks -&gt; Trade-offs
+      </text>
+    </g>
+
+    <!-- 3 Layers of Biryani Order Journey -->
+    <g transform="translate(0, 296)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">METAPHOR: EK BIRYANI ORDER KA SAFAR (3 LAYERS)</text>
+
+      <g transform="translate(0, 18)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Bahar Ka Raasta: <tspan font-weight="500" fill="#94A3B8">DNS -&gt; Cloudflare WAF/CDN -&gt; ALB</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 56)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          VPC Ke Andar: <tspan font-weight="500" fill="#94A3B8">Ingress -&gt; K8s Pods -&gt; Redis/RDS/Queue</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 94)">
+        <rect width="24" height="24" rx="12" fill="#0A2920" stroke="#34D399" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#34D399">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Sabke Upar: <tspan font-weight="500" fill="#94A3B8">HPA Autoscale, CI/CD &amp; Observability</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Callout Pill -->
+    <g transform="translate(0, 442)">
+      <rect width="470" height="44" rx="8" fill="#0A2920" stroke="#34D399" stroke-width="1.2"/>
+      <circle cx="16" cy="22" r="4" fill="#34D399"/>
+      <text x="28" y="26" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#E6ECFF">
+        SEASON 1 COMPLETE • SEASON 2: TERRAFORM &amp; MICROSERVICES
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <text x="0" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+      @thefutureguyy.ai • Comment "SYSTEM" • BhukkadBites Finale
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: END-TO-END BIRYANI ORDER REQUEST JOURNEY -->
+  <g transform="translate(565, 48)">
+    <rect width="580" height="580" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="24" y="30" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1">
+      END-TO-END ARCHITECTURE: BROWSER TO DATABASE (30 EPISODES)
+    </text>
+
+    <!-- Top Edge Flow (Ep 8 -> Ep 15/16 -> Ep 18) -->
+    <g transform="translate(22, 46)">
+      <rect width="120" height="66" rx="8" fill="url(#blueNode)" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="60" y="22" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#9DB7FF">EP 8: DNS</text>
+      <text x="60" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E6ECFF">Browser -&gt; IP</text>
+      <text x="60" y="55" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">bhukkadbites.in</text>
+
+      <line x1="120" y1="33" x2="142" y2="33" stroke="#2B59FF" stroke-width="2"/>
+      <polygon points="140,28 148,33 140,38" fill="#2B59FF"/>
+
+      <rect x="150" y="0" width="184" height="66" rx="8" fill="url(#blueNode)" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="242" y="22" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#9DB7FF">EP 15/16: CLOUDFLARE</text>
+      <text x="242" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E6ECFF">WAF Shield + Edge CDN</text>
+      <text x="242" y="55" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#34D399">HTTPS TLS (Ep 10)</text>
+
+      <line x1="334" y1="33" x2="356" y2="33" stroke="#2B59FF" stroke-width="2"/>
+      <polygon points="354,28 362,33 354,38" fill="#2B59FF"/>
+
+      <rect x="364" y="0" width="172" height="66" rx="8" fill="url(#blueNode)" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="450" y="22" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#9DB7FF">EP 18: AWS ALB</text>
+      <text x="450" y="40" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E6ECFF">Load Balancer</text>
+      <text x="450" y="55" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">Health Checks + TLS</text>
+    </g>
+
+    <!-- Arrow into VPC -->
+    <line x1="472" y1="112" x2="472" y2="138" stroke="#34D399" stroke-width="2"/>
+    <polygon points="467,136 477,136 472,144" fill="#34D399"/>
+
+    <!-- VPC Boundary Box (Ep 23) -->
+    <g transform="translate(22, 146)">
+      <rect width="536" height="312" rx="12" fill="#0B0D12" stroke="#2B59FF" stroke-width="1.4" stroke-dasharray="6,4"/>
+      <text x="16" y="24" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">EP 23: AWS VPC (PRIVATE SUBNETS + SECURITY GROUPS)</text>
+
+      <!-- Ingress + K8s Service (Ep 9/26) -->
+      <rect x="18" y="38" width="500" height="52" rx="8" fill="#111B33" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="34" y="60" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#E6ECFF">EP 9/26: K8s INGRESS (NGINX) -&gt; CLUSTERIP SERVICE</text>
+      <text x="34" y="78" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">Routes /api/orders to healthy Pod IPs across Availability Zones</text>
+
+      <!-- Arrow down to Pods -->
+      <line x1="268" y1="90" x2="268" y2="110" stroke="#34D399" stroke-width="2"/>
+      <polygon points="263,108 273,108 268,116" fill="#34D399"/>
+
+      <!-- EKS Pods + HPA (Ep 4/25/27) -->
+      <rect x="18" y="118" width="500" height="72" rx="8" fill="url(#greenNode)" stroke="#34D399" stroke-width="1.3"/>
+      <text x="34" y="139" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#34D399">EP 4/25/27: DOCKER PODS IN K8s + HPA (3 -&gt; 30 PODS)</text>
+      <rect x="34" y="149" width="136" height="28" rx="5" fill="#0B0D12" stroke="#34D399"/>
+      <text x="102" y="167" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#E6ECFF">API Pod #1</text>
+      <rect x="184" y="149" width="136" height="28" rx="5" fill="#0B0D12" stroke="#34D399"/>
+      <text x="252" y="167" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#E6ECFF">API Pod #2</text>
+      <rect x="334" y="149" width="166" height="28" rx="5" fill="#0B0D12" stroke="#9DB7FF" stroke-dasharray="3,2"/>
+      <text x="417" y="167" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#9DB7FF">+HPA Scaled Pods</text>
+
+      <!-- 3 Arrows down to Data Layer -->
+      <line x1="102" y1="190" x2="102" y2="212" stroke="#2B59FF" stroke-width="1.8"/>
+      <polygon points="97,210 107,210 102,218" fill="#2B59FF"/>
+      <line x1="268" y1="190" x2="268" y2="212" stroke="#2B59FF" stroke-width="1.8"/>
+      <polygon points="263,210 273,210 268,218" fill="#2B59FF"/>
+      <line x1="434" y1="190" x2="434" y2="212" stroke="#2B59FF" stroke-width="1.8"/>
+      <polygon points="429,210 439,210 434,218" fill="#2B59FF"/>
+
+      <!-- Data Layer: Redis, RDS Postgres, SQS Workers -->
+      <rect x="18" y="220" width="156" height="74" rx="8" fill="url(#blueNode)" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="96" y="242" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#9DB7FF">EP 19: REDIS</text>
+      <text x="96" y="260" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#E6ECFF">Hot Menu &amp; Cart</text>
+      <text x="96" y="278" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#34D399">Sub-ms Cache Hit</text>
+
+      <rect x="190" y="220" width="156" height="74" rx="8" fill="url(#blueNode)" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="268" y="242" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#9DB7FF">EP 5/20: RDS DB</text>
+      <text x="268" y="260" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#E6ECFF">Primary + Replica</text>
+      <text x="268" y="278" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#34D399">Indexed Orders ACID</text>
+
+      <rect x="362" y="220" width="156" height="74" rx="8" fill="url(#blueNode)" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="440" y="242" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#9DB7FF">EP 21: QUEUE</text>
+      <text x="440" y="260" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="700" fill="#E6ECFF">SQS + Workers</text>
+      <text x="440" y="278" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#34D399">Async SMS / Receipt</text>
+    </g>
+
+    <!-- Bottom Wrapper: CI/CD + Observability + Secrets -->
+    <g transform="translate(22, 474)">
+      <rect width="260" height="84" rx="8" fill="#111B33" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="16" y="24" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#9DB7FF">EP 28: CI/CD CONVEYOR BELT</text>
+      <text x="16" y="44" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E6ECFF">GitHub Actions -&gt; ECR SHA</text>
+      <text x="16" y="64" font-family="system-ui, sans-serif" font-size="10.5" fill="#34D399">Test Gate + Blue-Green Rollback</text>
+
+      <rect x="276" y="0" width="260" height="84" rx="8" fill="#0A2920" stroke="#34D399" stroke-width="1.2"/>
+      <text x="292" y="24" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#34D399">EP 29: OBSERVABILITY</text>
+      <text x="292" y="44" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E6ECFF">Prometheus, Grafana &amp; OTel</text>
+      <text x="292" y="64" font-family="system-ui, sans-serif" font-size="10.5" fill="#CBD5E1">Golden Signals + JSON + Traces</text>
+    </g>
+  </g>
+</svg>

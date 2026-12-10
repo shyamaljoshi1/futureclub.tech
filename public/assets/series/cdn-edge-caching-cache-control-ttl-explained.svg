@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg16" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="origin16" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D3A8A"/>
+      <stop offset="100%" stop-color="#111D42"/>
+    </linearGradient>
+    <linearGradient id="edgeHit" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#022C22" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="grid16" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas &amp; Grid -->
+  <rect width="1200" height="675" fill="url(#bg16)"/>
+  <rect width="1200" height="675" fill="url(#grid16)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="210" cy="180" r="270" fill="#2B59FF" opacity="0.14" filter="blur(85px)"/>
+  <circle cx="880" cy="240" r="260" fill="#2B59FF" opacity="0.11" filter="blur(85px)"/>
+  <circle cx="960" cy="500" r="220" fill="#10B981" opacity="0.09" filter="blur(80px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 55)">
+    <!-- Series Pill -->
+    <rect width="305" height="32" rx="16" fill="#131B2E" stroke="#2B59FF" stroke-width="1.3"/>
+    <circle cx="16" cy="16" r="4.5" fill="#10B981"/>
+    <text x="28" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 16</text>
+
+    <!-- Hook Headline -->
+    <text x="0" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "Mumbai Mein 1s,
+    </text>
+    <text x="0" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      New York Mein 6s!"
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="162" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#CBD5E1">
+      CDN, Edge Locations, Cache-Control &amp; TTL Explained
+    </text>
+
+    <!-- Problem Box -->
+    <g transform="translate(0, 188)">
+      <rect width="475" height="72" rx="10" fill="#1A1219" stroke="#F87171" stroke-width="1.4" stroke-dasharray="5,3"/>
+      <text x="16" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#FCA5A5" letter-spacing="1">PROBLEM #16 SOLVED: SPEED OF LIGHT &amp; FIBER HOPS</text>
+      <text x="16" y="49" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#E6ECFF">
+        Har biryani photo 14,000 km travel karti thi; multi-region DB clones mehnge hain!
+      </text>
+    </g>
+
+    <!-- 3 Paas Ki Dairy Rules -->
+    <g transform="translate(0, 290)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">PAAS KI DAIRY METAPHOR — 3 RULES</text>
+
+      <!-- Rule 1 -->
+      <g transform="translate(0, 18)">
+        <rect width="26" height="26" rx="13" fill="#162244" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Local Edge PoPs: <tspan font-weight="500" fill="#94A3B8">Har sheher ki dairy pe static copies rakho</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 2 -->
+      <g transform="translate(0, 56)">
+        <rect width="26" height="26" rx="13" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#6EE7B7">2</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          HIT vs MISS: <tspan font-weight="500" fill="#94A3B8">Dairy pe hai to 18ms; nahi to Origin se cache</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 3 -->
+      <g transform="translate(0, 94)">
+        <rect width="26" height="26" rx="13" fill="#2A121A" stroke="#F87171" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#FCA5A5">3</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          TTL &amp; Privacy: <tspan font-weight="500" fill="#94A3B8">Expiry (max-age); /api/cart = no-store!</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Header Pill -->
+    <g transform="translate(0, 442)">
+      <rect width="475" height="44" rx="8" fill="#141B2D" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="18" cy="22" r="4.5" fill="#10B981"/>
+      <text x="32" y="27" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#E6ECFF">
+        Cache-Control: public, max-age=31536000, immutable
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <text x="0" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">
+      @thefutureguyy.ai • Comment "CDN" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: Global CDN Edge Map + HIT/MISS + Cache-Control -->
+  <g transform="translate(575, 48)">
+    <rect width="565" height="580" rx="14" fill="#111318" stroke="#23293A" stroke-width="1.5"/>
+
+    <text x="24" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">
+      GLOBAL CDN NETWORK — ORIGIN FACTORY TO LOCAL EDGE DAIRIES
+    </text>
+
+    <!-- TOP: Central Origin Factory (Mumbai) -->
+    <g transform="translate(120, 52)">
+      <rect width="325" height="82" rx="10" fill="url(#origin16)" stroke="#2B59FF" stroke-width="1.6"/>
+      <rect x="14" y="12" width="110" height="20" rx="4" fill="#0B132B"/>
+      <text x="69" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#9DB7FF">ORIGIN FACTORY</text>
+      <text x="136" y="27" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">Mumbai Server (S3 + API)</text>
+      <text x="14" y="51" font-family="ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">biryani.webp • app.js • /api/cart (Dynamic)</text>
+      <text x="14" y="69" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#9DB7FF">Static files pushed/pulled ONCE per TTL cycle</text>
+    </g>
+
+    <!-- Distribution Lines from Mumbai Origin to 3 Edge PoPs -->
+    <path d="M 185 134 L 106 184" fill="none" stroke="#F59E0B" stroke-width="2" stroke-dasharray="5,3"/>
+    <polygon points="103,179 99,188 111,187" fill="#F59E0B"/>
+    <rect x="52" y="148" width="114" height="18" rx="4" fill="#1F1607" stroke="#F59E0B" stroke-width="0.8"/>
+    <text x="109" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#FCD34D">MISS -&gt; Fetch 1x</text>
+
+    <path d="M 282 134 L 282 184" fill="none" stroke="#2B59FF" stroke-width="1.8"/>
+    <polygon points="277,182 282,191 287,182" fill="#2B59FF"/>
+
+    <path d="M 380 134 L 459 184" fill="none" stroke="#2B59FF" stroke-width="1.8"/>
+    <polygon points="454,187 466,188 462,179" fill="#2B59FF"/>
+
+    <!-- MIDDLE: 3 Edge PoP Dairies (New York, London, Tokyo) -->
+    <g transform="translate(24, 194)">
+      <!-- New York Edge PoP -->
+      <g transform="translate(0, 0)">
+        <rect width="162" height="146" rx="10" fill="url(#edgeHit)" stroke="#10B981" stroke-width="1.4"/>
+        <rect x="12" y="12" width="84" height="20" rx="4" fill="#065F46"/>
+        <text x="54" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="800" fill="#A7F3D0">EDGE PoP • NYC</text>
+        <text x="12" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">New York</text>
+        <text x="12" y="72" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#34D399">X-Cache: HIT</text>
+        <text x="12" y="92" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#D1FAE5">• Before: 6,000 ms</text>
+        <text x="12" y="109" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#6EE7B7">• After: 18 ms!</text>
+        <rect x="12" y="119" width="138" height="18" rx="4" fill="#022C22"/>
+        <text x="81" y="131" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#34D399">TTL: 30d Left</text>
+      </g>
+
+      <!-- London Edge PoP -->
+      <g transform="translate(178, 0)">
+        <rect width="162" height="146" rx="10" fill="url(#edgeHit)" stroke="#10B981" stroke-width="1.4"/>
+        <rect x="12" y="12" width="84" height="20" rx="4" fill="#065F46"/>
+        <text x="54" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="800" fill="#A7F3D0">EDGE PoP • LHR</text>
+        <text x="12" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">London</text>
+        <text x="12" y="72" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#34D399">X-Cache: HIT</text>
+        <text x="12" y="92" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#D1FAE5">• Before: 4,200 ms</text>
+        <text x="12" y="109" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#6EE7B7">• After: 21 ms!</text>
+        <rect x="12" y="119" width="138" height="18" rx="4" fill="#022C22"/>
+        <text x="81" y="131" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#34D399">TTL: 29d Left</text>
+      </g>
+
+      <!-- Tokyo Edge PoP -->
+      <g transform="translate(356, 0)">
+        <rect width="161" height="146" rx="10" fill="url(#edgeHit)" stroke="#10B981" stroke-width="1.4"/>
+        <rect x="12" y="12" width="84" height="20" rx="4" fill="#065F46"/>
+        <text x="54" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="800" fill="#A7F3D0">EDGE PoP • NRT</text>
+        <text x="12" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">Tokyo</text>
+        <text x="12" y="72" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#34D399">X-Cache: HIT</text>
+        <text x="12" y="92" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#D1FAE5">• Before: 3,800 ms</text>
+        <text x="12" y="109" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="700" fill="#6EE7B7">• After: 16 ms!</text>
+        <rect x="12" y="119" width="137" height="18" rx="4" fill="#022C22"/>
+        <text x="80" y="131" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#34D399">TTL: 30d Left</text>
+      </g>
+    </g>
+
+    <!-- User Requests to Edge PoPs -->
+    <g transform="translate(24, 356)">
+      <rect width="517" height="44" rx="8" fill="#0B0D12" stroke="#334155" stroke-width="1.2"/>
+      <text x="258" y="27" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#E6ECFF">
+        Users hit nearest Edge PoP (&lt; 25 ms) — 95% Origin Bandwidth Saved!
+      </text>
+    </g>
+
+    <!-- BOTTOM: Cache-Control Rules Matrix (Safe vs Leak Trap) -->
+    <g transform="translate(24, 416)">
+      <rect width="517" height="140" rx="10" fill="#0B0D12" stroke="#2B354F" stroke-width="1.3"/>
+      <text x="16" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="0.9">
+        CACHE-CONTROL HEADERS — WHAT TO CACHE VS NEVER CACHE
+      </text>
+
+      <!-- Safe Static -->
+      <rect x="16" y="38" width="236" height="86" rx="8" fill="#07221B" stroke="#10B981" stroke-width="1.2"/>
+      <text x="28" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#34D399">✓ CACHE AT EDGE (STATIC)</text>
+      <text x="28" y="77" font-family="ui-monospace, monospace" font-size="10" fill="#A7F3D0">/img/biryani-v2.webp, /app.js</text>
+      <text x="28" y="95" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#6EE7B7">public, max-age=31536000</text>
+      <text x="28" y="112" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#CBD5E1">Content-hashed + Purge API</text>
+
+      <!-- Danger Dynamic -->
+      <rect x="265" y="38" width="236" height="86" rx="8" fill="#2A0B14" stroke="#F87171" stroke-width="1.2"/>
+      <text x="277" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#F87171">✕ NEVER CACHE (PRIVATE)</text>
+      <text x="277" y="77" font-family="ui-monospace, monospace" font-size="10" fill="#FECACA">/api/cart, /api/orders, /me</text>
+      <text x="277" y="95" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FCA5A5">private, no-store, max-age=0</text>
+      <text x="277" y="112" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#CBD5E1">Prevents User A -&gt; User B leak!</text>
+    </g>
+  </g>
+</svg>

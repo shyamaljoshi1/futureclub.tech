@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#080A0F"/>
+    </linearGradient>
+    <linearGradient id="lb18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D3A8A"/>
+      <stop offset="100%" stop-color="#132252"/>
+    </linearGradient>
+    <linearGradient id="healthy18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#022C22" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="dead18" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C0519" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#2A0510" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="grid18" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas &amp; Subtle Grid -->
+  <rect width="1200" height="675" fill="url(#bg18)"/>
+  <rect width="1200" height="675" fill="url(#grid18)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="210" cy="190" r="270" fill="#2B59FF" opacity="0.14" filter="blur(85px)"/>
+  <circle cx="940" cy="240" r="280" fill="#2B59FF" opacity="0.11" filter="blur(85px)"/>
+  <circle cx="880" cy="520" r="240" fill="#10B981" opacity="0.08" filter="blur(80px)"/>
+
+  <!-- LEFT COLUMN: Narrative Hook, Toll Plaza Metaphor &amp; 3 Rules -->
+  <g transform="translate(65, 55)">
+    <!-- Series Pill -->
+    <rect width="305" height="32" rx="16" fill="#141926" stroke="#2B59FF" stroke-width="1.3"/>
+    <circle cx="16" cy="16" r="4.5" fill="#10B981"/>
+    <text x="28" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 18</text>
+
+    <!-- Main Hook Headline -->
+    <text x="0" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "5000 Users Aaye,
+    </text>
+    <text x="0" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      Ek Server Crash!"
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="162" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#CBD5E1">
+      Load Balancers, Health Checks &amp; Horizontal Scaling
+    </text>
+
+    <!-- Problem Stamp -->
+    <g transform="translate(0, 188)">
+      <rect width="475" height="72" rx="10" fill="#1A1219" stroke="#F87171" stroke-width="1.4" stroke-dasharray="5,3"/>
+      <text x="16" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#FCA5A5" letter-spacing="1">PROBLEM #18 SOLVED: 50X SALE SPIKE (1,000 -&gt; 5,000)</text>
+      <text x="16" y="49" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#E6ECFF">
+        Vertical scaling has a ceiling + SPOF; 5 servers x 1000 scale cleanly!
+      </text>
+    </g>
+
+    <!-- 3 Golden Rules -->
+    <g transform="translate(0, 290)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">HIGHWAY KA TOLL PLAZA — 3 RULES</text>
+
+      <!-- Rule 1 -->
+      <g transform="translate(0, 18)">
+        <rect width="26" height="26" rx="13" fill="#162244" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Round Robin: <tspan font-weight="500" fill="#94A3B8">Baari-baari har lane mein gaadi bhejo</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 2 -->
+      <g transform="translate(0, 56)">
+        <rect width="26" height="26" rx="13" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#6EE7B7">2</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Health Checks: <tspan font-weight="500" fill="#94A3B8">Band lane (red node) pe zero traffic</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 3 -->
+      <g transform="translate(0, 94)">
+        <rect width="26" height="26" rx="13" fill="#162244" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">3</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Least Connections: <tspan font-weight="500" fill="#94A3B8">Sabse kam bheed wali lane mein next</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Bottom Config Pill -->
+    <g transform="translate(0, 442)">
+      <rect width="475" height="44" rx="8" fill="#141B2D" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="18" cy="22" r="4.5" fill="#10B981"/>
+      <text x="32" y="27" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#E6ECFF">
+        upstream bhukkad_fleet { least_conn; max_fails=3; }
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <text x="0" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">
+      @thefutureguyy.ai • Comment "SCALE" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: Highway Toll Plaza Load Balancer (5 Servers x 1000) -->
+  <g transform="translate(575, 48)">
+    <rect width="565" height="580" rx="14" fill="#111318" stroke="#23293A" stroke-width="1.5"/>
+
+    <text x="24" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">
+      HIGHWAY TOLL PLAZA — 5 SERVERS X 1,000 CAPACITY + FAILOVER
+    </text>
+
+    <!-- LAYER 1: 50x Influencer Traffic Surge -->
+    <g transform="translate(132, 52)">
+      <rect width="300" height="52" rx="26" fill="#171E30" stroke="#9DB7FF" stroke-width="1.3"/>
+      <text x="150" y="23" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">5,000 Concurrent Users (50x Surge)</text>
+      <text x="150" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#9DB7FF">https://bhukkadbites.com (:443)</text>
+    </g>
+
+    <!-- Arrow Traffic -> LB -->
+    <line x1="282" y1="104" x2="282" y2="136" stroke="#9DB7FF" stroke-width="2.2"/>
+    <polygon points="277,134 282,144 287,134" fill="#9DB7FF"/>
+
+    <!-- LAYER 2: Toll Plaza Guard (Load Balancer) -->
+    <g transform="translate(36, 146)">
+      <rect width="493" height="82" rx="10" fill="url(#lb18)" stroke="#2B59FF" stroke-width="1.7"/>
+      <rect x="16" y="14" width="142" height="22" rx="4" fill="#0B132B"/>
+      <text x="87" y="29" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#9DB7FF">TOLL PLAZA GUARD</text>
+      <text x="170" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="900" fill="#FFFFFF">ALB / NGINX LOAD BALANCER</text>
+      <text x="16" y="58" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#E6ECFF">
+        Round Robin + Least Connections • <tspan font-weight="700" fill="#34D399">Active GET /healthz (every 5s)</tspan>
+      </text>
+    </g>
+
+    <!-- Routing Arrows to 5 Servers -->
+    <!-- S1 -->
+    <path d="M 110 228 L 72 280" fill="none" stroke="#10B981" stroke-width="2"/>
+    <polygon points="68,275 67,285 77,281" fill="#10B981"/>
+    <!-- S2 -->
+    <path d="M 195 228 L 177 280" fill="none" stroke="#10B981" stroke-width="2"/>
+    <polygon points="172,276 175,286 183,279" fill="#10B981"/>
+    <!-- S3 (Red Blocked) -->
+    <path d="M 282 228 L 282 280" fill="none" stroke="#EF4444" stroke-width="1.8" stroke-dasharray="5,4"/>
+    <circle cx="282" cy="254" r="10" fill="#4C0519" stroke="#F87171" stroke-width="1.5"/>
+    <text x="282" y="258" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="900" fill="#FCA5A5">✕</text>
+    <!-- S4 -->
+    <path d="M 369 228 L 387 280" fill="none" stroke="#10B981" stroke-width="2"/>
+    <polygon points="381,279 389,286 392,276" fill="#10B981"/>
+    <!-- S5 -->
+    <path d="M 454 228 L 492 280" fill="none" stroke="#10B981" stroke-width="2"/>
+    <polygon points="487,281 497,285 496,275" fill="#10B981"/>
+
+    <!-- LAYER 3: 5 Servers Grid (4 Healthy Green, 1 Crashed Red) -->
+    <g transform="translate(22, 288)">
+      <!-- S1 -->
+      <rect x="0" y="0" width="96" height="162" rx="8" fill="url(#healthy18)" stroke="#10B981" stroke-width="1.3"/>
+      <rect x="8" y="10" width="80" height="18" rx="4" fill="#065F46"/>
+      <text x="48" y="23" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="800" fill="#A7F3D0">200 OK</text>
+      <text x="48" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Node 1</text>
+      <text x="48" y="66" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#6EE7B7">10.0.1.11</text>
+      <text x="48" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#D1FAE5">Cap: 1,000</text>
+      <text x="48" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#D1FAE5">CPU: 62%</text>
+      <rect x="8" y="128" width="80" height="22" rx="4" fill="#022C22"/>
+      <text x="48" y="143" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#34D399">ACTIVE</text>
+
+      <!-- S2 -->
+      <rect x="106" y="0" width="96" height="162" rx="8" fill="url(#healthy18)" stroke="#10B981" stroke-width="1.3"/>
+      <rect x="114" y="10" width="80" height="18" rx="4" fill="#065F46"/>
+      <text x="154" y="23" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="800" fill="#A7F3D0">200 OK</text>
+      <text x="154" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Node 2</text>
+      <text x="154" y="66" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#6EE7B7">10.0.1.12</text>
+      <text x="154" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#D1FAE5">Cap: 1,000</text>
+      <text x="154" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#D1FAE5">CPU: 59%</text>
+      <rect x="114" y="128" width="80" height="22" rx="4" fill="#022C22"/>
+      <text x="154" y="143" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#34D399">ACTIVE</text>
+
+      <!-- S3: Crashed / Evicted -->
+      <rect x="212" y="0" width="96" height="162" rx="8" fill="url(#dead18)" stroke="#F87171" stroke-width="1.4" stroke-dasharray="4,3"/>
+      <rect x="220" y="10" width="80" height="18" rx="4" fill="#881337"/>
+      <text x="260" y="23" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="800" fill="#FECDD3">502 FAIL</text>
+      <text x="260" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Node 3</text>
+      <text x="260" y="66" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#FCA5A5">10.0.1.13</text>
+      <text x="260" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#FECDD3">Crashed!</text>
+      <text x="260" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#FECDD3">0 req routed</text>
+      <rect x="220" y="128" width="80" height="22" rx="4" fill="#4C0519"/>
+      <text x="260" y="143" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#F87171">EVICTED</text>
+
+      <!-- S4 -->
+      <rect x="318" y="0" width="96" height="162" rx="8" fill="url(#healthy18)" stroke="#10B981" stroke-width="1.3"/>
+      <rect x="326" y="10" width="80" height="18" rx="4" fill="#065F46"/>
+      <text x="366" y="23" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="800" fill="#A7F3D0">200 OK</text>
+      <text x="366" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Node 4</text>
+      <text x="366" y="66" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#6EE7B7">10.0.1.14</text>
+      <text x="366" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#D1FAE5">Cap: 1,000</text>
+      <text x="366" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#D1FAE5">CPU: 64%</text>
+      <rect x="326" y="128" width="80" height="22" rx="4" fill="#022C22"/>
+      <text x="366" y="143" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#34D399">ACTIVE</text>
+
+      <!-- S5 -->
+      <rect x="424" y="0" width="96" height="162" rx="8" fill="url(#healthy18)" stroke="#10B981" stroke-width="1.3"/>
+      <rect x="432" y="10" width="80" height="18" rx="4" fill="#065F46"/>
+      <text x="472" y="23" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="800" fill="#A7F3D0">200 OK</text>
+      <text x="472" y="48" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="800" fill="#FFFFFF">Node 5</text>
+      <text x="472" y="66" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#6EE7B7">10.0.1.15</text>
+      <text x="472" y="92" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#D1FAE5">Cap: 1,000</text>
+      <text x="472" y="110" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#D1FAE5">CPU: 61%</text>
+      <rect x="432" y="128" width="80" height="22" rx="4" fill="#022C22"/>
+      <text x="472" y="143" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#34D399">ACTIVE</text>
+    </g>
+
+    <!-- LAYER 4: Vertical vs Horizontal Summary Strip -->
+    <g transform="translate(22, 468)">
+      <rect width="520" height="90" rx="10" fill="#0B0D12" stroke="#2B354F" stroke-width="1.3"/>
+      <text x="16" y="24" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="0.9">
+        VERTICAL (SCALE UP) VS HORIZONTAL (SCALE OUT)
+      </text>
+      <text x="16" y="48" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#FECACA">
+        ✕ <tspan font-weight="700" fill="#F87171">Vertical (1 Giant Server):</tspan> Hardware ceiling + reboot downtime + SPOF crash
+      </text>
+      <text x="16" y="70" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#A7F3D0">
+        ✓ <tspan font-weight="700" fill="#34D399">Horizontal (5 Servers):</tspan> 1 dies -&gt; remaining 4 absorb surge seamlessly!
+      </text>
+    </g>
+  </g>
+</svg>

@@ -12,36 +12,38 @@ export const NotFoundPage: React.FC = () => {
   }, []);
 
   return (
-    <div className="py-24 text-center space-y-6 max-w-lg mx-auto">
-      <div className="w-16 h-16 mx-auto rounded-full bg-[#f4f4f0] dark:bg-[#1c1f24] flex items-center justify-center text-[#111215] dark:text-[#f4f4f5] text-2xl font-bold">
-        404
-      </div>
+    <div className="py-12">
+      <div className="max-w-lg mx-auto bg-white dark:bg-[#111318] rounded-[28px] p-8 sm:p-12 text-center space-y-6">
+        <div className="w-16 h-16 mx-auto rounded-[20px] bg-[#E6ECFF] dark:bg-[#182348] flex items-center justify-center text-[#2B59FF] dark:text-[#9DB7FF] text-2xl font-bold">
+          404
+        </div>
 
-      <div className="space-y-2">
-        <h1 className="text-2xl sm:text-3xl font-extrabold text-[#111215] dark:text-[#f4f4f5]">
-          Page Not Found
-        </h1>
-        <p className="text-sm text-[#5e626d] dark:text-[#8e93a0]">
-          The resource or directory you were looking for has moved, expired, or does not exist.
-        </p>
-      </div>
+        <div className="space-y-2.5">
+          <h1 className="text-2xl sm:text-[32px] font-semibold tracking-[-0.03em] text-[#111318] dark:text-[#F4F5F8]">
+            Page Not Found
+          </h1>
+          <p className="text-[15px] text-[#62666F] dark:text-[#A3A6AF] leading-relaxed">
+            The resource or directory you were looking for has moved, expired, or does not exist.
+          </p>
+        </div>
 
-      <div className="flex items-center justify-center space-x-3 pt-2">
-        <Link
-          to="/"
-          className="btn-primary rounded px-4 py-2 text-xs font-semibold inline-flex items-center"
-        >
-          <Home className="w-3.5 h-3.5 mr-1.5" />
-          <span>Back to Home</span>
-        </Link>
+        <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <Link
+            to="/"
+            className="fc-btn bg-[#2B59FF] hover:bg-[#1F3FC2] text-white"
+          >
+            <Home className="w-4 h-4" aria-hidden="true" />
+            <span>Back to Home</span>
+          </Link>
 
-        <Link
-          to="/tools"
-          className="btn-secondary rounded px-4 py-2 text-xs font-semibold inline-flex items-center"
-        >
-          <Search className="w-3.5 h-3.5 mr-1.5" />
-          <span>Explore Tools</span>
-        </Link>
+          <Link
+            to="/tools"
+            className="fc-btn bg-[#F4F5F8] dark:bg-[#181B22] text-[#111318] dark:text-[#F4F5F8] hover:bg-[#E6E8EE] dark:hover:bg-[#22252F]"
+          >
+            <Search className="w-4 h-4" aria-hidden="true" />
+            <span>Explore Tools</span>
+          </Link>
+        </div>
       </div>
     </div>
   );

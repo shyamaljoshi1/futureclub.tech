@@ -1,10 +1,10 @@
 import React from 'react';
-import type { Prompt } from '@/types/content';
+import type { PromptAdapter } from '@/lib/data';
 import { PromptCard } from './PromptCard';
 import { AdSlot } from '@/components/ads/AdSlot';
 
 interface PromptGridProps {
-  prompts: Prompt[];
+  prompts: PromptAdapter[];
   showAdAfterIndex?: number;
   adSlotId?: string;
 }
@@ -20,8 +20,8 @@ export const PromptGrid: React.FC<PromptGridProps> = ({
   const remainingBatch = prompts.slice(showAdAfterIndex);
 
   return (
-    <div className="space-y-8">
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+    <div className="space-y-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
         {firstBatch.map((prompt) => (
           <PromptCard key={prompt.id} prompt={prompt} />
         ))}
@@ -32,7 +32,7 @@ export const PromptGrid: React.FC<PromptGridProps> = ({
       )}
 
       {remainingBatch.length > 0 && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
           {remainingBatch.map((prompt) => (
             <PromptCard key={prompt.id} prompt={prompt} />
           ))}

@@ -267,54 +267,54 @@ for (const route of routes) {
     const { html: appHtml } = render(route.url);
     const canonicalUrl = `${site.siteUrl}${route.url === '/' ? '' : route.url}`;
 
-    let pageHtml = template.replace('<!--ssr-outlet-->', appHtml);
+    let pageHtml = template.replace('<!--ssr-outlet-->', () => appHtml);
 
     // Replace Title
     pageHtml = pageHtml.replace(
       /<title>.*?<\/title>/,
-      `<title>${route.title}</title>`
+      () => `<title>${route.title}</title>`
     );
 
     // Replace Description
     pageHtml = pageHtml.replace(
       /<meta\s+name=["']description["']\s+content=["'].*?["']\s*\/?>/i,
-      `<meta name="description" content="${route.description}" />`
+      () => `<meta name="description" content="${route.description}" />`
     );
 
     // Replace Canonical
     pageHtml = pageHtml.replace(
       /<link\s+rel=["']canonical["']\s+href=["'].*?["']\s*\/?>/i,
-      `<link rel="canonical" href="${canonicalUrl}" />`
+      () => `<link rel="canonical" href="${canonicalUrl}" />`
     );
 
     // Update Open Graph tags
     pageHtml = pageHtml.replace(
       /<meta\s+property=["']og:title["']\s+content=["'].*?["']\s*\/?>/i,
-      `<meta property="og:title" content="${route.title}" />`
+      () => `<meta property="og:title" content="${route.title}" />`
     );
     pageHtml = pageHtml.replace(
       /<meta\s+property=["']og:description["']\s+content=["'].*?["']\s*\/?>/i,
-      `<meta property="og:description" content="${route.description}" />`
+      () => `<meta property="og:description" content="${route.description}" />`
     );
     pageHtml = pageHtml.replace(
       /<meta\s+property=["']og:url["']\s+content=["'].*?["']\s*\/?>/i,
-      `<meta property="og:url" content="${canonicalUrl}" />`
+      () => `<meta property="og:url" content="${canonicalUrl}" />`
     );
 
     // Update Twitter tags
     pageHtml = pageHtml.replace(
       /<meta\s+name=["']twitter:title["']\s+content=["'].*?["']\s*\/?>/i,
-      `<meta name="twitter:title" content="${route.title}" />`
+      () => `<meta name="twitter:title" content="${route.title}" />`
     );
     pageHtml = pageHtml.replace(
       /<meta\s+name=["']twitter:description["']\s+content=["'].*?["']\s*\/?>/i,
-      `<meta name="twitter:description" content="${route.description}" />`
+      () => `<meta name="twitter:description" content="${route.description}" />`
     );
 
     // Inject JSON-LD if present
     if (route.jsonLd) {
       const jsonLdScript = `<script type="application/ld+json" id="json-ld-structured-data">${JSON.stringify(route.jsonLd)}</script>`;
-      pageHtml = pageHtml.replace('</head>', `  ${jsonLdScript}\n</head>`);
+      pageHtml = pageHtml.replace('</head>', () => `  ${jsonLdScript}\n</head>`);
     }
 
     // Determine target file path

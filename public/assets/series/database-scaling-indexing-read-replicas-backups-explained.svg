@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="badScan" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D1219"/>
+      <stop offset="100%" stop-color="#190A0E"/>
+    </linearGradient>
+    <linearGradient id="goodIndex" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2920"/>
+      <stop offset="100%" stop-color="#061914"/>
+    </linearGradient>
+    <linearGradient id="blueCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13224A"/>
+      <stop offset="100%" stop-color="#0C1429"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <circle cx="210" cy="170" r="260" fill="#2B59FF" opacity="0.12" filter="blur(85px)"/>
+  <circle cx="920" cy="240" r="260" fill="#ef4444" opacity="0.08" filter="blur(90px)"/>
+  <circle cx="910" cy="500" r="250" fill="#10b981" opacity="0.08" filter="blur(80px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 55)">
+    <g transform="translate(0, 0)">
+      <rect width="308" height="32" rx="16" fill="#111827" stroke="#2B59FF" stroke-width="1.3"/>
+      <circle cx="16" cy="16" r="4.5" fill="#2B59FF"/>
+      <text x="28" y="21" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 20</text>
+    </g>
+
+    <text x="0" y="84" font-family="system-ui, sans-serif" font-size="38" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "Database Slow
+    </text>
+    <text x="0" y="128" font-family="system-ui, sans-serif" font-size="38" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      Ho Gaya!"
+    </text>
+
+    <text x="0" y="168" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#CBD5E1">
+      B-Tree Indexing, Read Replicas, Pooling &amp; Backups
+    </text>
+
+    <g transform="translate(0, 196)">
+      <rect width="470" height="74" rx="8" fill="#111318" stroke="#f87171" stroke-width="1.4" stroke-dasharray="5,3"/>
+      <text x="18" y="25" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#f87171" letter-spacing="1">PROBLEM #20 SOLVED: 50 LAKH ROWS BOTTLENECK</text>
+      <text x="18" y="47" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#E6ECFF">
+        Ek order query 8 second le rahi hai! Bada CPU lene se scan khatam nahi hota.
+      </text>
+      <text x="18" y="64" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8">
+        Single Primary DB = bottleneck + single point of failure!
+      </text>
+    </g>
+
+    <g transform="translate(0, 296)">
+      <g transform="translate(0, 0)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Kitab ka Index: <tspan font-weight="500" fill="#94A3B8">Seq Scan (8s) → B-Tree Index (20ms) via EXPLAIN</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 38)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Read Replicas + Pool: <tspan font-weight="500" fill="#94A3B8">Writes on Primary, Reads on Replicas</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 76)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Photocopy Backups: <tspan font-weight="500" fill="#94A3B8">Automated PITR + regular restore drills</tspan>
+        </text>
+      </g>
+    </g>
+
+    <g transform="translate(0, 424)">
+      <rect width="470" height="44" rx="8" fill="#111B33" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="16" cy="22" r="4" fill="#34d399"/>
+      <text x="28" y="27" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#E6ECFF">
+        METAPHOR: EK MOTI KITAB (INDEX + COPIES + PHOTOCOPY)
+      </text>
+    </g>
+
+    <g transform="translate(0, 515)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+        @thefutureguyy.ai • Comment "INDEX" • BhukkadBites Series
+      </text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: RACE + TOPOLOGY DIAGRAM -->
+  <g transform="translate(570, 55)">
+    <rect width="565" height="565" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="24" y="30" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1">
+      PART 1: QUERY SPEED RACE (5,000,000 ORDERS)
+    </text>
+
+    <!-- Sequential Scan Box -->
+    <g transform="translate(24, 46)">
+      <rect width="250" height="122" rx="9" fill="url(#badScan)" stroke="#f87171" stroke-width="1.3"/>
+      <text x="14" y="24" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#f87171">BEFORE: SEQUENTIAL SCAN</text>
+      <text x="14" y="45" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#E6ECFF">Reads every page 1 → 50,00,000</text>
+      <rect x="14" y="58" width="222" height="14" rx="4" fill="#450a0a"/>
+      <rect x="14" y="58" width="210" height="14" rx="4" fill="#ef4444"/>
+      <text x="14" y="92" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#fca5a5">Latency: 8,000 ms (8.0 sec)</text>
+      <text x="14" y="109" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">CPU: 100% • Disk I/O choked</text>
+    </g>
+
+    <!-- B-Tree Index Box -->
+    <g transform="translate(291, 46)">
+      <rect width="250" height="122" rx="9" fill="url(#goodIndex)" stroke="#34d399" stroke-width="1.3"/>
+      <text x="14" y="24" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#34d399">AFTER: B-TREE INDEX SCAN</text>
+      <text x="14" y="45" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#E6ECFF">Jumps straight via ~3 tree levels</text>
+      <rect x="14" y="58" width="222" height="14" rx="4" fill="#064e3b"/>
+      <rect x="14" y="58" width="12" height="14" rx="4" fill="#10b981"/>
+      <text x="14" y="92" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#6ee7b7">Latency: 20 ms (400x faster!)</text>
+      <text x="14" y="109" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">Verified with EXPLAIN ANALYZE</text>
+    </g>
+
+    <!-- Divider -->
+    <line x1="24" y1="188" x2="541" y2="188" stroke="#1E293B" stroke-width="1.2"/>
+    <text x="24" y="212" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1">
+      PART 2: PRODUCTION DATABASE SCALING TOPOLOGY
+    </text>
+
+    <!-- App Pods + PgBouncer -->
+    <g transform="translate(24, 228)">
+      <rect width="200" height="60" rx="8" fill="url(#blueCard)" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="100" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">50 App Pods</text>
+      <text x="100" y="43" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#9DB7FF">5,000 client requests</text>
+    </g>
+
+    <path d="M 224 258 L 288 258" stroke="#2B59FF" stroke-width="2"/>
+    <polygon points="288,258 280,253 280,263" fill="#2B59FF"/>
+
+    <g transform="translate(290, 228)">
+      <rect width="251" height="60" rx="8" fill="#111B33" stroke="#9DB7FF" stroke-width="1.2"/>
+      <text x="125" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">PgBouncer Connection Pool</text>
+      <text x="125" y="43" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#34d399">Multiplexes → 50 safe DB conns</text>
+    </g>
+
+    <!-- Split arrows: Writes to Primary, Reads to Replicas -->
+    <path d="M 355 288 L 155 338" stroke="#f87171" stroke-width="2" fill="none"/>
+    <path d="M 455 288 L 415 338" stroke="#34d399" stroke-width="2" fill="none"/>
+    <text x="165" y="318" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#fca5a5">INSERT / UPDATE</text>
+    <text x="442" y="318" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#6ee7b7">SELECT (85%)</text>
+
+    <!-- Primary DB -->
+    <g transform="translate(24, 340)">
+      <rect width="242" height="114" rx="10" fill="url(#blueCard)" stroke="#2B59FF" stroke-width="1.5"/>
+      <rect x="14" y="12" width="76" height="20" rx="4" fill="#1e3a8a"/>
+      <text x="52" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#9DB7FF">PRIMARY</text>
+      <text x="100" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">Asli Kitab</text>
+      <text x="14" y="52" font-family="ui-monospace, monospace" font-size="10" fill="#CBD5E1">• Source of truth (Writes)</text>
+      <text x="14" y="70" font-family="ui-monospace, monospace" font-size="10" fill="#CBD5E1">• Selective B-Tree indexes</text>
+      <text x="14" y="88" font-family="ui-monospace, monospace" font-size="10" fill="#9DB7FF">• Streams WAL logs →</text>
+    </g>
+
+    <!-- Async WAL Replication Arrow -->
+    <path d="M 266 396 L 298 396" stroke="#9DB7FF" stroke-width="2" stroke-dasharray="4,2"/>
+    <polygon points="298,396 290,391 290,401" fill="#9DB7FF"/>
+
+    <!-- Read Replicas -->
+    <g transform="translate(300, 340)">
+      <rect width="241" height="114" rx="10" fill="url(#goodIndex)" stroke="#34d399" stroke-width="1.5"/>
+      <rect x="14" y="12" width="112" height="20" rx="4" fill="#064e3b"/>
+      <text x="70" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#34d399">READ REPLICAS</text>
+      <text x="134" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">Copies x2</text>
+      <text x="14" y="52" font-family="ui-monospace, monospace" font-size="10" fill="#d1fae5">• Order history &amp; search</text>
+      <text x="14" y="70" font-family="ui-monospace, monospace" font-size="10" fill="#d1fae5">• Analytics dashboards</text>
+      <text x="14" y="88" font-family="ui-monospace, monospace" font-size="10" fill="#6ee7b7">• Scales reads horizontally</text>
+    </g>
+
+    <!-- Backups Bar at bottom -->
+    <path d="M 145 454 L 145 480" stroke="#9DB7FF" stroke-width="1.8" stroke-dasharray="3,3"/>
+    <g transform="translate(24, 482)">
+      <rect width="517" height="62" rx="8" fill="#161B26" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="18" y="25" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#E6ECFF">Automated PITR Backups + S3 Snapshots</text>
+      <text x="18" y="45" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">Rule: Har raat photocopy + monthly restore drill ("Untested backup = no backup")</text>
+    </g>
+  </g>
+</svg>

@@ -6,30 +6,39 @@ export const InstagramCTA: React.FC = () => {
   const site = getSiteConfig();
 
   return (
-    <section data-ui="instagram-cta" aria-labelledby="instagram-cta-title" className="my-16">
-      <div className="bg-[#111215] dark:bg-[#141619] text-[#ffffff] rounded-lg p-8 sm:p-12 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
-        <div className="max-w-xl space-y-3">
-          <div className="flex items-center space-x-2 text-[#8e93a0] text-xs font-medium">
-            <Instagram className="w-4 h-4 text-[#ec4899]" />
+    <section data-ui="instagram-cta" aria-labelledby="instagram-cta-title" className="my-12">
+      <div className="relative overflow-hidden bg-[#111318] dark:bg-[#111318] border border-transparent dark:border-[#252832] text-white rounded-[28px] p-7 sm:p-11 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+        {/* Decorative Signal Blue Ring */}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-24 -bottom-24 sm:-right-16 sm:-bottom-28 w-72 h-72 sm:w-80 sm:h-80 rounded-full border-[44px] border-[#2B59FF] opacity-90"
+        />
+
+        <div className="relative z-10 max-w-xl space-y-3.5">
+          <div className="inline-flex items-center gap-1.5 h-7 px-3 rounded-full bg-[#2B59FF] text-white text-xs font-semibold">
+            <Instagram className="w-3.5 h-3.5" aria-hidden="true" />
             <span>Instagram channel</span>
           </div>
-          <h2 id="instagram-cta-title" className="text-2xl sm:text-3xl font-bold tracking-tight text-[#ffffff]">
+          <h2
+            id="instagram-cta-title"
+            className="text-2xl sm:text-[34px] font-semibold tracking-[-0.03em] leading-[1.12] text-white"
+          >
             Follow our daily tool reviews on Instagram
           </h2>
-          <p className="text-sm sm:text-base text-[#8e93a0] leading-relaxed">
-            Follow <strong className="text-white">{site.instagramHandle}</strong> for short video workflows, prompt breakdowns, and tool comparisons.
+          <p className="text-sm sm:text-base text-[#A3A6AF] leading-relaxed">
+            Follow <strong className="text-white font-semibold">{site.instagramHandle}</strong> for short video workflows, prompt breakdowns, and tool comparisons.
           </p>
         </div>
 
-        <div className="flex-shrink-0 w-full sm:w-auto">
+        <div className="relative z-10 flex-shrink-0 w-full sm:w-auto">
           <a
             href={site.instagramUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full sm:w-auto inline-flex items-center justify-center px-6 py-3 rounded text-sm font-semibold bg-[#ffffff] text-[#111215] hover:bg-[#f4f4f0] transition-colors"
+            className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white text-[#111318] rounded-full h-[46px] px-6 text-sm font-semibold hover:bg-[#F4F5F8] transition-colors shadow-sm whitespace-nowrap"
           >
             <span>Follow {site.instagramHandle}</span>
-            <ArrowUpRight className="w-4 h-4 ml-2" />
+            <ArrowUpRight className="w-4 h-4" aria-hidden="true" />
           </a>
         </div>
       </div>

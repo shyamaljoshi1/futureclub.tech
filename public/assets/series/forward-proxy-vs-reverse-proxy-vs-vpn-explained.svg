@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg17" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <pattern id="grid17" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas &amp; Grid -->
+  <rect width="1200" height="675" fill="url(#bg17)"/>
+  <rect width="1200" height="675" fill="url(#grid17)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="200" cy="180" r="270" fill="#2B59FF" opacity="0.14" filter="blur(85px)"/>
+  <circle cx="910" cy="210" r="240" fill="#F59E0B" opacity="0.08" filter="blur(80px)"/>
+  <circle cx="920" cy="490" r="230" fill="#10B981" opacity="0.09" filter="blur(80px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 55)">
+    <!-- Series Pill -->
+    <rect width="305" height="32" rx="16" fill="#131B2E" stroke="#2B59FF" stroke-width="1.3"/>
+    <circle cx="16" cy="16" r="4.5" fill="#10B981"/>
+    <text x="28" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 17</text>
+
+    <!-- Hook Headline -->
+    <text x="0" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "Forward, Reverse
+    </text>
+    <text x="0" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      Ya WireGuard VPN?"
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="162" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#CBD5E1">
+      Teen Naam, Teen Kaam — Private Admin &amp; Interview Clarity
+    </text>
+
+    <!-- Problem Box -->
+    <g transform="translate(0, 188)">
+      <rect width="475" height="72" rx="10" fill="#1A1219" stroke="#F87171" stroke-width="1.4" stroke-dasharray="5,3"/>
+      <text x="16" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#FCA5A5" letter-spacing="1">PROBLEM #17 SOLVED: EXPOSED ADMIN &amp; PGADMIN</text>
+      <text x="16" y="49" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#E6ECFF">
+        Admin panel public mat kholo—par team internal tools kaise chalayegi?
+      </text>
+    </g>
+
+    <!-- 3 Office Building Rules -->
+    <g transform="translate(0, 290)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">OFFICE BUILDING METAPHOR — 3 GOLDEN RULES</text>
+
+      <!-- Rule 1 -->
+      <g transform="translate(0, 18)">
+        <rect width="26" height="26" rx="13" fill="#2B1E08" stroke="#F59E0B" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#FCD34D">1</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Forward Proxy: <tspan font-weight="500" fill="#94A3B8">Employee ka assistant (Client side filter)</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 2 -->
+      <g transform="translate(0, 56)">
+        <rect width="26" height="26" rx="13" fill="#162244" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">2</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Reverse Proxy: <tspan font-weight="500" fill="#94A3B8">Building ki Reception (Server side guard)</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 3 -->
+      <g transform="translate(0, 94)">
+        <rect width="26" height="26" rx="13" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#6EE7B7">3</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          VPN / Bastion: <tspan font-weight="500" fill="#94A3B8">Band Surang — encrypted private tunnel</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Command Pill -->
+    <g transform="translate(0, 442)">
+      <rect width="475" height="44" rx="8" fill="#141B2D" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="18" cy="22" r="4.5" fill="#10B981"/>
+      <text x="32" y="27" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#E6ECFF">
+        sudo wg-quick up wg0  # 10.8.0.2 -&gt; pgAdmin :5050
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <text x="0" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">
+      @thefutureguyy.ai • Comment "PROXY" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: 3 Color-Coded Panels -->
+  <g transform="translate(575, 48)">
+    <rect width="565" height="580" rx="14" fill="#111318" stroke="#23293A" stroke-width="1.5"/>
+
+    <text x="24" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">
+      WHO DOES IT WORK FOR? CLIENT VS SERVER VS PRIVATE TUNNEL
+    </text>
+
+    <!-- PANEL 1: FORWARD PROXY (Amber) -->
+    <g transform="translate(24, 54)">
+      <rect width="517" height="152" rx="10" fill="#18140C" stroke="#F59E0B" stroke-width="1.4"/>
+      <rect x="14" y="12" width="142" height="22" rx="4" fill="#451A03" stroke="#F59E0B" stroke-width="0.9"/>
+      <text x="85" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#FCD34D">1. FORWARD PROXY</text>
+      <text x="168" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#FEF3C7">Employee Assistant (Protects/Controls Clients)</text>
+
+      <!-- Diagram Flow -->
+      <rect x="16" y="48" width="136" height="52" rx="7" fill="#0B0D12" stroke="#F59E0B" stroke-width="1"/>
+      <text x="84" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">Office Laptops</text>
+      <text x="84" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#FCD34D">youtube.com?</text>
+
+      <line x1="152" y1="74" x2="188" y2="74" stroke="#F59E0B" stroke-width="2"/>
+      <polygon points="184,69 194,74 184,79" fill="#F59E0B"/>
+
+      <rect x="196" y="48" width="136" height="52" rx="7" fill="#451A03" stroke="#FBBF24" stroke-width="1.3"/>
+      <text x="264" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#FDE68A">Forward Proxy</text>
+      <text x="264" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#F87171">BLOCKED: Policy</text>
+
+      <line x1="332" y1="74" x2="368" y2="74" stroke="#F59E0B" stroke-width="2" stroke-dasharray="4,3"/>
+      <polygon points="364,69 374,74 364,79" fill="#F59E0B"/>
+
+      <rect x="376" y="48" width="125" height="52" rx="7" fill="#0B0D12" stroke="#475569" stroke-width="1"/>
+      <text x="438" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#CBD5E1">Internet</text>
+      <text x="438" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">Client IP Hidden</text>
+
+      <text x="16" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#FDE68A">
+        • Outbound filtering (Corporate WiFi, Squid), bandwidth caching &amp; client anonymity
+      </text>
+    </g>
+
+    <!-- PANEL 2: REVERSE PROXY (Signal Blue) -->
+    <g transform="translate(24, 222)">
+      <rect width="517" height="152" rx="10" fill="#0D162C" stroke="#2B59FF" stroke-width="1.4"/>
+      <rect x="14" y="12" width="142" height="22" rx="4" fill="#1E3A8A" stroke="#2B59FF" stroke-width="0.9"/>
+      <text x="85" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#9DB7FF">2. REVERSE PROXY</text>
+      <text x="168" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#E6ECFF">Building Reception (Protects/Routes Servers)</text>
+
+      <!-- Diagram Flow -->
+      <rect x="16" y="48" width="125" height="52" rx="7" fill="#0B0D12" stroke="#475569" stroke-width="1"/>
+      <text x="78" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#CBD5E1">Public Users</text>
+      <text x="78" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">HTTPS :443</text>
+
+      <line x1="141" y1="74" x2="177" y2="74" stroke="#2B59FF" stroke-width="2"/>
+      <polygon points="173,69 183,74 173,79" fill="#2B59FF"/>
+
+      <rect x="185" y="48" width="146" height="52" rx="7" fill="#172554" stroke="#60A5FA" stroke-width="1.3"/>
+      <text x="258" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#BFDBFE">Nginx / Cloudflare</text>
+      <text x="258" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#93C5FD">WAF + TLS + Route</text>
+
+      <line x1="331" y1="74" x2="367" y2="74" stroke="#2B59FF" stroke-width="2"/>
+      <polygon points="363,69 373,74 363,79" fill="#2B59FF"/>
+
+      <rect x="375" y="48" width="126" height="52" rx="7" fill="#0B0D12" stroke="#2B59FF" stroke-width="1"/>
+      <text x="438" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">Origin App</text>
+      <text x="438" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#9DB7FF">127.0.0.1:5000</text>
+
+      <text x="16" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#BFDBFE">
+        • Sits in front of backends; masks server IPs, terminates SSL, balances load
+      </text>
+    </g>
+
+    <!-- PANEL 3: WIREGUARD VPN / BASTION (Healthy Green) -->
+    <g transform="translate(24, 390)">
+      <rect width="517" height="168" rx="10" fill="#06221B" stroke="#10B981" stroke-width="1.5"/>
+      <rect x="14" y="12" width="150" height="22" rx="4" fill="#064E3B" stroke="#34D399" stroke-width="0.9"/>
+      <text x="89" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#6EE7B7">3. WIREGUARD VPN</text>
+      <text x="176" y="28" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="800" fill="#ECFDF5">Band Surang (Encrypted Private Access)</text>
+
+      <!-- Diagram Flow -->
+      <rect x="16" y="48" width="126" height="56" rx="7" fill="#0B0D12" stroke="#34D399" stroke-width="1"/>
+      <text x="79" y="71" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">Rohan Laptop</text>
+      <text x="79" y="89" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#34D399">10.8.0.2 (Peer)</text>
+
+      <!-- Tunnel Cylinder -->
+      <rect x="150" y="54" width="194" height="44" rx="22" fill="#022C22" stroke="#10B981" stroke-width="1.6"/>
+      <text x="247" y="73" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#6EE7B7">WireGuard UDP :51820</text>
+      <text x="247" y="89" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="9.5" fill="#A7F3D0">ChaCha20 Encrypted Tunnel</text>
+
+      <line x1="344" y1="76" x2="368" y2="76" stroke="#34D399" stroke-width="2"/>
+      <polygon points="364,71 374,76 364,81" fill="#34D399"/>
+
+      <rect x="376" y="48" width="125" height="56" rx="7" fill="#022C22" stroke="#34D399" stroke-width="1.2"/>
+      <text x="438" y="70" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#FFFFFF">Internal VPC</text>
+      <text x="438" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#6EE7B7">/admin + pgAdmin</text>
+
+      <text x="16" y="128" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#A7F3D0">
+        • Public internet sees <tspan font-weight="800" fill="#F87171">403 / DROP</tspan> on pgAdmin &amp; DB ports
+      </text>
+      <text x="16" y="148" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#A7F3D0">
+        • Only authenticated VPN peers / SSH Bastion enter private subnet!
+      </text>
+    </g>
+  </g>
+</svg>

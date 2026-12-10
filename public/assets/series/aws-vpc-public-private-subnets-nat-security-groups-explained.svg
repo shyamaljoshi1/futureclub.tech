@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad23" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="signalBlue23" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B59FF"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <pattern id="grid23" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background &amp; Grid -->
+  <rect width="1200" height="675" fill="url(#bgGrad23)"/>
+  <rect width="1200" height="675" fill="url(#grid23)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="210" cy="180" r="270" fill="#2B59FF" opacity="0.14" filter="blur(85px)"/>
+  <circle cx="910" cy="330" r="300" fill="#2B59FF" opacity="0.11" filter="blur(90px)"/>
+  <circle cx="960" cy="540" r="190" fill="#10B981" opacity="0.09" filter="blur(70px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(60, 48)">
+    <!-- Series Pill -->
+    <rect width="312" height="32" rx="16" fill="#131B2E" stroke="#2B59FF" stroke-width="1.2"/>
+    <circle cx="16" cy="16" r="4.5" fill="#10B981"/>
+    <text x="28" y="21" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 23</text>
+
+    <!-- Main Hook Headline -->
+    <text x="0" y="74" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#E6ECFF" letter-spacing="-0.5">
+      "VPC: Cloud Me Apna
+    </text>
+    <text x="0" y="114" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#E6ECFF" letter-spacing="-0.5">
+      Private Mohalla!"
+    </text>
+    <text x="0" y="150" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#9DB7FF" letter-spacing="-0.2">
+      AWS VPC, Subnets, NAT &amp; SG Chaining
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="180" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">
+      Stop 2-minute lateral breaches with a Gated Colony network
+    </text>
+
+    <!-- Problem Box -->
+    <g transform="translate(0, 202)">
+      <rect width="475" height="76" rx="8" fill="#1A1219" stroke="#F43F5E" stroke-width="1.4" stroke-dasharray="4,3"/>
+      <text x="16" y="24" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FDA4AF" letter-spacing="1">PROBLEM #23 SOLVED: FLAT OPEN NETWORK</text>
+      <text x="16" y="45" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#E6ECFF">
+        Mera ek server hack hua—aur 2 minute mein attacker
+      </text>
+      <text x="16" y="63" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#FCA5A5">
+        seedha database tak pahunch gaya! (No network isolation)
+      </text>
+    </g>
+
+    <!-- 3 Golden Rules -->
+    <g transform="translate(0, 306)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">GATED COLONY VPC — 3 GOLDEN RULES</text>
+
+      <!-- Rule 1 -->
+      <g transform="translate(0, 16)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          CIDR Boundary (VPC): <tspan font-weight="500" fill="#94A3B8">Own private IP space 10.0.0.0/16</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 2 -->
+      <g transform="translate(0, 52)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Public vs Private: <tspan font-weight="500" fill="#94A3B8">ALB at gate; App &amp; DB inside via NAT</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 3 -->
+      <g transform="translate(0, 88)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          SG Chaining: <tspan font-weight="500" fill="#94A3B8">ALB SG -&gt; App SG -&gt; DB SG (port 5432)</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Cheat-sheet / Terminal Pill -->
+    <g transform="translate(0, 444)">
+      <rect width="475" height="42" rx="8" fill="#111318" stroke="#2B59FF" stroke-opacity="0.5" stroke-width="1.2"/>
+      <circle cx="16" cy="21" r="4" fill="#EF4444"/>
+      <circle cx="28" cy="21" r="4" fill="#F59E0B"/>
+      <circle cx="40" cy="21" r="4" fill="#10B981"/>
+      <text x="56" y="25" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#9DB7FF">
+        VPC 10.0.0.0/16 • IGW • NAT • SG Chaining
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <text x="0" y="534" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+      @thefutureguyy.ai • Comment "VPC" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: Gated Colony VPC Architecture -->
+  <g transform="translate(570, 42)">
+    <rect width="570" height="590" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+
+    <text x="22" y="30" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">
+      GATED COLONY ARCHITECTURE — AWS VPC (10.0.0.0/16)
+    </text>
+
+    <!-- Internet + IGW Header -->
+    <g transform="translate(22, 46)">
+      <rect width="230" height="54" rx="8" fill="#0B0D12" stroke="#334155" stroke-width="1.2"/>
+      <text x="14" y="22" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#E6ECFF">PUBLIC INTERNET</text>
+      <text x="14" y="40" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">0.0.0.0/0 (Users &amp; Attackers)</text>
+
+      <!-- Arrow to IGW -->
+      <line x1="234" y1="27" x2="270" y2="27" stroke="#2B59FF" stroke-width="2"/>
+      <polygon points="270,22 280,27 270,32" fill="#2B59FF"/>
+
+      <rect x="284" y="0" width="242" height="54" rx="8" fill="#13224A" stroke="#2B59FF" stroke-width="1.4"/>
+      <text x="298" y="22" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF">INTERNET GATEWAY (IGW)</text>
+      <text x="298" y="40" font-family="ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">Colony Main Gate (Routes :443)</text>
+    </g>
+
+    <!-- VPC Boundary Box -->
+    <g transform="translate(22, 118)">
+      <rect width="526" height="450" rx="12" fill="#0B0D12" stroke="#2B59FF" stroke-opacity="0.65" stroke-width="1.5" stroke-dasharray="6,4"/>
+      <rect x="16" y="-11" width="188" height="22" rx="4" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+      <text x="110" y="4" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#9DB7FF">VPC: 10.0.0.0/16</text>
+
+      <!-- Down Arrow from IGW into Public Subnet -->
+      <line x1="382" y1="-18" x2="382" y2="14" stroke="#2B59FF" stroke-width="2"/>
+      <polygon points="377,12 382,22 387,12" fill="#2B59FF"/>
+
+      <!-- Zone 1: Public Subnet -->
+      <g transform="translate(16, 24)">
+        <rect width="494" height="96" rx="8" fill="#0F1F38" stroke="#38BDF8" stroke-width="1.2"/>
+        <text x="14" y="20" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#38BDF8" letter-spacing="0.8">PUBLIC SUBNET (10.0.1.0/24) • Route: 0.0.0.0/0 -&gt; IGW</text>
+
+        <!-- ALB Box -->
+        <rect x="14" y="32" width="230" height="52" rx="6" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="26" y="51" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">Application Load Balancer</text>
+        <text x="26" y="70" font-family="ui-monospace, monospace" font-size="10" fill="#9DB7FF">sg-alb: Allow :443 from 0.0.0.0/0</text>
+
+        <!-- NAT Gateway Box -->
+        <rect x="262" y="32" width="218" height="52" rx="6" fill="#0F293A" stroke="#10B981" stroke-width="1.2"/>
+        <text x="274" y="51" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#34D399">NAT Gateway</text>
+        <text x="274" y="70" font-family="ui-monospace, monospace" font-size="10" fill="#A7F3D0">Outbound patches only (no inbound)</text>
+      </g>
+
+      <!-- Arrow Public ALB -> Private App -->
+      <line x1="138" y1="120" x2="138" y2="148" stroke="#10B981" stroke-width="2"/>
+      <polygon points="133,146 138,156 143,146" fill="#10B981"/>
+      <text x="148" y="142" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#34D399">Allow :3000 ONLY from sg-alb</text>
+
+      <!-- Outbound Arrow Private App -> NAT -->
+      <line x1="388" y1="156" x2="388" y2="128" stroke="#34D399" stroke-width="1.6" stroke-dasharray="4,3"/>
+      <polygon points="383,130 388,120 393,130" fill="#34D399"/>
+      <text x="396" y="142" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">apt/npm outbound</text>
+
+      <!-- Zone 2: Private Subnet (App) -->
+      <g transform="translate(16, 158)">
+        <rect width="494" height="92" rx="8" fill="#0B2220" stroke="#10B981" stroke-width="1.2"/>
+        <text x="14" y="20" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#34D399" letter-spacing="0.8">PRIVATE SUBNET (10.0.10.0/24) • No Public IPs • Route -&gt; NAT</text>
+
+        <rect x="14" y="30" width="296" height="50" rx="6" fill="#062B23" stroke="#10B981" stroke-width="1.2"/>
+        <text x="26" y="49" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">BhukkadBites App Servers (EC2 / Pods)</text>
+        <text x="26" y="67" font-family="ui-monospace, monospace" font-size="10" fill="#A7F3D0">sg-app: Inbound :3000 from sg-alb ONLY</text>
+
+        <!-- Blocked lateral path indicator -->
+        <rect x="324" y="30" width="156" height="50" rx="6" fill="#1A1219" stroke="#F43F5E" stroke-width="1.2"/>
+        <text x="336" y="49" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FDA4AF">DIRECT SSH BLOCKED</text>
+        <text x="336" y="67" font-family="ui-monospace, monospace" font-size="9.5" fill="#FB7185">0.0.0.0/0 :22 DENIED</text>
+      </g>
+
+      <!-- Arrow Private App -> Isolated DB -->
+      <line x1="138" y1="250" x2="138" y2="278" stroke="#10B981" stroke-width="2"/>
+      <polygon points="133,276 138,286 143,276" fill="#10B981"/>
+      <text x="148" y="272" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#34D399">Allow :5432 ONLY from sg-app</text>
+
+      <!-- Zone 3: Isolated Private Subnet (DB) -->
+      <g transform="translate(16, 288)">
+        <rect width="494" height="92" rx="8" fill="#14182B" stroke="#818CF8" stroke-width="1.3"/>
+        <text x="14" y="20" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#A5B4FC" letter-spacing="0.8">ISOLATED PRIVATE SUBNET (10.0.20.0/24) • Local VPC Route Only</text>
+
+        <rect x="14" y="30" width="318" height="50" rx="6" fill="#1E1B4B" stroke="#818CF8" stroke-width="1.2"/>
+        <text x="26" y="49" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">PostgreSQL RDS Database (10.0.20.14)</text>
+        <text x="26" y="67" font-family="ui-monospace, monospace" font-size="10" fill="#C7D2FE">sg-db: Port 5432 from sg-app ONLY</text>
+
+        <rect x="344" y="30" width="136" height="50" rx="6" fill="#062B23" stroke="#10B981" stroke-width="1.2"/>
+        <text x="412" y="50" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#34D399">0-MIN ATTACK</text>
+        <text x="412" y="67" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#A7F3D0">Lateral Path = 0</text>
+      </g>
+
+      <!-- Security Group Chaining Strip -->
+      <g transform="translate(16, 394)">
+        <rect width="494" height="42" rx="6" fill="#111318" stroke="#334155" stroke-width="1"/>
+        <text x="14" y="25" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#9DB7FF">
+          SG CHAIN:  Public :443 -&gt; [sg-alb] -&gt; :3000 [sg-app] -&gt; :5432 [sg-db]
+        </text>
+      </g>
+    </g>
+  </g>
+</svg>

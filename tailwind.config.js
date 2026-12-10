@@ -8,49 +8,44 @@ export default {
   theme: {
     extend: {
       colors: {
-        bg: {
-          light: '#fbfbfa',
-          dark: '#0c0d0f',
+        canvas: {
+          light: '#EDEEF2',
+          dark: '#0B0D12',
         },
         surface: {
-          light: '#ffffff',
-          dark: '#141619',
-        },
-        'surface-subtle': {
-          light: '#f4f4f0',
-          dark: '#1c1f24',
+          light: '#FFFFFF',
+          dark: '#111318',
+          2: '#F4F5F8',
+          '2-dark': '#181B22',
         },
         ink: {
-          light: '#111215',
-          dark: '#f4f4f5',
-        },
-        'ink-muted': {
-          light: '#5e626d',
-          dark: '#8e93a0',
-        },
-        'ink-soft': {
-          light: '#888d99',
-          dark: '#636773',
+          DEFAULT: '#111318',
+          2: '#3A3D46',
+          muted: '#62666F',
+          soft: '#8A8E98',
         },
         border: {
-          light: '#e5e5e0',
-          dark: '#22252c',
+          light: '#E2E4EA',
+          subtle: '#EEF0F3',
+          dark: '#252832',
         },
-        accent: {
-          DEFAULT: '#1e3a8a',
-          dark: '#3b82f6',
-          hover: '#172554',
-          'hover-dark': '#60a5fa',
+        signal: {
+          DEFAULT: '#2B59FF',
+          hover: '#1F3FC2',
+          mist: '#E6ECFF',
+          sky: '#9DB7FF',
         },
       },
       fontFamily: {
-        sans: ['-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'system-ui', 'sans-serif'],
-        mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+        sans: ['"Urbanist"', '-apple-system', 'BlinkMacSystemFont', '"Segoe UI"', 'system-ui', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
       },
-      spacing: {
-        'section-gap': '120px',
+      borderRadius: {
+        'bento': '28px',
+        'card': '24px',
+        'tile': '18px',
       },
     },
   },
   plugins: [],
-}
+};

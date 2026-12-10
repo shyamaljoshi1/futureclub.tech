@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="signalBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B59FF"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <linearGradient id="waiterCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0F263D"/>
+      <stop offset="100%" stop-color="#0A1726"/>
+    </linearGradient>
+    <linearGradient id="kitchenCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2B22"/>
+      <stop offset="100%" stop-color="#071B16"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background &amp; Subtle Grid -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="200" cy="180" r="270" fill="#2B59FF" opacity="0.14" filter="blur(85px)"/>
+  <circle cx="920" cy="240" r="260" fill="#EF4444" opacity="0.09" filter="blur(85px)"/>
+  <circle cx="920" cy="490" r="250" fill="#10B981" opacity="0.10" filter="blur(85px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 54)">
+    <!-- Series Pill -->
+    <g transform="translate(0, 0)">
+      <rect width="305" height="32" rx="16" fill="#131B2E" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="16" cy="16" r="4.5" fill="#10B981"/>
+      <text x="28" y="21" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 11</text>
+    </g>
+
+    <!-- Hook Headline -->
+    <text x="0" y="84" font-family="system-ui, sans-serif" font-size="37" font-weight="900" fill="#E6ECFF" letter-spacing="-0.5">
+      "Frontend Aur Backend:"
+    </text>
+    <text x="0" y="126" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#9DB7FF" letter-spacing="-0.4">
+      Alag Kyun? (CORS Fix)
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="160" font-family="system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#94A3B8">
+      REST APIs, Same-Origin Policy &amp; Waiter-Kitchen Architecture
+    </text>
+
+    <!-- Problem Box -->
+    <g transform="translate(0, 186)">
+      <rect width="475" height="74" rx="8" fill="#1A1219" stroke="#F43F5E" stroke-width="1.4" stroke-dasharray="4,3"/>
+      <text x="16" y="24" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FDA4AF" letter-spacing="1">PROBLEM #11 SOLVED: BLOCKED BY CORS</text>
+      <text x="16" y="46" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+        Frontend :3000 pe, Backend :5000 pe — ek hi server pe
+      </text>
+      <text x="16" y="63" font-family="system-ui, sans-serif" font-size="12.5" font-weight="600" fill="#FCA5A5">
+        phir bhi Browser bola: "Cross-Origin Request Blocked!"
+      </text>
+    </g>
+
+    <!-- 3 Golden Rules -->
+    <g transform="translate(0, 290)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">WAITER &amp; KITCHEN — 3 GOLDEN RULES</text>
+
+      <!-- Rule 1 -->
+      <g transform="translate(0, 16)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Order Slip = REST API: <tspan font-weight="500" fill="#94A3B8">Waiter sends request, gets JSON plate</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 2 -->
+      <g transform="translate(0, 52)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Permission Slip = CORS: <tspan font-weight="500" fill="#94A3B8">Kitchen sends Access-Control-Allow-Origin</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 3 -->
+      <g transform="translate(0, 88)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          One Counter = Nginx: <tspan font-weight="500" fill="#94A3B8">/api -&gt; :5000, / -&gt; :3000 (Same-Origin!)</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Code / Header Pill -->
+    <g transform="translate(0, 444)">
+      <rect width="475" height="44" rx="8" fill="#111318" stroke="#2B59FF" stroke-opacity="0.5" stroke-width="1.2"/>
+      <circle cx="16" cy="22" r="4" fill="#EF4444"/>
+      <circle cx="28" cy="22" r="4" fill="#F59E0B"/>
+      <circle cx="40" cy="22" r="4" fill="#10B981"/>
+      <text x="56" y="26" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#9DB7FF">
+        Origin = scheme + host + port  (:3000 != :5000)
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <text x="0" y="534" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+      @thefutureguyy.ai • Comment "CORS" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: Waiter vs Kitchen CORS &amp; Nginx Same-Origin Fix -->
+  <g transform="translate(575, 45)">
+    <rect width="565" height="585" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+
+    <text x="24" y="32" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">
+      SAME-ORIGIN POLICY vs CORS vs NGINX GATEWAY
+    </text>
+
+    <!-- TOP: The CORS Problem (Waiter :3000 -> Wall -> Kitchen :5000) -->
+    <g transform="translate(24, 50)">
+      <rect width="517" height="196" rx="10" fill="#0B0D12" stroke="#334155" stroke-width="1.2"/>
+      <text x="16" y="24" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FDA4AF" letter-spacing="0.8">
+        PROBLEM: TWO ORIGINS WITHOUT PERMISSION SLIP
+      </text>
+
+      <!-- Waiter Box -->
+      <rect x="16" y="40" width="166" height="106" rx="8" fill="url(#waiterCard)" stroke="#38BDF8" stroke-width="1.3"/>
+      <rect x="28" y="50" width="68" height="18" rx="4" fill="#082F49"/>
+      <text x="62" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#38BDF8">WAITER</text>
+      <text x="28" y="86" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">Frontend UI</text>
+      <text x="28" y="104" font-family="ui-monospace, monospace" font-size="10.5" fill="#7DD3FC">http://site:3000</text>
+      <text x="28" y="124" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">fetch('/orders')</text>
+
+      <!-- Browser Red Wall in Center -->
+      <rect x="206" y="36" width="106" height="114" rx="8" fill="#1F0E14" stroke="#EF4444" stroke-width="1.6" stroke-dasharray="4,3"/>
+      <text x="259" y="58" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="900" fill="#F87171">BROWSER</text>
+      <text x="259" y="74" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="900" fill="#F87171">CORS WALL</text>
+      <rect x="218" y="86" width="82" height="22" rx="4" fill="#7F1D1D"/>
+      <text x="259" y="101" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#FECACA">BLOCKED!</text>
+      <text x="259" y="128" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#FCA5A5">:3000 != :5000</text>
+
+      <!-- Arrows to Wall -->
+      <line x1="184" y1="88" x2="202" y2="88" stroke="#38BDF8" stroke-width="2"/>
+      <line x1="314" y1="88" x2="332" y2="88" stroke="#EF4444" stroke-width="2" stroke-dasharray="3,2"/>
+
+      <!-- Kitchen Box -->
+      <rect x="335" y="40" width="166" height="106" rx="8" fill="url(#kitchenCard)" stroke="#10B981" stroke-width="1.3"/>
+      <rect x="347" y="50" width="72" height="18" rx="4" fill="#022C22"/>
+      <text x="383" y="63" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#34D399">KITCHEN</text>
+      <text x="347" y="86" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">Backend API</text>
+      <text x="347" y="104" font-family="ui-monospace, monospace" font-size="10.5" fill="#6EE7B7">http://site:5000</text>
+      <text x="347" y="124" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">{ orders: [...] }</text>
+
+      <!-- Error Bar -->
+      <rect x="16" y="158" width="485" height="26" rx="5" fill="#1F0E14"/>
+      <text x="258" y="175" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FCA5A5">
+        No 'Access-Control-Allow-Origin' header on preflight OPTIONS / GET response
+      </text>
+    </g>
+
+    <!-- SOLUTION A: Explicit CORS Permission Slip -->
+    <g transform="translate(24, 262)">
+      <rect width="517" height="122" rx="10" fill="#0E172A" stroke="#2B59FF" stroke-width="1.4"/>
+      <rect x="16" y="14" width="96" height="20" rx="4" fill="url(#signalBlue)"/>
+      <text x="64" y="28" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#E6ECFF">FIX A: CORS</text>
+      <text x="124" y="28" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#E6ECFF">
+        Kitchen Signs Permission Slip (Allowlist)
+      </text>
+
+      <text x="16" y="54" font-family="ui-monospace, monospace" font-size="10.5" fill="#7DD3FC">
+        1. Browser Preflight:  OPTIONS /api/orders  (Origin: https://bhukkadbites.in)
+      </text>
+      <text x="16" y="75" font-family="ui-monospace, monospace" font-size="10.5" fill="#34D399">
+        2. API Responds 204:   Access-Control-Allow-Origin: https://bhukkadbites.in
+      </text>
+      <text x="16" y="96" font-family="ui-monospace, monospace" font-size="10.5" fill="#9DB7FF">
+        3. Browser Permits:    POST /api/orders -&gt; 201 Created  { orderId: 402 }
+      </text>
+    </g>
+
+    <!-- SOLUTION B: Nginx One-Counter Same-Origin Gateway -->
+    <g transform="translate(24, 400)">
+      <rect width="517" height="162" rx="10" fill="#091D17" stroke="#10B981" stroke-width="1.5"/>
+      <rect x="16" y="14" width="126" height="20" rx="4" fill="#065F46"/>
+      <text x="79" y="28" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#A7F3D0">FIX B: SAME-ORIGIN</text>
+      <text x="154" y="28" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#E6ECFF">
+        Nginx Ek Counter ke Peeche (Zero CORS Needed!)
+      </text>
+
+      <!-- Single Origin Box -->
+      <rect x="16" y="46" width="160" height="62" rx="7" fill="#0B0D12" stroke="#34D399" stroke-width="1.2"/>
+      <text x="96" y="68" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#E6ECFF">Browser Sees 1 Origin</text>
+      <text x="96" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#34D399">https://bhukkadbites.in</text>
+
+      <!-- Arrow to Nginx -->
+      <line x1="178" y1="77" x2="206" y2="77" stroke="#10B981" stroke-width="2"/>
+      <polygon points="206,72 216,77 206,82" fill="#10B981"/>
+
+      <!-- Nginx Router Box -->
+      <rect x="218" y="46" width="110" height="62" rx="7" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="273" y="72" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">NGINX</text>
+      <text x="273" y="90" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#9DB7FF">Port 443</text>
+
+      <!-- Split Arrows to Internal Ports -->
+      <line x1="330" y1="62" x2="362" y2="56" stroke="#38BDF8" stroke-width="1.8"/>
+      <line x1="330" y1="92" x2="362" y2="98" stroke="#34D399" stroke-width="1.8"/>
+
+      <rect x="364" y="40" width="137" height="30" rx="5" fill="#0B0D12" stroke="#38BDF8" stroke-width="1"/>
+      <text x="432" y="59" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#7DD3FC">/ -&gt; 127.0.0.1:3000</text>
+
+      <rect x="364" y="82" width="137" height="30" rx="5" fill="#0B0D12" stroke="#34D399" stroke-width="1"/>
+      <text x="432" y="101" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#6EE7B7">/api -&gt; 127.0.0.1:5000</text>
+
+      <!-- Bottom Green Banner -->
+      <rect x="16" y="122" width="485" height="26" rx="5" fill="#064E3B"/>
+      <text x="258" y="139" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#A7F3D0">
+        Same Scheme + Same Host + Same Port (443) = 100% Same-Origin!
+      </text>
+    </g>
+  </g>
+</svg>

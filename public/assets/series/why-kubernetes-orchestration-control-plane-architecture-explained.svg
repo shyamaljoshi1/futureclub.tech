@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad24" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="signalBlue24" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B59FF"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <pattern id="grid24" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas Background &amp; Grid -->
+  <rect width="1200" height="675" fill="url(#bgGrad24)"/>
+  <rect width="1200" height="675" fill="url(#grid24)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="200" cy="180" r="270" fill="#2B59FF" opacity="0.14" filter="blur(85px)"/>
+  <circle cx="910" cy="330" r="300" fill="#2B59FF" opacity="0.12" filter="blur(90px)"/>
+  <circle cx="950" cy="540" r="190" fill="#10B981" opacity="0.08" filter="blur(70px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(60, 48)">
+    <rect width="312" height="32" rx="16" fill="#131B2E" stroke="#2B59FF" stroke-width="1.2"/>
+    <circle cx="16" cy="16" r="4.5" fill="#10B981"/>
+    <text x="28" y="21" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 24</text>
+
+    <text x="0" y="74" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#E6ECFF" letter-spacing="-0.5">
+      "Compose Kaafi
+    </text>
+    <text x="0" y="114" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#E6ECFF" letter-spacing="-0.5">
+      Kyun Nahi Hai?"
+    </text>
+    <text x="0" y="150" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#9DB7FF" letter-spacing="-0.2">
+      Why Kubernetes &amp; Control Plane Architecture
+    </text>
+
+    <text x="0" y="180" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">
+      Multi-node orchestration when 1 machine isn't enough
+    </text>
+
+    <!-- Problem Box -->
+    <g transform="translate(0, 202)">
+      <rect width="475" height="76" rx="8" fill="#1A1219" stroke="#F43F5E" stroke-width="1.4" stroke-dasharray="4,3"/>
+      <text x="16" y="24" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FDA4AF" letter-spacing="1">PROBLEM #24 SOLVED: SINGLE-HOST LIMIT</text>
+      <text x="16" y="45" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#E6ECFF">
+        4 servers, 10 containers. Raat 3 baje ek container mara,
+      </text>
+      <text x="16" y="63" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#FCA5A5">
+        aur 6 ghante kisi ko pata hi nahi chala! (No self-healing)
+      </text>
+    </g>
+
+    <!-- 3 Orchestra Conductor Rules -->
+    <g transform="translate(0, 306)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">ORCHESTRA KA CONDUCTOR — 3 RULES</text>
+
+      <g transform="translate(0, 16)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Desired State Sheet: <tspan font-weight="500" fill="#94A3B8">Declare YAML; stop SSH scripting</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 52)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Control Loop: <tspan font-weight="500" fill="#94A3B8">Musician stops -&gt; instant replacement</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 88)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Smart Scheduler: <tspan font-weight="500" fill="#94A3B8">Assigns Worker Node stages by CPU/RAM</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Terminal Pill -->
+    <g transform="translate(0, 444)">
+      <rect width="475" height="42" rx="8" fill="#111318" stroke="#2B59FF" stroke-opacity="0.5" stroke-width="1.2"/>
+      <circle cx="16" cy="21" r="4" fill="#EF4444"/>
+      <circle cx="28" cy="21" r="4" fill="#F59E0B"/>
+      <circle cx="40" cy="21" r="4" fill="#10B981"/>
+      <text x="56" y="25" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#9DB7FF">
+        Desired State (YAML) -&gt; Control Plane -&gt; Worker Nodes
+      </text>
+    </g>
+
+    <text x="0" y="534" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+      @thefutureguyy.ai • Comment "K8S" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: Orchestra Conductor K8s Architecture -->
+  <g transform="translate(570, 42)">
+    <rect width="570" height="590" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+
+    <text x="22" y="30" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">
+      KUBERNETES ARCHITECTURE — CONDUCTOR &amp; STAGES
+    </text>
+
+    <!-- Compose vs K8s Comparison Strip -->
+    <g transform="translate(22, 46)">
+      <rect width="256" height="62" rx="8" fill="#1A1219" stroke="#F43F5E" stroke-width="1.2"/>
+      <text x="14" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FDA4AF">DOCKER COMPOSE (1 HOST)</text>
+      <text x="14" y="40" font-family="ui-monospace, monospace" font-size="10" fill="#CBD5E1">Single VM only • No node failover</text>
+      <text x="14" y="54" font-family="ui-monospace, monospace" font-size="10" fill="#FB7185">Cron + SSH scripts collapse at scale</text>
+
+      <rect x="270" y="0" width="256" height="62" rx="8" fill="#0B2220" stroke="#10B981" stroke-width="1.2"/>
+      <text x="284" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#34D399">KUBERNETES / AWS EKS</text>
+      <text x="284" y="40" font-family="ui-monospace, monospace" font-size="10" fill="#E6ECFF">Multi-node scheduling &amp; self-healing</text>
+      <text x="284" y="54" font-family="ui-monospace, monospace" font-size="10" fill="#A7F3D0">Note: Small 1-VM apps don't need K8s!</text>
+    </g>
+
+    <!-- Control Plane (The Conductor's Brain) -->
+    <g transform="translate(22, 126)">
+      <rect width="526" height="178" rx="10" fill="#13224A" stroke="#2B59FF" stroke-width="1.6"/>
+      <rect x="14" y="12" width="166" height="22" rx="4" fill="url(#signalBlue24)"/>
+      <text x="97" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#E6ECFF">CONTROL PLANE (EKS)</text>
+      <text x="192" y="28" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">
+        ORCHESTRA CONDUCTOR'S BRAIN
+      </text>
+
+      <!-- 4 Control Plane Components -->
+      <rect x="14" y="46" width="242" height="54" rx="6" fill="#0B0D12" stroke="#38BDF8" stroke-width="1.1"/>
+      <text x="26" y="66" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#38BDF8">kube-apiserver</text>
+      <text x="26" y="84" font-family="system-ui, sans-serif" font-size="10.5" fill="#CBD5E1">Front door REST API for kubectl &amp; nodes</text>
+
+      <rect x="270" y="46" width="242" height="54" rx="6" fill="#0B0D12" stroke="#818CF8" stroke-width="1.1"/>
+      <text x="282" y="66" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#A5B4FC">etcd (Desired State Sheet)</text>
+      <text x="282" y="84" font-family="system-ui, sans-serif" font-size="10.5" fill="#CBD5E1">Cluster memory storing replicas &amp; state</text>
+
+      <rect x="14" y="110" width="242" height="54" rx="6" fill="#0B0D12" stroke="#10B981" stroke-width="1.1"/>
+      <text x="26" y="130" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#34D399">kube-controller-manager</text>
+      <text x="26" y="148" font-family="system-ui, sans-serif" font-size="10.5" fill="#CBD5E1">Continuous Control Loop: Actual == Desired</text>
+
+      <rect x="270" y="110" width="242" height="54" rx="6" fill="#0B0D12" stroke="#F59E0B" stroke-width="1.1"/>
+      <text x="282" y="130" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#FBBF24">kube-scheduler</text>
+      <text x="282" y="148" font-family="system-ui, sans-serif" font-size="10.5" fill="#CBD5E1">Places Pods on best-fit Worker Node</text>
+    </g>
+
+    <!-- Arrows down to 3 Worker Nodes -->
+    <line x1="110" y1="304" x2="110" y2="338" stroke="#2B59FF" stroke-width="2"/>
+    <polygon points="105,336 110,346 115,336" fill="#2B59FF"/>
+
+    <line x1="285" y1="304" x2="285" y2="338" stroke="#2B59FF" stroke-width="2"/>
+    <polygon points="280,336 285,346 290,336" fill="#2B59FF"/>
+
+    <line x1="460" y1="304" x2="460" y2="338" stroke="#10B981" stroke-width="2"/>
+    <polygon points="455,336 460,346 465,336" fill="#10B981"/>
+
+    <text x="285" y="328" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#9DB7FF">
+      Reconcile &amp; Reschedule Across Stages
+    </text>
+
+    <!-- 3 Worker Nodes -->
+    <g transform="translate(22, 348)">
+      <!-- Node 1 -->
+      <rect width="166" height="172" rx="8" fill="#0F1F38" stroke="#334155" stroke-width="1.3"/>
+      <text x="12" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">WORKER NODE 1</text>
+      <rect x="12" y="32" width="142" height="36" rx="5" fill="#0B0D12" stroke="#2B59FF" stroke-width="1"/>
+      <text x="83" y="48" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#E6ECFF">kubelet + kube-proxy</text>
+      <text x="83" y="62" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#94A3B8">containerd runtime</text>
+      <rect x="12" y="78" width="142" height="36" rx="5" fill="#062B23" stroke="#10B981" stroke-width="1"/>
+      <text x="83" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">API Pod (Running)</text>
+      <rect x="12" y="122" width="142" height="36" rx="5" fill="#062B23" stroke="#10B981" stroke-width="1"/>
+      <text x="83" y="144" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">Web Pod (Running)</text>
+
+      <!-- Node 2 (Crashed Container -> Respawning) -->
+      <rect x="180" y="0" width="166" height="172" rx="8" fill="#0F1F38" stroke="#F43F5E" stroke-width="1.3"/>
+      <text x="192" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FDA4AF">WORKER NODE 2</text>
+      <rect x="192" y="32" width="142" height="36" rx="5" fill="#0B0D12" stroke="#2B59FF" stroke-width="1"/>
+      <text x="263" y="48" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#E6ECFF">kubelet + kube-proxy</text>
+      <text x="263" y="62" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#94A3B8">Reports Crash to API</text>
+      <rect x="192" y="78" width="142" height="36" rx="5" fill="#1A1219" stroke="#F43F5E" stroke-width="1" stroke-dasharray="3,2"/>
+      <text x="263" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FB7185">3 AM Pod Crashed!</text>
+      <rect x="192" y="122" width="142" height="36" rx="5" fill="#062B23" stroke="#10B981" stroke-width="1"/>
+      <text x="263" y="144" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">Worker Pod (Running)</text>
+
+      <!-- Node 3 (Auto-healed Replacement) -->
+      <rect x="360" y="0" width="166" height="172" rx="8" fill="#0B2220" stroke="#10B981" stroke-width="1.4"/>
+      <text x="372" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#34D399">WORKER NODE 3</text>
+      <rect x="372" y="32" width="142" height="36" rx="5" fill="#0B0D12" stroke="#2B59FF" stroke-width="1"/>
+      <text x="443" y="48" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#E6ECFF">kubelet + kube-proxy</text>
+      <text x="443" y="62" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" fill="#94A3B8">Healthy Capacity</text>
+      <rect x="372" y="78" width="142" height="36" rx="5" fill="#062B23" stroke="#34D399" stroke-width="1.4"/>
+      <text x="443" y="100" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#34D399">+ New API Pod (5s)</text>
+      <rect x="372" y="122" width="142" height="36" rx="5" fill="#062B23" stroke="#10B981" stroke-width="1"/>
+      <text x="443" y="144" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">Auth Pod (Running)</text>
+    </g>
+
+    <!-- Bottom Loop Status -->
+    <g transform="translate(22, 534)">
+      <rect width="526" height="38" rx="6" fill="#0B0D12" stroke="#2B59FF" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="263" y="23" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#9DB7FF">
+        CONTROL LOOP: Observe -&gt; Diff (Actual != Desired) -&gt; Act (Reschedule)
+      </text>
+    </g>
+  </g>
+</svg>

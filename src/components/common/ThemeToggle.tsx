@@ -14,12 +14,12 @@ export const ThemeToggle: React.FC<ThemeToggleProps> = ({ className = '' }) => {
       type="button"
       onClick={toggleTheme}
       aria-label={`Switch to ${theme === 'light' ? 'dark' : 'light'} theme`}
-      className={`p-2 rounded border border-[#e5e5e0] dark:border-[#22252c] text-[#5e626d] dark:text-[#8e93a0] hover:text-[#111215] dark:hover:text-[#f4f4f5] hover:bg-[#f4f4f0] dark:hover:bg-[#1c1f24] transition-colors ${className}`}
+      className={`w-11 h-11 rounded-full bg-white dark:bg-[#111318] border border-[#E2E4EA] dark:border-[#252832] flex items-center justify-center text-[#111318] dark:text-[#F4F5F8] hover:bg-[#F4F5F8] dark:hover:bg-[#181B22] transition-colors ${className}`}
     >
       {theme === 'light' ? (
-        <Moon className="w-4 h-4" aria-hidden="true" />
+        <Moon className="w-[18px] h-[18px]" aria-hidden="true" />
       ) : (
-        <Sun className="w-4 h-4" aria-hidden="true" />
+        <Sun className="w-[18px] h-[18px]" aria-hidden="true" />
       )}
     </button>
   );

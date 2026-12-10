@@ -28,7 +28,7 @@ export const LegalPage: React.FC = () => {
   }, [pageType, pathname, site]);
 
   return (
-    <div className="max-w-3xl mx-auto space-y-8">
+    <div className="max-w-3xl mx-auto space-y-6">
       <Breadcrumbs
         items={[
           {
@@ -44,23 +44,23 @@ export const LegalPage: React.FC = () => {
       />
 
       {/* Verification notice for owner */}
-      <div className="p-4 rounded border border-amber-200 dark:border-amber-900/60 bg-amber-50 dark:bg-amber-950/40 text-xs text-amber-900 dark:text-amber-300 leading-relaxed">
+      <div className="p-5 rounded-[20px] bg-[#E6ECFF] dark:bg-[#182348] text-[13px] text-[#1F3FC2] dark:text-[#9DB7FF] leading-relaxed">
         <strong>Editorial Note for Site Owner:</strong> This document serves as a baseline legal template tailored for Google AdSense and directory compliance. Review and verify business-specific contact details or local jurisdiction requirements prior to public monetization review.
       </div>
 
       {pageType === 'privacy' && (
-        <article className="space-y-6 text-sm sm:text-base text-[#5e626d] dark:text-[#8e93a0] leading-relaxed">
-          <header className="space-y-2 pb-6">
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111215] dark:text-[#f4f4f5]">
+        <article className="bg-white dark:bg-[#111318] rounded-[28px] p-7 sm:p-11 space-y-7 text-[15.5px] text-[#3A3D46] dark:text-[#D4D6DC] leading-[1.7]">
+          <header className="space-y-3">
+            <span className="fc-pill bg-[#F4F5F8] dark:bg-[#181B22] text-[#62666F] dark:text-[#A3A6AF]">
+              Last Updated: November 1, 2026
+            </span>
+            <h1 className="text-3xl sm:text-[40px] font-semibold tracking-[-0.03em] text-[#111318] dark:text-[#F4F5F8] leading-[1.1]">
               Privacy Policy
             </h1>
-            <p className="text-xs text-[#888d99] dark:text-[#636773]">
-              Last Updated: November 1, 2026
-            </p>
           </header>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
               1. Information We Collect
             </h2>
             <p>
@@ -72,20 +72,29 @@ export const LegalPage: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
-              2. Cookies & Advertising Technologies
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
+              2. Cookies &amp; Advertising Technologies
             </h2>
             <p>
               We may partner with third-party advertising networks, specifically <strong>Google AdSense</strong>. Google, as a third-party vendor, uses cookies to serve advertisements on our site based on a user&apos;s prior visits to this website or other websites on the internet.
             </p>
             <p>
-              Google&apos;s use of advertising cookies enables it and its partners to serve ads to our users based on their visit to our sites and/or other sites on the Internet. Users may opt out of personalized advertising by visiting Google Ads Settings (<a href="https://adssettings.google.com/" target="_blank" rel="noopener noreferrer" className="underline text-[#1e3a8a] dark:text-[#3b82f6]">https://adssettings.google.com/</a>).
+              Google&apos;s use of advertising cookies enables it and its partners to serve ads to our users based on their visit to our sites and/or other sites on the Internet. Users may opt out of personalized advertising by visiting Google Ads Settings (
+              <a
+                href="https://adssettings.google.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline text-[#2B59FF] dark:text-[#9DB7FF] font-medium"
+              >
+                https://adssettings.google.com/
+              </a>
+              ).
             </p>
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
-              3. Third-Party Links & AI Tools
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
+              3. Third-Party Links &amp; AI Tools
             </h2>
             <p>
               Our directory contains links to external artificial intelligence tools, platforms, and resources operated by third parties (e.g. OpenAI, Anthropic, Midjourney). Once you click an external link, you leave our platform. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
@@ -93,29 +102,36 @@ export const LegalPage: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
               4. Contact Us
             </h2>
             <p>
-              If you have any questions about this Privacy Policy, please contact us at <a href={`mailto:${site.contactEmail}`} className="underline text-[#1e3a8a] dark:text-[#3b82f6] font-medium">{site.contactEmail}</a>.
+              If you have any questions about this Privacy Policy, please contact us at{' '}
+              <a
+                href={`mailto:${site.contactEmail}`}
+                className="underline text-[#2B59FF] dark:text-[#9DB7FF] font-semibold"
+              >
+                {site.contactEmail}
+              </a>
+              .
             </p>
           </section>
         </article>
       )}
 
       {pageType === 'terms' && (
-        <article className="space-y-6 text-sm sm:text-base text-[#5e626d] dark:text-[#8e93a0] leading-relaxed">
-          <header className="space-y-2 pb-6">
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111215] dark:text-[#f4f4f5]">
+        <article className="bg-white dark:bg-[#111318] rounded-[28px] p-7 sm:p-11 space-y-7 text-[15.5px] text-[#3A3D46] dark:text-[#D4D6DC] leading-[1.7]">
+          <header className="space-y-3">
+            <span className="fc-pill bg-[#F4F5F8] dark:bg-[#181B22] text-[#62666F] dark:text-[#A3A6AF]">
+              Last Updated: November 1, 2026
+            </span>
+            <h1 className="text-3xl sm:text-[40px] font-semibold tracking-[-0.03em] text-[#111318] dark:text-[#F4F5F8] leading-[1.1]">
               Terms of Service
             </h1>
-            <p className="text-xs text-[#888d99] dark:text-[#636773]">
-              Last Updated: November 1, 2026
-            </p>
           </header>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
               1. Acceptance of Terms
             </h2>
             <p>
@@ -124,8 +140,8 @@ export const LegalPage: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
-              2. Informational Purpose & Prompt Usage
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
+              2. Informational Purpose &amp; Prompt Usage
             </h2>
             <p>
               All prompts, tool evaluations, and educational guides provided on The Future Guy AI are provided for personal and educational use. While prompts are tested for performance, generative AI model outputs are inherently non-deterministic. We do not guarantee specific business outcomes, viral reach, or computational accuracy from executing listed prompts.
@@ -133,8 +149,8 @@ export const LegalPage: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
-              3. Intellectual Property & Trademarks
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
+              3. Intellectual Property &amp; Trademarks
             </h2>
             <p>
               Trademarks, brand names, product logos, and screenshots displayed on this website belong to their respective corporate owners (e.g., ChatGPT is a trademark of OpenAI, Claude of Anthropic). Our use of these marks is strictly for identification and editorial commentary purposes.
@@ -142,7 +158,7 @@ export const LegalPage: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
               4. Changes to Terms
             </h2>
             <p>
@@ -153,18 +169,18 @@ export const LegalPage: React.FC = () => {
       )}
 
       {pageType === 'disclaimer' && (
-        <article className="space-y-6 text-sm sm:text-base text-[#5e626d] dark:text-[#8e93a0] leading-relaxed">
-          <header className="space-y-2 pb-6">
-            <h1 className="text-3xl sm:text-4xl font-extrabold text-[#111215] dark:text-[#f4f4f5]">
-              Disclaimer & Disclosure
-            </h1>
-            <p className="text-xs text-[#888d99] dark:text-[#636773]">
+        <article className="bg-white dark:bg-[#111318] rounded-[28px] p-7 sm:p-11 space-y-7 text-[15.5px] text-[#3A3D46] dark:text-[#D4D6DC] leading-[1.7]">
+          <header className="space-y-3">
+            <span className="fc-pill bg-[#F4F5F8] dark:bg-[#181B22] text-[#62666F] dark:text-[#A3A6AF]">
               Last Updated: November 1, 2026
-            </p>
+            </span>
+            <h1 className="text-3xl sm:text-[40px] font-semibold tracking-[-0.03em] text-[#111318] dark:text-[#F4F5F8] leading-[1.1]">
+              Disclaimer &amp; Disclosure
+            </h1>
           </header>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
               1. Affiliate Disclosure
             </h2>
             <p>
@@ -176,8 +192,8 @@ export const LegalPage: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
-              2. Tool Pricing & Availability Disclaimer
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
+              2. Tool Pricing &amp; Availability Disclaimer
             </h2>
             <p>
               AI software platforms change their pricing tiers, free quotas, and feature availability frequently. While we strive to maintain up-to-date pricing tags (Free, Freemium, Paid), you must always verify the current pricing directly on the official vendor&apos;s website before subscribing.
@@ -185,7 +201,7 @@ export const LegalPage: React.FC = () => {
           </section>
 
           <section className="space-y-3">
-            <h2 className="text-xl font-bold text-[#111215] dark:text-[#f4f4f5]">
+            <h2 className="text-[20px] font-semibold text-[#111318] dark:text-[#F4F5F8]">
               3. General AI Advice Disclaimer
             </h2>
             <p>

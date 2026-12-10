@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Search, Sparkles } from 'lucide-react';
+import { Search, X } from 'lucide-react';
 import { NewsItem } from '@/types/content';
 import { NewsCard } from './NewsCard';
 
@@ -27,18 +27,18 @@ export const NewsGrid: React.FC<NewsGridProps> = ({ newsList, categories }) => {
   });
 
   return (
-    <div className="space-y-8">
-      {/* Search and Category Filters */}
-      <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-4">
+    <div className="space-y-6">
+      {/* Search and Category Filters Bento Bar */}
+      <div className="flex flex-col md:flex-row items-stretch md:items-center justify-between gap-3 bg-white dark:bg-[#111318] rounded-[24px] p-3 border border-[#E2E4EA] dark:border-[#252832]">
         {/* Category Pills */}
-        <div className="flex items-center space-x-2 overflow-x-auto pb-2 md:pb-0 scrollbar-none">
+        <div className="flex items-center gap-2 overflow-x-auto pb-1 md:pb-0 scrollbar-none">
           <button
             type="button"
             onClick={() => setSelectedCategory('all')}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-colors ${
+            className={`h-9 px-4 rounded-full text-[13px] font-semibold whitespace-nowrap transition-colors ${
               selectedCategory === 'all'
-                ? 'bg-[#111215] dark:bg-[#f4f4f5] text-white dark:text-[#111215]'
-                : 'bg-[#f4f4f0] dark:bg-[#1a1e26] text-[#5e626d] dark:text-[#8e93a0] hover:text-[#111215] dark:hover:text-[#f4f4f5]'
+                ? 'bg-[#111318] dark:bg-[#F4F5F8] text-white dark:text-[#111318]'
+                : 'bg-[#F4F5F8] dark:bg-[#181B22] text-[#62666F] dark:text-[#A3A6AF] hover:text-[#111318] dark:hover:text-[#F4F5F8]'
             }`}
           >
             All News ({newsList.length})
@@ -48,10 +48,10 @@ export const NewsGrid: React.FC<NewsGridProps> = ({ newsList, categories }) => {
               key={cat}
               type="button"
               onClick={() => setSelectedCategory(cat)}
-              className={`px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-colors ${
+              className={`h-9 px-4 rounded-full text-[13px] font-semibold whitespace-nowrap transition-colors ${
                 selectedCategory === cat
-                  ? 'bg-[#111215] dark:bg-[#f4f4f5] text-white dark:text-[#111215]'
-                  : 'bg-[#f4f4f0] dark:bg-[#1a1e26] text-[#5e626d] dark:text-[#8e93a0] hover:text-[#111215] dark:hover:text-[#f4f4f5]'
+                  ? 'bg-[#111318] dark:bg-[#F4F5F8] text-white dark:text-[#111318]'
+                  : 'bg-[#F4F5F8] dark:bg-[#181B22] text-[#62666F] dark:text-[#A3A6AF] hover:text-[#111318] dark:hover:text-[#F4F5F8]'
               }`}
             >
               {cat}
@@ -59,29 +59,43 @@ export const NewsGrid: React.FC<NewsGridProps> = ({ newsList, categories }) => {
           ))}
         </div>
 
-        {/* Search Input */}
-        <div className="relative w-full md:w-72">
-          <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-[#888d99]" />
+        {/* Pill Search Input */}
+        <div className="relative w-full md:w-72 flex-shrink-0">
+          <Search
+            className="w-4 h-4 absolute left-3.5 top-1/2 -translate-y-1/2 text-[#8A8E98]"
+            aria-hidden="true"
+          />
           <input
             type="text"
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search news..."
-            className="w-full pl-9 pr-4 py-2 rounded-lg bg-[#f4f4f0] dark:bg-[#141619] border border-transparent dark:border-[#22252c] text-sm text-[#111215] dark:text-[#f4f4f5] focus:outline-none focus:ring-1 focus:ring-[#3b82f6]"
+            aria-label="Search news articles"
+            className="w-full h-10 pl-10 pr-9 rounded-full bg-[#F4F5F8] dark:bg-[#181B22] border border-[#E2E4EA] dark:border-[#252832] text-sm text-[#111318] dark:text-[#F4F5F8] placeholder-[#8A8E98] dark:placeholder-[#7C808A] focus:outline-none focus:border-[#2B59FF]"
           />
+          {searchQuery && (
+            <button
+              type="button"
+              onClick={() => setSearchQuery('')}
+              aria-label="Clear news search"
+              className="absolute right-3 top-1/2 -translate-y-1/2 text-[#8A8E98] hover:text-[#111318] dark:hover:text-[#F4F5F8]"
+            >
+              <X className="w-4 h-4" aria-hidden="true" />
+            </button>
+          )}
         </div>
       </div>
 
       {/* Grid */}
       {filteredNews.length > 0 ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {filteredNews.map((article) => (
             <NewsCard key={article.id} article={article} />
           ))}
         </div>
       ) : (
-        <div className="text-center py-16 bg-[#ffffff] dark:bg-[#111317] rounded-xl border border-[#e5e7eb] dark:border-[#222631] p-8">
-          <p className="text-base text-[#5e626d] dark:text-[#8e93a0] mb-3">
+        <div className="text-center py-16 bg-white dark:bg-[#111318] rounded-[28px] border border-[#E2E4EA] dark:border-[#252832] p-8">
+          <p className="text-base text-[#62666F] dark:text-[#A3A6AF] mb-4">
             No news articles found matching your criteria.
           </p>
           <button
@@ -90,7 +104,7 @@ export const NewsGrid: React.FC<NewsGridProps> = ({ newsList, categories }) => {
               setSelectedCategory('all');
               setSearchQuery('');
             }}
-            className="text-sm font-semibold text-[#1e3a8a] dark:text-[#3b82f6] hover:underline"
+            className="fc-btn bg-[#2B59FF] text-white hover:bg-[#1F3FC2]"
           >
             Clear filters
           </button>
@@ -99,4 +113,3 @@ export const NewsGrid: React.FC<NewsGridProps> = ({ newsList, categories }) => {
     </div>
   );
 };
-

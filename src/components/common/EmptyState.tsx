@@ -17,22 +17,22 @@ export const EmptyState: React.FC<EmptyStateProps> = ({
   return (
     <div
       data-ui="empty-state"
-      className="py-16 px-4 text-center rounded-lg my-8 bg-[#f4f4f0] dark:bg-[#111317]"
+      className="bg-white dark:bg-[#111318] border border-transparent dark:border-[#252832] rounded-[24px] p-12 text-center my-8 transition-colors"
     >
-      <div className="w-12 h-12 mx-auto rounded-full bg-[#f4f4f0] dark:bg-[#1c1f24] flex items-center justify-center text-[#5e626d] dark:text-[#8e93a0] mb-4">
-        <SearchX className="w-6 h-6" />
+      <div className="w-14 h-14 mx-auto rounded-full bg-[#F4F5F8] dark:bg-[#181B22] flex items-center justify-center text-[#62666F] dark:text-[#A3A6AF] mb-4">
+        <SearchX className="w-6 h-6" aria-hidden="true" />
       </div>
-      <h3 className="text-base font-semibold text-[#111215] dark:text-[#f4f4f5] mb-1">
+      <h3 className="text-lg font-semibold tracking-[-0.02em] text-[#111318] dark:text-[#F4F5F8] mb-1.5">
         {title}
       </h3>
-      <p className="text-sm text-[#5e626d] dark:text-[#8e93a0] max-w-sm mx-auto mb-6">
+      <p className="text-sm text-[#62666F] dark:text-[#A3A6AF] max-w-sm mx-auto mb-6 leading-relaxed">
         {description}
       </p>
       {actionText && onAction && (
         <button
           type="button"
           onClick={onAction}
-          className="inline-flex items-center px-4 py-2 text-xs font-semibold rounded bg-[#111215] text-[#ffffff] dark:bg-[#f4f4f5] dark:text-[#111215] hover:opacity-90 transition-opacity"
+          className="inline-flex items-center justify-center h-[42px] px-5 text-sm font-semibold rounded-full bg-[#111318] text-white dark:bg-[#2B59FF] dark:text-white hover:opacity-90 transition-opacity"
         >
           {actionText}
         </button>

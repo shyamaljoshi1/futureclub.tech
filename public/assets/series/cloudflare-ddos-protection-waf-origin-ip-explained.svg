@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bg15" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1D3A8A"/>
+      <stop offset="100%" stop-color="#13224A"/>
+    </linearGradient>
+    <linearGradient id="originGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064E3B" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#022C22" stop-opacity="0.95"/>
+    </linearGradient>
+    <pattern id="grid15" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Background &amp; Grid -->
+  <rect width="1200" height="675" fill="url(#bg15)"/>
+  <rect width="1200" height="675" fill="url(#grid15)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="200" cy="180" r="270" fill="#2B59FF" opacity="0.14" filter="blur(85px)"/>
+  <circle cx="880" cy="330" r="280" fill="#EF4444" opacity="0.08" filter="blur(90px)"/>
+  <circle cx="1010" cy="480" r="220" fill="#10B981" opacity="0.09" filter="blur(75px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 55)">
+    <!-- Series Pill -->
+    <rect width="305" height="32" rx="16" fill="#131B2E" stroke="#2B59FF" stroke-width="1.3"/>
+    <circle cx="16" cy="16" r="4.5" fill="#10B981"/>
+    <text x="28" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 15</text>
+
+    <!-- Hook Headline -->
+    <text x="0" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "Ek Server, Ek IP,
+    </text>
+    <text x="0" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="35" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      10 Lakh Fake Requests!"
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="162" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#CBD5E1">
+      Cloudflare: Server Ke Aage Bodyguard (WAF &amp; DDoS)
+    </text>
+
+    <!-- Problem Box -->
+    <g transform="translate(0, 188)">
+      <rect width="475" height="72" rx="10" fill="#1A1219" stroke="#F87171" stroke-width="1.4" stroke-dasharray="5,3"/>
+      <text x="16" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#FCA5A5" letter-spacing="1">PROBLEM #15 SOLVED: EXPOSED ORIGIN IP &amp; BOTNET FLOOD</text>
+      <text x="16" y="49" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600" fill="#E6ECFF">
+        Bigger server fail hota hai—botnet 10L se 1Cr requests pe chala jaata hai!
+      </text>
+    </g>
+
+    <!-- 3 Bodyguard Rules -->
+    <g transform="translate(0, 290)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">THE BODYGUARD ARCHITECTURE — 3 GOLDEN RULES</text>
+
+      <!-- Rule 1 -->
+      <g transform="translate(0, 18)">
+        <rect width="26" height="26" rx="13" fill="#162244" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Proxied Edge: <tspan font-weight="500" fill="#94A3B8">Har mulaqat Cloudflare Anycast se hoke</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 2 -->
+      <g transform="translate(0, 56)">
+        <rect width="26" height="26" rx="13" fill="#2A121A" stroke="#F87171" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#FCA5A5">2</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          WAF &amp; Scrubbing: <tspan font-weight="500" fill="#94A3B8">1M flood &amp; SQLi darwaze pe hi blocked</tspan>
+        </text>
+      </g>
+
+      <!-- Rule 3 -->
+      <g transform="translate(0, 94)">
+        <rect width="26" height="26" rx="13" fill="#064E3B" stroke="#34D399" stroke-width="1.2"/>
+        <text x="13" y="17" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#6EE7B7">3</text>
+        <text x="36" y="17" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Origin Lockdown: <tspan font-weight="500" fill="#94A3B8">IP hidden + Full (Strict) TLS + CF Allowlist</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Terminal Pill -->
+    <g transform="translate(0, 442)">
+      <rect width="475" height="44" rx="8" fill="#141B2D" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="18" cy="22" r="4.5" fill="#10B981"/>
+      <text x="32" y="27" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#E6ECFF">
+        ufw allow from 173.245.48.0/20 to any port 443
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <text x="0" y="535" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#94A3B8">
+      @thefutureguyy.ai • Comment "CLOUDFLARE" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: DDoS Scrubbing &amp; Origin Shield Diagram -->
+  <g transform="translate(575, 48)">
+    <rect width="565" height="580" rx="14" fill="#111318" stroke="#23293A" stroke-width="1.5"/>
+
+    <text x="24" y="34" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">
+      REVERSE PROXY BODYGUARD — DDOS SCRUBBING &amp; ORIGIN LOCKDOWN
+    </text>
+
+    <!-- Incoming Traffic Split (Top) -->
+    <!-- Red Botnet Flood -->
+    <g transform="translate(24, 56)">
+      <rect width="248" height="86" rx="10" fill="#2A0B14" stroke="#EF4444" stroke-width="1.4"/>
+      <rect x="14" y="12" width="118" height="20" rx="4" fill="#7F1D1D"/>
+      <text x="73" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#FECACA">BOTNET FLOOD</text>
+      <text x="14" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="900" fill="#F87171">1,000,000 Req/s</text>
+      <text x="14" y="72" font-family="ui-monospace, monospace" font-size="10.5" fill="#FCA5A5">SYN Flood + L7 /api Spam + SQLi</text>
+    </g>
+
+    <!-- Blue Legit Users -->
+    <g transform="translate(293, 56)">
+      <rect width="248" height="86" rx="10" fill="#0F1C3A" stroke="#2B59FF" stroke-width="1.4"/>
+      <rect x="14" y="12" width="118" height="20" rx="4" fill="#1E3A8A"/>
+      <text x="73" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#BFDBFE">REAL CUSTOMERS</text>
+      <text x="14" y="52" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="900" fill="#E6ECFF">Clean Orders</text>
+      <text x="14" y="72" font-family="ui-monospace, monospace" font-size="10.5" fill="#9DB7FF">GET /menu • POST /checkout</text>
+    </g>
+
+    <!-- Flood Arrows (Red) hitting Shield -->
+    <g stroke="#EF4444" stroke-width="2">
+      <line x1="80" y1="142" x2="115" y2="190"/>
+      <line x1="148" y1="142" x2="165" y2="190"/>
+      <line x1="216" y1="142" x2="215" y2="190"/>
+    </g>
+    <polygon points="109,188 119,196 121,184" fill="#EF4444"/>
+    <polygon points="159,187 167,196 171,185" fill="#EF4444"/>
+    <polygon points="209,187 216,196 221,186" fill="#EF4444"/>
+
+    <!-- Clean Arrows (Blue) entering Shield -->
+    <line x1="417" y1="142" x2="417" y2="190" stroke="#3B82F6" stroke-width="2.5"/>
+    <polygon points="411,186 417,197 423,186" fill="#3B82F6"/>
+
+    <!-- MIDDLE LAYER: Cloudflare Bodyguard Shield -->
+    <g transform="translate(24, 200)">
+      <rect width="517" height="158" rx="12" fill="url(#shieldGrad)" stroke="#2B59FF" stroke-width="1.8"/>
+
+      <!-- Header Strip -->
+      <rect x="16" y="14" width="154" height="22" rx="4" fill="#F97316"/>
+      <text x="93" y="29" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="900" fill="#0B0D12">ORANGE CLOUD • PROXIED</text>
+      <text x="182" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="14.5" font-weight="900" fill="#FFFFFF">CLOUDFLARE ANYCAST EDGE + WAF</text>
+
+      <!-- Left Drop Box inside Shield -->
+      <rect x="16" y="48" width="234" height="94" rx="8" fill="#1F0B13" stroke="#F87171" stroke-width="1.2"/>
+      <text x="28" y="69" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#F87171">DROPPED AT EDGE (0 ORIGIN HIT)</text>
+      <text x="28" y="88" font-family="ui-monospace, monospace" font-size="10.5" fill="#FECACA">✕ L3/L4 Volumetric Scrubbing</text>
+      <text x="28" y="106" font-family="ui-monospace, monospace" font-size="10.5" fill="#FECACA">✕ WAF Rules (SQLi / XSS / Bots)</text>
+      <text x="28" y="124" font-family="ui-monospace, monospace" font-size="10.5" fill="#FECACA">✕ Rate Limit &gt; 60 req/min -&gt; 429</text>
+
+      <!-- Right Pass Box inside Shield -->
+      <rect x="266" y="48" width="235" height="94" rx="8" fill="#091D2E" stroke="#34D399" stroke-width="1.2"/>
+      <text x="278" y="69" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="800" fill="#34D399">CLEAN TRAFFIC FORWARDED</text>
+      <text x="278" y="88" font-family="ui-monospace, monospace" font-size="10.5" fill="#A7F3D0">✓ 300+ Global Anycast PoPs</text>
+      <text x="278" y="106" font-family="ui-monospace, monospace" font-size="10.5" fill="#A7F3D0">✓ Injects CF-Connecting-IP</text>
+      <text x="278" y="124" font-family="ui-monospace, monospace" font-size="10.5" fill="#A7F3D0">✓ Full (Strict) TLS Pinning</text>
+    </g>
+
+    <!-- Secure Tunnel Arrow from Shield to Origin -->
+    <line x1="395" y1="358" x2="395" y2="410" stroke="#10B981" stroke-width="2.5"/>
+    <polygon points="389,406 395,418 401,406" fill="#10B981"/>
+    <rect x="255" y="374" width="275" height="24" rx="6" fill="#064E3B" stroke="#34D399" stroke-width="1"/>
+    <text x="392" y="390" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#6EE7B7">Full (Strict) TLS + Auth Origin Pull</text>
+
+    <!-- Direct Attack Blocked X -->
+    <path d="M 110 358 L 110 416" stroke="#EF4444" stroke-width="1.8" stroke-dasharray="5,4"/>
+    <circle cx="110" cy="388" r="11" fill="#4C0519" stroke="#F87171" stroke-width="1.5"/>
+    <text x="110" y="392" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="900" fill="#FCA5A5">✕</text>
+    <text x="130" y="392" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#FCA5A5">Direct IP Blocked</text>
+
+    <!-- BOTTOM LAYER: Masked Origin Server -->
+    <g transform="translate(24, 420)">
+      <rect width="517" height="136" rx="12" fill="url(#originGrad)" stroke="#10B981" stroke-width="1.6"/>
+      <rect x="16" y="14" width="128" height="22" rx="4" fill="#022C22" stroke="#34D399" stroke-width="1"/>
+      <text x="80" y="29" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#34D399">IP HIDDEN • LOCKED</text>
+      <text x="156" y="30" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="900" fill="#FFFFFF">BHUKKADBITES ORIGIN SERVER</text>
+
+      <text x="16" y="58" font-family="ui-monospace, monospace" font-size="11" fill="#A7F3D0">
+        Real IP: ***.***.***.*** (Rotated &amp; Secret)  |  CPU: 14% Healthy
+      </text>
+      <text x="16" y="80" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#E6ECFF">
+        • <tspan font-weight="700" fill="#34D399">UFW / Security Group:</tspan> DROP all 0.0.0.0/0 except Cloudflare IPv4/IPv6 ranges
+      </text>
+      <text x="16" y="100" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#E6ECFF">
+        • <tspan font-weight="700" fill="#34D399">Origin Certificate:</tspan> Authenticated Origin Pulls (mTLS) + Full Strict SSL
+      </text>
+      <text x="16" y="120" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#E6ECFF">
+        • <tspan font-weight="700" fill="#34D399">Result:</tspan> 1,000,000 attack requests absorbed; real food orders flow cleanly!
+      </text>
+    </g>
+  </g>
+</svg>

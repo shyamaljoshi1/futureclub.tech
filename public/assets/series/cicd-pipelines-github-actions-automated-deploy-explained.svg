@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="stagePass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111B33"/>
+      <stop offset="100%" stop-color="#0D1426"/>
+    </linearGradient>
+    <linearGradient id="gateStop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D1219"/>
+      <stop offset="100%" stop-color="#1D0B10"/>
+    </linearGradient>
+    <linearGradient id="deployGreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2920"/>
+      <stop offset="100%" stop-color="#071C16"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Canvas -->
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <!-- Ambient Glows -->
+  <circle cx="200" cy="170" r="270" fill="#2B59FF" opacity="0.12" filter="blur(85px)"/>
+  <circle cx="930" cy="360" r="300" fill="#2B59FF" opacity="0.09" filter="blur(90px)"/>
+  <circle cx="900" cy="540" r="210" fill="#10B981" opacity="0.08" filter="blur(75px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 55)">
+    <!-- Badge -->
+    <rect width="318" height="32" rx="16" fill="#111827" stroke="#2B59FF" stroke-width="1.3"/>
+    <circle cx="16" cy="16" r="4.5" fill="#2B59FF"/>
+    <text x="29" y="21" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 28</text>
+
+    <!-- Hook Headline -->
+    <text x="0" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "Friday Ko Deploy
+    </text>
+    <text x="0" y="126" font-family="system-ui, -apple-system, sans-serif" font-size="34" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      Mat Karo? CI/CD Jawab!"
+    </text>
+
+    <!-- Subtitle -->
+    <text x="0" y="166" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#CBD5E1">
+      GitHub Actions, Registry, Blue-Green &amp; Rollback
+    </text>
+
+    <!-- Problem Box -->
+    <g transform="translate(0, 194)">
+      <rect width="470" height="74" rx="8" fill="#111318" stroke="#F87171" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <text x="18" y="25" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#F87171" letter-spacing="1">PROBLEM #28 SOLVED: RISKY MANUAL DEPLOYS</text>
+      <text x="18" y="47" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="700" fill="#E6ECFF">
+        Friday shaam ek manual deploy = site 1 ghanta down!
+      </text>
+      <text x="18" y="64" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#94A3B8">
+        Bug Friday nahi tha—unverified manual process tha!
+      </text>
+    </g>
+
+    <!-- 3 Golden Rules: Factory Conveyor Belt -->
+    <g transform="translate(0, 296)">
+      <text x="0" y="0" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">METAPHOR: FACTORY KI CONVEYOR BELT (3 RULES)</text>
+
+      <g transform="translate(0, 18)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Tests/Lint Gate (CI): <tspan font-weight="500" fill="#94A3B8">Ek fail to belt wahin ruk jaaye</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 56)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Immutable Godown: <tspan font-weight="500" fill="#94A3B8">SHA-tagged image in ECR / GHCR</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 94)">
+        <rect width="24" height="24" rx="12" fill="#0A2920" stroke="#34D399" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#34D399">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Blue-Green &amp; Rollback: <tspan font-weight="500" fill="#94A3B8">1-min mein purana wapas</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Callout Pill -->
+    <g transform="translate(0, 442)">
+      <rect width="470" height="44" rx="8" fill="#111B33" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="16" cy="22" r="4" fill="#34D399"/>
+      <text x="28" y="26" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#E6ECFF">
+        GITHUB ACTIONS • IMMUTABLE SHA TAGS • 1-MIN ROLLBACK
+      </text>
+    </g>
+
+    <!-- Footer Credit -->
+    <text x="0" y="540" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+      @thefutureguyy.ai • Comment "PIPELINE" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: AUTOMATED CONVEYOR BELT -->
+  <g transform="translate(570, 52)">
+    <rect width="570" height="572" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="24" y="32" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#9DB7FF" letter-spacing="1">
+      AUTOMATED CONVEYOR BELT: GITHUB ACTIONS CI/CD
+    </text>
+
+    <!-- Stage 1: git push -->
+    <g transform="translate(26, 52)">
+      <rect width="518" height="68" rx="10" fill="url(#stagePass)" stroke="#2B59FF" stroke-width="1.3"/>
+      <circle cx="28" cy="34" r="14" fill="#13224A" stroke="#2B59FF"/>
+      <text x="28" y="38" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">01</text>
+      <text x="56" y="28" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#E6ECFF">git push origin main (commit: 9f3a1c8)</text>
+      <text x="56" y="48" font-family="system-ui, sans-serif" font-size="11.5" fill="#94A3B8">Webhook triggers GitHub Actions workflow automatically</text>
+      <rect x="424" y="20" width="78" height="26" rx="6" fill="#0A2920" stroke="#34D399"/>
+      <text x="463" y="37" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#34D399">TRIGGER</text>
+    </g>
+
+    <!-- Connector -->
+    <line x1="285" y1="120" x2="285" y2="142" stroke="#34D399" stroke-width="2"/>
+    <polygon points="280,140 290,140 285,148" fill="#34D399"/>
+
+    <!-- Stage 2: Quality Gate (Lint &amp; Tests) + Fail Branch -->
+    <g transform="translate(26, 150)">
+      <rect width="340" height="96" rx="10" fill="url(#stagePass)" stroke="#34D399" stroke-width="1.3"/>
+      <circle cx="28" cy="34" r="14" fill="#0A2920" stroke="#34D399"/>
+      <text x="28" y="38" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#34D399">02</text>
+      <text x="56" y="30" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#E6ECFF">CI Gate: Lint + Unit/Int Tests</text>
+      <text x="56" y="50" font-family="ui-monospace, monospace" font-size="11" fill="#34D399">[✓] eslint &amp; tsc --noEmit</text>
+      <text x="56" y="68" font-family="ui-monospace, monospace" font-size="11" fill="#34D399">[✓] 148/148 tests passed</text>
+      <text x="56" y="84" font-family="ui-monospace, monospace" font-size="10.5" fill="#9DB7FF">needs: [test] enforced before build</text>
+
+      <!-- Fail Stop Box -->
+      <line x1="340" y1="48" x2="366" y2="48" stroke="#F87171" stroke-width="1.8" stroke-dasharray="4,2"/>
+      <polygon points="364,43 372,48 364,53" fill="#F87171"/>
+      <rect x="374" y="8" width="144" height="80" rx="8" fill="url(#gateStop)" stroke="#F87171" stroke-width="1.3"/>
+      <text x="446" y="30" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#F87171">TEST FAILED!</text>
+      <text x="446" y="49" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#E6ECFF">Belt Halts Here</text>
+      <text x="446" y="67" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#94A3B8">Zero broken code</text>
+      <text x="446" y="80" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#94A3B8">reaches Prod</text>
+    </g>
+
+    <!-- Connector -->
+    <line x1="196" y1="246" x2="196" y2="270" stroke="#34D399" stroke-width="2"/>
+    <polygon points="191,268 201,268 196,276" fill="#34D399"/>
+
+    <!-- Stage 3: Docker Build &amp; Registry Push -->
+    <g transform="translate(26, 278)">
+      <rect width="518" height="82" rx="10" fill="url(#stagePass)" stroke="#2B59FF" stroke-width="1.3"/>
+      <circle cx="28" cy="41" r="14" fill="#13224A" stroke="#2B59FF"/>
+      <text x="28" y="45" text-anchor="middle" font-family="ui-monospace, monospace" font-size="11" font-weight="800" fill="#9DB7FF">03</text>
+      <text x="56" y="31" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#E6ECFF">Docker Build &amp; Push to Registry (ECR / GHCR)</text>
+      <text x="56" y="52" font-family="ui-monospace, monospace" font-size="11" fill="#9DB7FF">image: 123456.dkr.ecr.../bhukkadbites:sha-9f3a1c8</text>
+      <text x="56" y="69" font-family="system-ui, sans-serif" font-size="11" fill="#94A3B8">Immutable commit SHA artifact stored in godown (never :latest!)</text>
+      <rect x="424" y="27" width="78" height="26" rx="6" fill="#0A2920" stroke="#34D399"/>
+      <text x="463" y="44" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#34D399">STORED ✓</text>
+    </g>
+
+    <!-- Connector -->
+    <line x1="285" y1="360" x2="285" y2="384" stroke="#34D399" stroke-width="2"/>
+    <polygon points="280,382 290,382 285,390" fill="#34D399"/>
+
+    <!-- Stage 4: Blue-Green Deploy + 1-Min Rollback -->
+    <g transform="translate(26, 392)">
+      <rect width="518" height="156" rx="10" fill="url(#deployGreen)" stroke="#34D399" stroke-width="1.4"/>
+      <text x="18" y="26" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#34D399">04. BLUE-GREEN DEPLOYMENT &amp; 1-MIN ROLLBACK</text>
+
+      <!-- Blue Box (Old) -->
+      <rect x="18" y="44" width="150" height="92" rx="8" fill="#111B33" stroke="#2B59FF" stroke-width="1.2"/>
+      <text x="93" y="68" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#9DB7FF">BLUE (v1 Old)</text>
+      <text x="93" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#94A3B8">sha-7a10b2e</text>
+      <text x="93" y="108" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#CBD5E1">Warm standby for</text>
+      <text x="93" y="123" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#34D399">instant rollback</text>
+
+      <!-- Router Switch -->
+      <g transform="translate(184, 52)">
+        <rect width="148" height="76" rx="8" fill="#0B0D12" stroke="#34D399" stroke-width="1.2"/>
+        <text x="74" y="24" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" font-weight="800" fill="#E6ECFF">ALB / INGRESS</text>
+        <text x="74" y="43" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#34D399">100% -&gt; GREEN ✓</text>
+        <text x="74" y="62" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#F87171">&lt;- 1-click Undo</text>
+      </g>
+
+      <!-- Green Box (New) -->
+      <rect x="348" y="44" width="152" height="92" rx="8" fill="#0A2920" stroke="#34D399" stroke-width="1.4"/>
+      <text x="424" y="68" text-anchor="middle" font-family="ui-monospace, monospace" font-size="12" font-weight="800" fill="#34D399">GREEN (v2 Live)</text>
+      <text x="424" y="88" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" fill="#E6ECFF">sha-9f3a1c8</text>
+      <text x="424" y="108" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#34D399">/health/ready = 200</text>
+      <text x="424" y="123" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10.5" fill="#CBD5E1">Zero-downtime live</text>
+    </g>
+  </g>
+</svg>

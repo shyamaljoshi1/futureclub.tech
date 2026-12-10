@@ -20,14 +20,14 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
   return (
     <div
       data-ui="section-header"
-      className={`flex flex-col sm:flex-row sm:items-end justify-between mb-8 pb-3 gap-4 ${className}`}
+      className={`flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-6 ${className}`}
     >
       <div>
-        <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-[#111215] dark:text-[#f4f4f5]">
+        <h2 className="text-3xl sm:text-[38px] font-semibold tracking-[-0.03em] leading-[1.1] text-[#111318] dark:text-[#F4F5F8]">
           {title}
         </h2>
         {subtitle && (
-          <p className="mt-1.5 text-sm sm:text-base text-[#5e626d] dark:text-[#8e93a0] max-w-2xl leading-relaxed">
+          <p className="mt-1.5 text-base text-[#62666F] dark:text-[#A3A6AF] max-w-2xl leading-relaxed">
             {subtitle}
           </p>
         )}
@@ -36,10 +36,10 @@ export const SectionHeading: React.FC<SectionHeadingProps> = ({
       {linkText && linkHref && (
         <Link
           to={linkHref}
-          className="inline-flex items-center text-xs sm:text-sm font-semibold text-[#1e3a8a] dark:text-[#3b82f6] hover:underline flex-shrink-0"
+          className="self-start sm:self-auto flex-shrink-0 h-[42px] px-5 rounded-full bg-white dark:bg-[#111318] border border-[#E2E4EA] dark:border-[#252832] text-sm font-semibold text-[#111318] dark:text-[#F4F5F8] hover:bg-[#F4F5F8] dark:hover:bg-[#181B22] inline-flex items-center gap-1.5 transition-colors whitespace-nowrap"
         >
           <span>{linkText}</span>
-          <ArrowRight className="w-3.5 h-3.5 ml-1" />
+          <ArrowRight className="w-4 h-4" aria-hidden="true" />
         </Link>
       )}
     </div>

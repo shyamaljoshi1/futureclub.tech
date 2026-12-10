@@ -1,6 +1,16 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { Search, X, ArrowRight, Wrench, Sparkles, BookOpen, Layers, PlayCircle } from 'lucide-react';
+import {
+  Search,
+  X,
+  ArrowRight,
+  Wrench,
+  Sparkles,
+  BookOpen,
+  Layers,
+  PlayCircle,
+  Newspaper,
+} from 'lucide-react';
 import { globalSearch, SearchResultItem } from '@/lib/data';
 import { trackSearchQuery } from '@/lib/analytics';
 
@@ -74,18 +84,20 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
 
   const getTypeIcon = (type: string) => {
     switch (type) {
+      case 'news':
+        return <Newspaper className="w-4 h-4" aria-hidden="true" />;
       case 'series':
-        return <PlayCircle className="w-3.5 h-3.5 text-[#ec4899]" />;
+        return <PlayCircle className="w-4 h-4" aria-hidden="true" />;
       case 'tool':
-        return <Wrench className="w-3.5 h-3.5 text-[#2563eb]" />;
+        return <Wrench className="w-4 h-4" aria-hidden="true" />;
       case 'prompt':
-        return <Sparkles className="w-3.5 h-3.5 text-[#d97706]" />;
+        return <Sparkles className="w-4 h-4" aria-hidden="true" />;
       case 'resource':
-        return <BookOpen className="w-3.5 h-3.5 text-[#059669]" />;
+        return <BookOpen className="w-4 h-4" aria-hidden="true" />;
       case 'collection':
-        return <Layers className="w-3.5 h-3.5 text-[#475569]" />;
+        return <Layers className="w-4 h-4" aria-hidden="true" />;
       default:
-        return <Search className="w-3.5 h-3.5 text-[#888d99]" />;
+        return <Search className="w-4 h-4" aria-hidden="true" />;
     }
   };
 
@@ -94,16 +106,17 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
       role="dialog"
       aria-modal="true"
       aria-labelledby="search-modal-title"
-      className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-24 px-4 bg-black/60"
+      className="fixed inset-0 z-50 flex items-start justify-center pt-16 sm:pt-24 px-4 bg-[#111318]/60 backdrop-blur-sm"
       onClick={onClose}
     >
       <div
         data-ui="search-dialog"
-        className="w-full max-w-2xl bg-[#ffffff] dark:bg-[#141619] rounded-lg overflow-hidden animate-in fade-in zoom-in-95 duration-150"
+        className="w-full max-w-2xl rounded-[28px] bg-white dark:bg-[#111318] border border-[#E2E4EA] dark:border-[#252832] shadow-2xl overflow-hidden"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center px-4 py-3.5 bg-[#f4f4f0] dark:bg-[#101215]">
-          <Search className="w-5 h-5 text-[#888d99] dark:text-[#636773] mr-3" aria-hidden="true" />
+        {/* Search Header Bar */}
+        <div className="flex items-center gap-3 px-5 py-4 bg-[#F4F5F8] dark:bg-[#181B22] border-b border-[#EEF0F3] dark:border-[#252832]">
+          <Search className="w-5 h-5 text-[#62666F] dark:text-[#A3A6AF] flex-shrink-0" aria-hidden="true" />
           <input
             ref={inputRef}
             type="text"
@@ -111,7 +124,7 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
             value={query}
             onChange={handleSearch}
             placeholder="Search AI tools, prompts, guides, collections..."
-            className="w-full bg-transparent text-sm sm:text-base text-[#111215] dark:text-[#f4f4f5] placeholder-[#888d99] dark:placeholder-[#636773] focus:outline-none"
+            className="w-full bg-transparent text-sm sm:text-base text-[#111318] dark:text-[#F4F5F8] placeholder-[#8A8E98] dark:placeholder-[#7C808A] focus:outline-none"
           />
           {query ? (
             <button
@@ -119,23 +132,25 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
               onClick={() => {
                 setQuery('');
                 setResults([]);
+                setSelectedIndex(0);
+                inputRef.current?.focus();
               }}
-              className="p-1 text-[#888d99] hover:text-[#111215] dark:hover:text-[#f4f4f5]"
+              className="w-7 h-7 rounded-full bg-white dark:bg-[#111318] border border-[#E2E4EA] dark:border-[#252832] flex items-center justify-center text-[#62666F] dark:text-[#A3A6AF] hover:text-[#111318] dark:hover:text-[#F4F5F8] transition-colors flex-shrink-0"
               aria-label="Clear query"
             >
-              <X className="w-4 h-4" />
+              <X className="w-3.5 h-3.5" aria-hidden="true" />
             </button>
           ) : (
-            <span className="hidden sm:inline-block px-2 py-0.5 text-xs text-[#888d99] dark:text-[#636773] bg-[#eaeae5] dark:bg-[#1c1f24] rounded">
+            <kbd className="hidden sm:inline-flex items-center font-mono text-[11px] font-medium px-2 py-0.5 rounded-md bg-white dark:bg-[#111318] border border-[#E2E4EA] dark:border-[#252832] text-[#62666F] dark:text-[#A3A6AF] flex-shrink-0">
               Esc
-            </span>
+            </kbd>
           )}
         </div>
 
         {/* Results */}
-        <div className="max-h-96 overflow-y-auto p-2">
+        <div className="max-h-96 overflow-y-auto p-3">
           {query.trim().length >= 2 && results.length === 0 ? (
-            <div className="py-8 text-center text-sm text-[#5e626d] dark:text-[#8e93a0]">
+            <div className="py-10 px-4 text-center text-sm text-[#62666F] dark:text-[#A3A6AF]">
               No resources found matching &quot;{query}&quot;. Try searching for &quot;Claude&quot;, &quot;LinkedIn&quot;, or &quot;Coding&quot;.
             </div>
           ) : results.length > 0 ? (
@@ -147,32 +162,32 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                     <button
                       type="button"
                       onClick={() => handleSelect(item.url)}
-                      className={`w-full text-left px-3 py-2.5 rounded flex items-center justify-between transition-colors ${
+                      className={`w-full text-left px-3.5 py-3 rounded-[16px] flex items-center justify-between gap-3 transition-colors ${
                         isSelected
-                          ? 'bg-[#f4f4f0] dark:bg-[#1c1f24] text-[#111215] dark:text-[#f4f4f5]'
-                          : 'text-[#5e626d] dark:text-[#8e93a0] hover:bg-[#f4f4f0] dark:hover:bg-[#1c1f24]'
+                          ? 'bg-[#E6ECFF]/70 dark:bg-[#182348] text-[#111318] dark:text-[#F4F5F8]'
+                          : 'text-[#3A3D46] dark:text-[#D4D6DC] hover:bg-[#F4F5F8] dark:hover:bg-[#181B22]'
                       }`}
                     >
-                      <div className="flex items-center space-x-3 overflow-hidden">
-                        <span className="p-1.5 rounded bg-[#eaeae5] dark:bg-[#22252c] flex-shrink-0">
+                      <div className="flex items-center gap-3 overflow-hidden">
+                        <span className="w-9 h-9 rounded-[12px] bg-[#E6ECFF] dark:bg-[#182348] text-[#2B59FF] dark:text-[#9DB7FF] flex items-center justify-center flex-shrink-0">
                           {getTypeIcon(item.type)}
                         </span>
                         <div className="truncate">
-                          <p className="text-sm font-medium text-[#111215] dark:text-[#f4f4f5] truncate">
+                          <p className="text-sm font-semibold text-[#111318] dark:text-[#F4F5F8] truncate">
                             {item.title}
                           </p>
-                          <p className="text-xs text-[#888d99] dark:text-[#636773] truncate">
+                          <p className="text-xs text-[#62666F] dark:text-[#A3A6AF] truncate mt-0.5">
                             {item.description}
                           </p>
                         </div>
                       </div>
-                      <div className="flex items-center space-x-2 flex-shrink-0 ml-3">
+                      <div className="flex items-center gap-2 flex-shrink-0 ml-2">
                         {item.badge && (
-                          <span className="text-[10px] capitalize px-1.5 py-0.5 rounded bg-[#eaeae5] dark:bg-[#22252c] text-[#5e626d] dark:text-[#8e93a0]">
+                          <span className="text-[11px] font-semibold capitalize px-2.5 py-0.5 rounded-full bg-[#E6ECFF] text-[#1F3FC2] dark:bg-[#182348] dark:text-[#9DB7FF]">
                             {item.badge}
                           </span>
                         )}
-                        <ArrowRight className="w-3.5 h-3.5 text-[#888d99]" />
+                        <ArrowRight className="w-4 h-4 text-[#8A8E98] dark:text-[#7C808A]" aria-hidden="true" />
                       </div>
                     </button>
                   </li>
@@ -180,8 +195,8 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
               })}
             </ul>
           ) : (
-            <div className="py-6 px-4">
-              <p className="text-xs font-semibold text-[#888d99] dark:text-[#636773] mb-2">
+            <div className="py-5 px-2">
+              <p className="text-xs font-semibold uppercase tracking-[0.06em] text-[#8A8E98] dark:text-[#7C808A] mb-3 px-1">
                 Quick Suggestions
               </p>
               <div className="flex flex-wrap gap-2">
@@ -192,8 +207,9 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
                     onClick={() => {
                       setQuery(s);
                       setResults(globalSearch(s));
+                      setSelectedIndex(0);
                     }}
-                    className="text-xs px-2.5 py-1 rounded bg-[#f4f4f0] dark:bg-[#1c1f24] text-[#5e626d] dark:text-[#8e93a0] hover:text-[#111215] dark:hover:text-[#f4f4f5]"
+                    className="text-xs font-medium px-3.5 py-1.5 rounded-full bg-[#F4F5F8] dark:bg-[#181B22] border border-[#EEF0F3] dark:border-[#252832] text-[#3A3D46] dark:text-[#D4D6DC] hover:border-[#2B59FF] hover:text-[#2B59FF] dark:hover:text-[#9DB7FF] transition-colors"
                   >
                     {s}
                   </button>
@@ -203,7 +219,8 @@ export const SearchModal: React.FC<SearchModalProps> = ({ isOpen, onClose }) => 
           )}
         </div>
 
-        <div className="px-4 py-2 bg-[#f4f4f0] dark:bg-[#101215] flex items-center justify-between text-xs text-[#888d99] dark:text-[#636773]">
+        {/* Modal Footer */}
+        <div className="px-5 py-3 bg-[#F4F5F8] dark:bg-[#181B22] border-t border-[#EEF0F3] dark:border-[#252832] flex items-center justify-between text-xs text-[#62666F] dark:text-[#A3A6AF]">
           <span className="hidden sm:inline">Use arrow keys to navigate, Enter to select</span>
           <span>The Future Guy AI Directory</span>
         </div>

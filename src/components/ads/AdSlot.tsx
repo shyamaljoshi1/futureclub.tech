@@ -53,10 +53,10 @@ export const AdSlot: React.FC<AdSlotProps> = ({
       aria-label={label}
       className={`my-8 flex flex-col items-center justify-center overflow-hidden clear-both ${className}`}
     >
-      <span className="text-xs text-[#888d99] dark:text-[#636773] mb-1.5 select-none font-medium">
+      <span className="text-xs text-[#8A8E98] dark:text-[#7C808A] mb-2 select-none font-medium">
         {label}
       </span>
-      <div className="w-full max-w-4xl min-h-[90px] flex items-center justify-center bg-[#f4f4f0] dark:bg-[#141619] rounded">
+      <div className="w-full max-w-4xl min-h-[90px] flex items-center justify-center rounded-[24px] bg-white dark:bg-[#111318] border border-transparent dark:border-[#252832] p-4">
         <ins
           ref={adRef}
           className="adsbygoogle"

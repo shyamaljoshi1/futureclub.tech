@@ -1,6 +1,6 @@
 import React, { useEffect } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
-import { PlayCircle, Clock, ArrowRight, Instagram, Layers } from 'lucide-react';
+import { useParams, useNavigate } from 'react-router-dom';
+import { PlayCircle, Instagram } from 'lucide-react';
 import { getSeriesBySlug, getSeriesPosts } from '@/lib/data';
 import { updatePageSeo, getBreadcrumbSchema } from '@/lib/seo';
 import { Breadcrumbs } from '@/components/common/Breadcrumbs';
@@ -36,7 +36,7 @@ export const SeriesDetailPage: React.FC = () => {
   if (!series) return null;
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-10">
       <Breadcrumbs
         items={[
           { label: 'Series', href: '/series' },
@@ -44,28 +44,33 @@ export const SeriesDetailPage: React.FC = () => {
         ]}
       />
 
-      {/* Series Hero Banner */}
-      <div
+      {/* Dark Bento Hero with Signal Blue Ring */}
+      <section
         data-ui="series-hero"
-        className="p-6 sm:p-10 rounded-xl bg-[#ffffff] dark:bg-[#141619] border border-[#e5e7eb] dark:border-[#22252c] space-y-6"
+        className="relative overflow-hidden p-7 sm:p-11 rounded-[28px] bg-[#111318] text-white"
       >
-        <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
-          <div className="space-y-3 max-w-2xl">
-            <div className="flex items-center space-x-2">
-              <span className="inline-flex items-center text-xs font-semibold px-2.5 py-0.5 rounded bg-rose-100 text-rose-800 dark:bg-rose-950/70 dark:text-rose-300">
-                <PlayCircle className="w-3.5 h-3.5 mr-1" />
-                {series.badge || 'Curated Series'}
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -right-16 -top-16 w-64 h-64 rounded-full border-[48px] border-[#2B59FF]"
+        />
+
+        <div className="relative z-10 flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div className="space-y-4 max-w-2xl">
+            <div className="flex flex-wrap items-center gap-2">
+              <span className="fc-pill bg-[#2B59FF] text-white">
+                <PlayCircle className="w-3.5 h-3.5" aria-hidden="true" />
+                <span>{series.badge || 'Curated Series'}</span>
               </span>
-              <span className="text-xs text-[#888d99] dark:text-[#636773]">
+              <span className="fc-pill bg-[#222329] text-[#D4D6DC]">
                 {posts.length} {posts.length === 1 ? 'Episode' : 'Episodes'}
               </span>
             </div>
 
-            <h1 className="text-3xl sm:text-5xl font-extrabold text-[#111215] dark:text-[#f4f4f5] tracking-tight">
+            <h1 className="text-3xl sm:text-[46px] font-semibold text-white tracking-[-0.03em] leading-[1.08]">
               {series.title}
             </h1>
 
-            <p className="text-sm sm:text-base text-[#5e626d] dark:text-[#8e93a0] leading-relaxed">
+            <p className="text-[15px] sm:text-[17px] text-[#A3A6AF] leading-relaxed">
               {series.description}
             </p>
           </div>
@@ -75,27 +80,27 @@ export const SeriesDetailPage: React.FC = () => {
               href="https://www.instagram.com/thefutureguyy.ai/"
               target="_blank"
               rel="noopener noreferrer"
-              className="btn-primary rounded-md px-5 py-2.5 text-xs sm:text-sm font-semibold inline-flex items-center justify-center"
+              className="fc-btn bg-white text-[#111318] hover:bg-[#E6ECFF]"
             >
-              <Instagram className="w-4 h-4 mr-2 text-[#ec4899]" />
+              <Instagram className="w-4 h-4 text-[#2B59FF]" aria-hidden="true" />
               <span>Watch on @thefutureguyy.ai</span>
             </a>
           </div>
         </div>
-      </div>
+      </section>
 
       {/* Episodes Grid */}
-      <section className="space-y-6">
-        <div>
-          <h2 className="text-xl sm:text-2xl font-bold text-[#111215] dark:text-[#f4f4f5]">
+      <section className="space-y-5">
+        <div className="space-y-1">
+          <h2 className="text-2xl sm:text-[28px] font-semibold tracking-[-0.025em] text-[#111318] dark:text-[#F4F5F8]">
             All Episodes in this Series
           </h2>
-          <p className="text-xs sm:text-sm text-[#5e626d] dark:text-[#8e93a0]">
+          <p className="text-[14px] sm:text-[15px] text-[#62666F] dark:text-[#A3A6AF]">
             Select an episode below to watch the embedded reel and read the deep technical blog post.
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
           {posts.map((post) => (
             <SeriesCard key={post.id} post={post} />
           ))}

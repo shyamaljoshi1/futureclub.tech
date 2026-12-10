@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { useParams, Link, useNavigate } from 'react-router-dom';
+import { useParams, Link } from 'react-router-dom';
 import {
   Clock,
   User,
@@ -8,8 +8,7 @@ import {
   Check,
   Tag,
   ArrowLeft,
-  Sparkles,
-  Newspaper,
+  ArrowRight,
 } from 'lucide-react';
 import { getNewsBySlug, getRelatedNews } from '@/lib/data';
 import { updatePageSeo, getBreadcrumbSchema } from '@/lib/seo';
@@ -18,7 +17,6 @@ import { NewsCard } from '@/components/news/NewsCard';
 
 export const NewsDetailPage: React.FC = () => {
   const { slug } = useParams<{ slug: string }>();
-  const navigate = useNavigate();
   const article = slug ? getNewsBySlug(slug) : undefined;
   const relatedNews = slug ? getRelatedNews(slug, 3) : [];
   const [copied, setCopied] = useState(false);
@@ -54,26 +52,28 @@ export const NewsDetailPage: React.FC = () => {
 
   if (!article) {
     return (
-      <div className="py-20 text-center space-y-4">
-        <h1 className="text-2xl font-bold text-[#111215] dark:text-[#f4f4f5]">
+      <div className="max-w-2xl mx-auto my-12 bg-white dark:bg-[#111318] rounded-[28px] p-10 text-center space-y-4 border border-[#E2E4EA] dark:border-[#252832]">
+        <h1 className="text-2xl font-semibold text-[#111318] dark:text-[#F4F5F8] tracking-[-0.025em]">
           News article not found
         </h1>
-        <p className="text-sm text-[#5e626d] dark:text-[#8e93a0]">
+        <p className="text-sm text-[#62666F] dark:text-[#A3A6AF]">
           The news item you are looking for does not exist or may have been moved.
         </p>
-        <Link
-          to="/news"
-          className="inline-flex items-center text-sm font-semibold text-[#1e3a8a] dark:text-[#3b82f6] hover:underline"
-        >
-          <ArrowLeft className="w-4 h-4 mr-1.5" />
-          <span>Back to AI News</span>
-        </Link>
+        <div className="pt-2">
+          <Link
+            to="/news"
+            className="fc-btn bg-[#111318] dark:bg-[#F4F5F8] text-white dark:text-[#111318] hover:opacity-90"
+          >
+            <ArrowLeft className="w-4 h-4" aria-hidden="true" />
+            <span>Back to AI News</span>
+          </Link>
+        </div>
       </div>
     );
   }
 
   const handleCopyLink = () => {
-    if (typeof navigator !== 'undefined' && navigator.clipboard) {
+    if (typeof navigator !== 'undefined' && navigator.clipboard && typeof window !== 'undefined') {
       navigator.clipboard.writeText(window.location.href);
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
@@ -112,7 +112,7 @@ export const NewsDetailPage: React.FC = () => {
             href={linkUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#d97706] dark:text-[#fbbf24] underline hover:text-[#b45309] dark:hover:text-[#f59e0b] font-medium"
+            className="text-[#2B59FF] dark:text-[#9DB7FF] underline hover:text-[#1F3FC2] dark:hover:text-white font-medium"
           >
             {linkText}
           </a>
@@ -122,7 +122,7 @@ export const NewsDetailPage: React.FC = () => {
       // Bold: **text**
       if (part.startsWith('**') && part.endsWith('**') && part.length >= 4) {
         return (
-          <strong key={pIdx} className="font-semibold text-[#111215] dark:text-[#f4f4f5]">
+          <strong key={pIdx} className="font-semibold text-[#111318] dark:text-[#F4F5F8]">
             {part.slice(2, -2)}
           </strong>
         );
@@ -133,7 +133,7 @@ export const NewsDetailPage: React.FC = () => {
         return (
           <code
             key={pIdx}
-            className="px-1.5 py-0.5 rounded bg-[#f3f4f6] dark:bg-[#1f2228] text-xs text-[#d97706] dark:text-[#fbbf24]"
+            className="font-mono px-1.5 py-0.5 rounded-md bg-[#F4F5F8] dark:bg-[#181B22] border border-[#E2E4EA] dark:border-[#252832] text-[13px] text-[#1F3FC2] dark:text-[#9DB7FF]"
           >
             {part.slice(1, -1)}
           </code>
@@ -143,7 +143,7 @@ export const NewsDetailPage: React.FC = () => {
       // Italic: *text*
       if (part.startsWith('*') && part.endsWith('*') && part.length >= 2) {
         return (
-          <em key={pIdx} className="italic text-[#374151] dark:text-[#d1d5db]">
+          <em key={pIdx} className="italic text-[#3A3D46] dark:text-[#D4D6DC]">
             {part.slice(1, -1)}
           </em>
         );
@@ -230,7 +230,7 @@ export const NewsDetailPage: React.FC = () => {
         return (
           <h2
             key={idx}
-            className="text-xl sm:text-2xl font-bold text-[#111215] dark:text-[#f4f4f5] pt-6 pb-2 tracking-tight"
+            className="text-xl sm:text-2xl font-semibold text-[#111318] dark:text-[#F4F5F8] pt-6 pb-1 tracking-[-0.025em]"
           >
             {renderFormattedInline(block.text)}
           </h2>
@@ -243,11 +243,12 @@ export const NewsDetailPage: React.FC = () => {
             {block.items.map((item, itemIdx) => (
               <li
                 key={itemIdx}
-                className="flex items-start text-base sm:text-lg font-normal text-[#2d3139] dark:text-[#d4d7df] leading-relaxed"
+                className="flex items-start text-[17px] font-normal text-[#3A3D46] dark:text-[#D4D6DC] leading-[1.68]"
               >
-                <span className="text-[#d97706] dark:text-[#fbbf24] font-bold select-none mr-3 mt-1 text-sm">
-                  •
-                </span>
+                <span
+                  aria-hidden="true"
+                  className="w-1.5 h-1.5 rounded-full bg-[#2B59FF] dark:bg-[#9DB7FF] flex-shrink-0 mr-3.5 mt-[11px]"
+                />
                 <span className="flex-1 min-w-0">
                   {renderFormattedInline(item)}
                 </span>
@@ -260,7 +261,7 @@ export const NewsDetailPage: React.FC = () => {
       return (
         <p
           key={idx}
-          className="text-base sm:text-lg font-normal text-[#2d3139] dark:text-[#d4d7df] leading-relaxed my-3"
+          className="text-[17px] font-normal text-[#3A3D46] dark:text-[#D4D6DC] leading-[1.68] my-3.5"
         >
           {renderFormattedInline(block.text)}
         </p>
@@ -269,69 +270,69 @@ export const NewsDetailPage: React.FC = () => {
   };
 
   return (
-    <article className="space-y-10 py-6 max-w-4xl mx-auto">
-      {/* Breadcrumbs */}
-      <Breadcrumbs
-        items={[
-          { label: 'Home', href: '/' },
-          { label: 'AI News', href: '/news' },
-          { label: article.title },
-        ]}
-      />
+    <article className="space-y-6 py-2 sm:py-4 max-w-4xl mx-auto">
+      {/* Article Header Bento Card */}
+      <header className="bg-white dark:bg-[#111318] rounded-[28px] p-6 sm:p-10 border border-[#E2E4EA] dark:border-[#252832] space-y-5">
+        {/* Breadcrumbs */}
+        <Breadcrumbs
+          items={[
+            { label: 'AI News', href: '/news' },
+            { label: article.title },
+          ]}
+          className="mb-2"
+        />
 
-      {/* Article Header */}
-      <header className="space-y-4">
         {/* Category Pill */}
-        <div className="inline-flex items-center space-x-2">
-          <span className="px-3 py-1 rounded bg-[#fef3c7] dark:bg-[#78350f]/40 text-[#b45309] dark:text-[#fbbf24] text-xs font-semibold">
+        <div>
+          <span className="fc-pill bg-[#E6ECFF] dark:bg-[#182348] text-[#1F3FC2] dark:text-[#9DB7FF]">
             {article.category}
           </span>
         </div>
 
         {/* Headline */}
-        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#111215] dark:text-[#f4f4f5] leading-[1.18] tracking-tight">
+        <h1 className="text-2xl sm:text-4xl lg:text-[44px] font-semibold text-[#111318] dark:text-[#F4F5F8] leading-[1.12] tracking-[-0.03em]">
           {article.title}
         </h1>
 
         {/* Lead summary */}
-        <p className="text-lg sm:text-xl text-[#5e626d] dark:text-[#9ca3af] leading-relaxed font-medium">
+        <p className="text-base sm:text-lg text-[#62666F] dark:text-[#A3A6AF] leading-[1.55] font-medium">
           {article.summary}
         </p>
 
         {/* Meta Row: Author, Date, Reading Time & Share */}
-        <div className="pt-3 flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm text-[#888d99] dark:text-[#787f90]">
-          <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
-            <span className="flex items-center font-medium text-[#111215] dark:text-[#f4f4f5]">
-              <User className="w-4 h-4 mr-1.5 text-[#fbbf24]" />
+        <div className="pt-4 border-t border-[#EEF0F3] dark:border-[#1D2028] flex flex-wrap items-center justify-between gap-4 text-xs sm:text-sm text-[#62666F] dark:text-[#A3A6AF]">
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5">
+            <span className="inline-flex items-center font-semibold text-[#111318] dark:text-[#F4F5F8]">
+              <User className="w-4 h-4 mr-1.5 text-[#2B59FF] dark:text-[#9DB7FF]" aria-hidden="true" />
               {article.author}
             </span>
-            <span>•</span>
-            <span className="flex items-center">
-              <Clock className="w-4 h-4 mr-1.5 text-[#fbbf24]" />
+            <span aria-hidden="true">·</span>
+            <span className="inline-flex items-center">
+              <Clock className="w-4 h-4 mr-1.5 text-[#2B59FF] dark:text-[#9DB7FF]" aria-hidden="true" />
               {formatPublishDate(article.publishedAt)}
             </span>
             {article.readingTime && (
               <>
-                <span>•</span>
+                <span aria-hidden="true">·</span>
                 <span>{article.readingTime}</span>
               </>
             )}
           </div>
 
-          {/* Share Button */}
+          {/* Share Pill Button */}
           <button
             type="button"
             onClick={handleCopyLink}
-            className="inline-flex items-center space-x-1.5 px-3 py-1.5 rounded-lg bg-[#f4f4f0] dark:bg-[#1a1e26] text-[#111215] dark:text-[#f4f4f5] text-xs font-semibold hover:bg-[#e8e8e4] dark:hover:bg-[#252a36] transition-colors"
+            className="inline-flex items-center gap-1.5 h-9 px-4 rounded-full bg-[#F4F5F8] dark:bg-[#181B22] text-[#111318] dark:text-[#F4F5F8] text-xs font-semibold hover:bg-[#E6E8EE] dark:hover:bg-[#22252F] transition-colors"
           >
             {copied ? (
               <>
-                <Check className="w-3.5 h-3.5 text-emerald-500" />
+                <Check className="w-3.5 h-3.5 text-[#16A34A]" aria-hidden="true" />
                 <span>Link Copied!</span>
               </>
             ) : (
               <>
-                <Share2 className="w-3.5 h-3.5" />
+                <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>Share Article</span>
               </>
             )}
@@ -340,7 +341,7 @@ export const NewsDetailPage: React.FC = () => {
       </header>
 
       {/* Featured Cover Image */}
-      <div className="relative aspect-[16/9] w-full rounded-2xl overflow-hidden bg-[#0d0f14] border border-[#e5e7eb] dark:border-[#222631]">
+      <div className="relative aspect-[16/9] w-full rounded-[24px] overflow-hidden bg-[#111318] border border-[#E2E4EA] dark:border-[#252832]">
         <img
           src={article.coverImage}
           alt={article.title}
@@ -348,19 +349,19 @@ export const NewsDetailPage: React.FC = () => {
         />
       </div>
 
-      {/* Main Content Body */}
-      <div className="space-y-6 pt-2">
+      {/* Main Content Body Bento Card */}
+      <div className="bg-white dark:bg-[#111318] rounded-[28px] p-6 sm:p-10 border border-[#E2E4EA] dark:border-[#252832] space-y-4">
         {renderArticleContent(article.content)}
       </div>
 
-      {/* Official Source Attribution Box */}
+      {/* Official Source Attribution Bento Box */}
       {article.source && article.source.url && (
-        <div className="p-5 rounded-xl bg-[#f8f9fa] dark:bg-[#151820] border border-[#e2e4e9] dark:border-[#232733] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
-          <div>
-            <span className="text-xs font-semibold text-[#888d99] dark:text-[#787f90]">
+        <div className="p-6 sm:p-7 rounded-[24px] bg-white dark:bg-[#111318] border border-[#E2E4EA] dark:border-[#252832] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="space-y-1">
+            <span className="text-xs font-semibold text-[#62666F] dark:text-[#A3A6AF]">
               Original Source &amp; Attribution
             </span>
-            <p className="text-sm font-semibold text-[#111215] dark:text-[#f4f4f5]">
+            <p className="text-base font-semibold text-[#111318] dark:text-[#F4F5F8]">
               {article.source.name}
             </p>
           </div>
@@ -368,22 +369,22 @@ export const NewsDetailPage: React.FC = () => {
             href={article.source.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center px-4 py-2 rounded-lg bg-[#111215] dark:bg-[#f4f4f5] text-white dark:text-[#111215] text-xs font-semibold hover:opacity-90 transition-opacity"
+            className="fc-btn h-10 px-5 text-xs bg-[#111318] dark:bg-[#F4F5F8] text-white dark:text-[#111318] hover:opacity-90"
           >
             <span>Visit Official Source</span>
-            <ExternalLink className="w-3.5 h-3.5 ml-1.5" />
+            <ExternalLink className="w-3.5 h-3.5" aria-hidden="true" />
           </a>
         </div>
       )}
 
       {/* Article Tags */}
       {article.tags.length > 0 && (
-        <div className="pt-4 flex flex-wrap items-center gap-2">
-          <Tag className="w-4 h-4 text-[#888d99] mr-1" />
+        <div className="flex flex-wrap items-center gap-2 pt-1">
+          <Tag className="w-4 h-4 text-[#8A8E98] mr-1" aria-hidden="true" />
           {article.tags.map((tag) => (
             <span
               key={tag}
-              className="px-3 py-1 rounded-md bg-[#f4f4f0] dark:bg-[#1a1e26] text-xs font-medium text-[#5e626d] dark:text-[#8e93a0]"
+              className="inline-flex items-center h-7 px-3 rounded-full bg-white dark:bg-[#111318] border border-[#E2E4EA] dark:border-[#252832] text-xs font-medium text-[#62666F] dark:text-[#A3A6AF]"
             >
               #{tag}
             </span>
@@ -393,23 +394,24 @@ export const NewsDetailPage: React.FC = () => {
 
       {/* Related News Section */}
       {relatedNews.length > 0 && (
-        <section aria-labelledby="related-news-heading" className="pt-12 space-y-6">
-          <div className="flex items-center justify-between">
+        <section aria-labelledby="related-news-heading" className="pt-8 space-y-6">
+          <div className="flex items-center justify-between gap-4">
             <h2
               id="related-news-heading"
-              className="text-2xl font-bold text-[#111215] dark:text-[#f4f4f5] tracking-tight"
+              className="text-2xl sm:text-[28px] font-semibold text-[#111318] dark:text-[#F4F5F8] tracking-[-0.025em]"
             >
               More Recent AI News
             </h2>
             <Link
               to="/news"
-              className="text-sm font-semibold text-[#1e3a8a] dark:text-[#3b82f6] hover:underline"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#2B59FF] dark:text-[#9DB7FF] hover:underline flex-shrink-0"
             >
-              View all news &rarr;
+              <span>View all news</span>
+              <ArrowRight className="w-4 h-4" aria-hidden="true" />
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
             {relatedNews.map((rel) => (
               <NewsCard key={rel.id} article={rel} />
             ))}

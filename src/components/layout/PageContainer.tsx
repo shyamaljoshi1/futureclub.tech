@@ -13,12 +13,12 @@ export const PageContainer: React.FC<PageContainerProps> = ({
 }) => {
   const widthClasses = {
     narrow: 'max-w-4xl',
-    default: 'max-w-7xl',
-    wide: 'max-w-screen-2xl',
+    default: 'max-w-[1320px]',
+    wide: 'max-w-[1440px]',
   }[maxWidth];
 
   return (
-    <main className={`min-h-[75vh] mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 ${widthClasses} ${className}`}>
+    <main className={`min-h-[75vh] mx-auto px-4 sm:px-6 pt-4 pb-8 ${widthClasses} ${className}`}>
       {children}
     </main>
   );

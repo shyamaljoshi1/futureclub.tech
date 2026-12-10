@@ -36,9 +36,9 @@ export const CopyPromptButton: React.FC<CopyPromptButtonProps> = ({
   };
 
   const sizeClasses = {
-    sm: 'px-2.5 py-1 text-xs',
-    md: 'px-3.5 py-1.5 text-xs font-semibold',
-    lg: 'px-5 py-2.5 text-sm font-semibold',
+    sm: 'h-8 px-3 text-xs',
+    md: 'h-9 px-4 text-[13px]',
+    lg: 'h-[44px] px-5 text-sm',
   }[size];
 
   return (
@@ -46,20 +46,20 @@ export const CopyPromptButton: React.FC<CopyPromptButtonProps> = ({
       type="button"
       onClick={handleCopy}
       aria-label={copied ? 'Prompt copied to clipboard' : 'Copy prompt to clipboard'}
-      className={`inline-flex items-center justify-center rounded transition-colors ${
+      className={`inline-flex items-center justify-center gap-1.5 rounded-full font-semibold transition-colors whitespace-nowrap ${
         copied
-          ? 'bg-emerald-600 text-white'
-          : 'bg-[#111215] text-[#ffffff] dark:bg-[#f4f4f5] dark:text-[#111215] hover:opacity-90'
+          ? 'bg-[#16A34A] text-white'
+          : 'bg-[#111318] text-white dark:bg-[#F4F5F8] dark:text-[#111318] hover:opacity-90'
       } ${sizeClasses} ${className}`}
     >
       {copied ? (
         <>
-          <Check className="w-3.5 h-3.5 mr-1 text-white" aria-hidden="true" />
-          <span>Copied!</span>
+          <Check className="w-3.5 h-3.5 text-white" aria-hidden="true" />
+          <span>Copied</span>
         </>
       ) : (
         <>
-          <Copy className="w-3.5 h-3.5 mr-1" aria-hidden="true" />
+          <Copy className="w-3.5 h-3.5" aria-hidden="true" />
           <span>{label}</span>
         </>
       )}

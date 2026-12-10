@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="serverGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13224A"/>
+      <stop offset="100%" stop-color="#0D1426"/>
+    </linearGradient>
+    <linearGradient id="redisGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D1219"/>
+      <stop offset="100%" stop-color="#1A0B10"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2920"/>
+      <stop offset="100%" stop-color="#071C16"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <circle cx="210" cy="175" r="260" fill="#2B59FF" opacity="0.12" filter="blur(85px)"/>
+  <circle cx="920" cy="340" r="280" fill="#ef4444" opacity="0.08" filter="blur(90px)"/>
+  <circle cx="880" cy="540" r="220" fill="#10b981" opacity="0.08" filter="blur(75px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 55)">
+    <g transform="translate(0, 0)">
+      <rect width="308" height="32" rx="16" fill="#111827" stroke="#2B59FF" stroke-width="1.3"/>
+      <circle cx="16" cy="16" r="4.5" fill="#2B59FF"/>
+      <text x="28" y="21" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 19</text>
+    </g>
+
+    <text x="0" y="84" font-family="system-ui, sans-serif" font-size="36" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "Login Bar Bar Kyun
+    </text>
+    <text x="0" y="128" font-family="system-ui, sans-serif" font-size="36" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      Ud Raha Hai?"
+    </text>
+
+    <text x="0" y="168" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#CBD5E1">
+      Stateless Apps, Redis Sessions &amp; Cache Invalidation
+    </text>
+
+    <g transform="translate(0, 196)">
+      <rect width="470" height="74" rx="8" fill="#111318" stroke="#f87171" stroke-width="1.4" stroke-dasharray="5,3"/>
+      <text x="18" y="25" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#f87171" letter-spacing="1">PROBLEM #19 SOLVED: TRAPPED IN-MEMORY STATE</text>
+      <text x="18" y="47" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#E6ECFF">
+        2 servers, 1 user — 10 min mein 3 baar login! Server A ki RAM
+      </text>
+      <text x="18" y="64" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8">
+        Server B ko dikhti hi nahi. Sticky sessions crash pe toot jaate hain!
+      </text>
+    </g>
+
+    <g transform="translate(0, 296)">
+      <g transform="translate(0, 0)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Zero Local Diary: <tspan font-weight="500" fill="#94A3B8">App servers hold ZERO user session RAM</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 38)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Common Almari (Redis): <tspan font-weight="500" fill="#94A3B8">Sub-ms shared store for every node</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 76)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Hot Menu Cache + TTL: <tspan font-weight="500" fill="#94A3B8">Cache-aside + delete-on-write</tspan>
+        </text>
+      </g>
+    </g>
+
+    <g transform="translate(0, 424)">
+      <rect width="470" height="44" rx="8" fill="#111B33" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="16" cy="22" r="4" fill="#34d399"/>
+      <text x="28" y="27" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#E6ECFF">
+        METAPHOR: HOSPITAL DOCTORS &amp; COMMON FILE ALMARI
+      </text>
+    </g>
+
+    <g transform="translate(0, 515)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+        @thefutureguyy.ai • Comment "REDIS" • BhukkadBites Series
+      </text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: ARCHITECTURE DIAGRAM -->
+  <g transform="translate(570, 55)">
+    <rect width="565" height="565" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="24" y="30" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1">
+      STATELESS FLEET + CENTRAL REDIS STORE ARCHITECTURE
+    </text>
+
+    <!-- Load Balancer at top -->
+    <g transform="translate(152, 48)">
+      <rect width="260" height="54" rx="8" fill="#111B33" stroke="#2B59FF" stroke-width="1.3"/>
+      <text x="130" y="22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="800" fill="#E6ECFF">Load Balancer (Round Robin)</text>
+      <text x="130" y="40" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" fill="#9DB7FF">Cookie: sid=sess_98a2f → Any Node!</text>
+    </g>
+
+    <!-- Arrows from LB to Server A &amp; B -->
+    <path d="M 225 102 L 145 142" stroke="#2B59FF" stroke-width="2" fill="none"/>
+    <path d="M 339 102 L 420 142" stroke="#2B59FF" stroke-width="2" fill="none"/>
+    <polygon points="145,142 153,136 150,145" fill="#2B59FF"/>
+    <polygon points="420,142 415,145 412,136" fill="#2B59FF"/>
+
+    <!-- Server A &amp; Server B -->
+    <g transform="translate(32, 145)">
+      <rect width="228" height="102" rx="10" fill="url(#serverGrad)" stroke="#34d399" stroke-width="1.3"/>
+      <rect x="14" y="12" width="84" height="20" rx="4" fill="#064e3b"/>
+      <text x="56" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#34d399">STATELESS</text>
+      <text x="110" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">App Server A</text>
+      <text x="14" y="52" font-family="ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">Local Session RAM: 0 KB</text>
+      <text x="14" y="70" font-family="system-ui, monospace" font-size="10.5" fill="#94A3B8">Req #1 (Login) &amp; Req #3</text>
+      <text x="14" y="88" font-family="ui-monospace, monospace" font-size="10" fill="#34d399">✓ Safe to restart anytime</text>
+    </g>
+
+    <g transform="translate(305, 145)">
+      <rect width="228" height="102" rx="10" fill="url(#serverGrad)" stroke="#34d399" stroke-width="1.3"/>
+      <rect x="14" y="12" width="84" height="20" rx="4" fill="#064e3b"/>
+      <text x="56" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#34d399">STATELESS</text>
+      <text x="110" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">App Server B</text>
+      <text x="14" y="52" font-family="ui-monospace, monospace" font-size="10.5" fill="#CBD5E1">Local Session RAM: 0 KB</text>
+      <text x="14" y="70" font-family="system-ui, monospace" font-size="10.5" fill="#94A3B8">Req #2 (Checkout) hits B</text>
+      <text x="14" y="88" font-family="ui-monospace, monospace" font-size="10" fill="#34d399">✓ Reads same session!</text>
+    </g>
+
+    <!-- Arrows to Redis -->
+    <path d="M 146 247 L 230 296" stroke="#f87171" stroke-width="2" fill="none"/>
+    <path d="M 419 247 L 335 296" stroke="#f87171" stroke-width="2" fill="none"/>
+    <text x="115" y="280" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#fca5a5">SET sess (0.4ms)</text>
+    <text x="348" y="280" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#fca5a5">GET sess (0.3ms)</text>
+
+    <!-- Central Redis Almari -->
+    <g transform="translate(52, 298)">
+      <rect width="461" height="126" rx="10" fill="url(#redisGrad)" stroke="#f87171" stroke-width="1.6"/>
+      <rect x="16" y="14" width="110" height="22" rx="4" fill="#450a0a"/>
+      <text x="71" y="29" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#fca5a5">REDIS IN-MEMORY</text>
+      <text x="140" y="30" font-family="system-ui, sans-serif" font-size="14" font-weight="800" fill="#E6ECFF">Common File Almari (Shared State)</text>
+
+      <!-- Two sub-boxes inside Redis -->
+      <rect x="16" y="48" width="208" height="64" rx="6" fill="#14090C" stroke="#7f1d1d" stroke-width="1"/>
+      <text x="28" y="67" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#f87171">1. Session Store</text>
+      <text x="28" y="84" font-family="ui-monospace, monospace" font-size="9.5" fill="#fecaca">sess:98a2f → {user:rohan}</text>
+      <text x="28" y="100" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">TTL: 24h • Zero re-login</text>
+
+      <rect x="237" y="48" width="208" height="64" rx="6" fill="#14090C" stroke="#7f1d1d" stroke-width="1"/>
+      <text x="249" y="67" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#34d399">2. Hot Menu Cache</text>
+      <text x="249" y="84" font-family="ui-monospace, monospace" font-size="9.5" fill="#d1fae5">menu:biryani → JSON (5ms)</text>
+      <text x="249" y="100" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">DEL on price edit (Invalidate)</text>
+    </g>
+
+    <!-- Cache Miss / DB Arrow -->
+    <path d="M 282 424 L 282 464" stroke="#64748b" stroke-width="1.8" stroke-dasharray="4,3" fill="none"/>
+    <text x="294" y="450" font-family="ui-monospace, monospace" font-size="9.5" fill="#94A3B8">Only Cache Misses hit DB (~5% traffic)</text>
+
+    <!-- PostgreSQL at bottom -->
+    <g transform="translate(52, 468)">
+      <rect width="461" height="74" rx="10" fill="url(#greenGrad)" stroke="#34d399" stroke-width="1.3"/>
+      <text x="22" y="28" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">PostgreSQL Store Room (Protected!)</text>
+      <text x="22" y="49" font-family="ui-monospace, monospace" font-size="10.5" fill="#a7f3d0">Before Redis: 1,200 queries/sec (180ms)  →  After Redis: 60 queries/sec (8ms)</text>
+      <rect x="348" y="12" width="96" height="22" rx="4" fill="#064e3b"/>
+      <text x="396" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#34d399">95% OFF-LOAD</text>
+    </g>
+  </g>
+</svg>

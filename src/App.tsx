@@ -5,6 +5,7 @@ import { Header } from '@/components/layout/Header';
 import { Footer } from '@/components/layout/Footer';
 import { PageContainer } from '@/components/layout/PageContainer';
 import { AdSenseProvider } from '@/components/ads/AdSenseProvider';
+import { BackToTopButton } from '@/components/common/BackToTopButton';
 import { ThemeProvider } from '@/lib/theme';
 import { initGA } from '@/lib/analytics';
 
@@ -75,6 +76,7 @@ export const AppContent: React.FC = () => {
         </PageContainer>
       </div>
       <Footer />
+      <BackToTopButton />
     </div>
   );
 };

@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090E"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#13224A"/>
+      <stop offset="100%" stop-color="#0D1426"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2920"/>
+      <stop offset="100%" stop-color="#071C16"/>
+    </linearGradient>
+    <linearGradient id="redGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2D1219"/>
+      <stop offset="100%" stop-color="#1A0B10"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+
+  <circle cx="205" cy="175" r="260" fill="#2B59FF" opacity="0.12" filter="blur(85px)"/>
+  <circle cx="910" cy="300" r="280" fill="#10b981" opacity="0.08" filter="blur(85px)"/>
+  <circle cx="930" cy="540" r="210" fill="#ef4444" opacity="0.08" filter="blur(80px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(65, 55)">
+    <g transform="translate(0, 0)">
+      <rect width="308" height="32" rx="16" fill="#111827" stroke="#2B59FF" stroke-width="1.3"/>
+      <circle cx="16" cy="16" r="4.5" fill="#2B59FF"/>
+      <text x="28" y="21" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 21</text>
+    </g>
+
+    <text x="0" y="84" font-family="system-ui, sans-serif" font-size="36" font-weight="900" fill="#E6ECFF" letter-spacing="-0.6">
+      "Order Ke Baad 5
+    </text>
+    <text x="0" y="128" font-family="system-ui, sans-serif" font-size="36" font-weight="900" fill="#9DB7FF" letter-spacing="-0.6">
+      Second Ka Wait?"
+    </text>
+
+    <text x="0" y="168" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#CBD5E1">
+      Message Queues, Async Workers, Retries &amp; DLQ
+    </text>
+
+    <g transform="translate(0, 196)">
+      <rect width="470" height="74" rx="8" fill="#111318" stroke="#f87171" stroke-width="1.4" stroke-dasharray="5,3"/>
+      <text x="18" y="25" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#f87171" letter-spacing="1">PROBLEM #21 SOLVED: BLOCKING SIDE TASKS</text>
+      <text x="18" y="47" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#E6ECFF">
+        1 HTTP request mein Order + Email + SMS = 5 sec spinner!
+      </text>
+      <text x="18" y="64" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#94A3B8">
+        SMTP/SMS slow hua to customer ka checkout hi hang ho jaata hai!
+      </text>
+    </g>
+
+    <g transform="translate(0, 296)">
+      <g transform="translate(0, 0)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Counter Slip Rail: <tspan font-weight="500" fill="#94A3B8">Producer pushes event &amp; replies 200ms</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 38)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Kitchen Cooks (Workers): <tspan font-weight="500" fill="#94A3B8">Consume &amp; send Email/SMS async</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 76)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="bold" fill="#9DB7FF">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Retries + DLQ Tray: <tspan font-weight="500" fill="#94A3B8">Backoff retries; failed jobs go to DLQ</tspan>
+        </text>
+      </g>
+    </g>
+
+    <g transform="translate(0, 424)">
+      <rect width="470" height="44" rx="8" fill="#111B33" stroke="#2B59FF" stroke-width="1.2"/>
+      <circle cx="16" cy="22" r="4" fill="#34d399"/>
+      <text x="28" y="27" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#E6ECFF">
+        METAPHOR: RESTAURANT COUNTER &amp; KITCHEN SLIP RAIL
+      </text>
+    </g>
+
+    <g transform="translate(0, 515)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+        @thefutureguyy.ai • Comment "QUEUE" • BhukkadBites Series
+      </text>
+    </g>
+  </g>
+
+  <!-- RIGHT COLUMN: KITCHEN SLIP RAIL FLOW -->
+  <g transform="translate(570, 55)">
+    <rect width="565" height="565" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+    <text x="24" y="30" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#9DB7FF" letter-spacing="1">
+      ASYNC ARCHITECTURE: RESTAURANT ORDER SLIP RAIL
+    </text>
+
+    <!-- Before vs After Mini Strip -->
+    <g transform="translate(24, 46)">
+      <rect width="517" height="44" rx="8" fill="url(#redGrad)" stroke="#f87171" stroke-width="1"/>
+      <text x="16" y="18" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#f87171">SYNC TRAP (5,000 ms):</text>
+      <text x="16" y="34" font-family="ui-monospace, monospace" font-size="10.5" fill="#fecaca">POST /orders → Save DB (50ms) + SMTP (2.4s) + SMS (2.5s) → User waits!</text>
+    </g>
+
+    <!-- Producer API -->
+    <g transform="translate(24, 112)">
+      <rect width="230" height="104" rx="10" fill="url(#blueGrad)" stroke="#2B59FF" stroke-width="1.5"/>
+      <rect x="14" y="12" width="84" height="20" rx="4" fill="#1e3a8a"/>
+      <text x="56" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#9DB7FF">PRODUCER</text>
+      <text x="108" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">Counter API</text>
+      <text x="14" y="52" font-family="ui-monospace, monospace" font-size="10" fill="#CBD5E1">1. INSERT order in DB</text>
+      <text x="14" y="70" font-family="ui-monospace, monospace" font-size="10" fill="#CBD5E1">2. Push slip to Queue</text>
+      <text x="14" y="88" font-family="ui-monospace, monospace" font-size="10.5" font-weight="800" fill="#34d399">3. Return 201 OK (180ms!)</text>
+    </g>
+
+    <!-- Arrow Producer -> Queue -->
+    <path d="M 254 164 L 298 164" stroke="#2B59FF" stroke-width="2.2"/>
+    <polygon points="298,164 290,159 290,169" fill="#2B59FF"/>
+
+    <!-- Message Queue Rail -->
+    <g transform="translate(300, 112)">
+      <rect width="241" height="104" rx="10" fill="#161B26" stroke="#9DB7FF" stroke-width="1.5"/>
+      <rect x="14" y="12" width="110" height="20" rx="4" fill="#111B33"/>
+      <text x="69" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#9DB7FF">ORDER SLIP RAIL</text>
+      <text x="132" y="26" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#E6ECFF">SQS / Rabbit</text>
+      <!-- Ticket slots -->
+      <rect x="14" y="44" width="66" height="26" rx="4" fill="#1e293b" stroke="#2B59FF" stroke-width="1"/>
+      <text x="47" y="61" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#E6ECFF">#8041</text>
+      <rect x="88" y="44" width="66" height="26" rx="4" fill="#1e293b" stroke="#2B59FF" stroke-width="1"/>
+      <text x="121" y="61" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#E6ECFF">#8042</text>
+      <rect x="162" y="44" width="65" height="26" rx="4" fill="#1e293b" stroke="#2B59FF" stroke-width="1"/>
+      <text x="194" y="61" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#E6ECFF">#8043</text>
+      <text x="14" y="90" font-family="ui-monospace, monospace" font-size="9.5" fill="#34d399">Durable disk buffer (Zero loss)</text>
+    </g>
+
+    <!-- Arrows from Queue to Consumers -->
+    <path d="M 420 216 L 145 266" stroke="#34d399" stroke-width="2" fill="none"/>
+    <path d="M 420 216 L 420 266" stroke="#34d399" stroke-width="2" fill="none"/>
+    <text x="200" y="248" font-family="ui-monospace, monospace" font-size="9.5" font-weight="700" fill="#6ee7b7">Async Consumers Pull Jobs</text>
+
+    <!-- Worker Pool -->
+    <g transform="translate(24, 268)">
+      <rect width="246" height="118" rx="10" fill="url(#greenGrad)" stroke="#34d399" stroke-width="1.4"/>
+      <rect x="14" y="12" width="90" height="20" rx="4" fill="#064e3b"/>
+      <text x="59" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#34d399">WORKER 1</text>
+      <text x="114" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">Email Cook</text>
+      <text x="14" y="54" font-family="ui-monospace, monospace" font-size="10" fill="#d1fae5">• Generates PDF invoice</text>
+      <text x="14" y="72" font-family="ui-monospace, monospace" font-size="10" fill="#d1fae5">• Sends SMTP receipt</text>
+      <text x="14" y="96" font-family="ui-monospace, monospace" font-size="10" fill="#6ee7b7">ACK deletes slip on success</text>
+    </g>
+
+    <g transform="translate(295, 268)">
+      <rect width="246" height="118" rx="10" fill="url(#greenGrad)" stroke="#34d399" stroke-width="1.4"/>
+      <rect x="14" y="12" width="90" height="20" rx="4" fill="#064e3b"/>
+      <text x="59" y="26" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800" fill="#34d399">WORKER 2</text>
+      <text x="114" y="26" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">SMS &amp; Push</text>
+      <text x="14" y="54" font-family="ui-monospace, monospace" font-size="10" fill="#d1fae5">• Calls Twilio / MSG91</text>
+      <text x="14" y="72" font-family="ui-monospace, monospace" font-size="10" fill="#d1fae5">• Alerts delivery rider</text>
+      <text x="14" y="96" font-family="ui-monospace, monospace" font-size="10" fill="#6ee7b7">Crash? Queue keeps slip safe!</text>
+    </g>
+
+    <!-- Retry + DLQ Flow -->
+    <path d="M 147 386 L 147 432" stroke="#f87171" stroke-width="1.8" stroke-dasharray="4,3"/>
+    <path d="M 418 386 L 418 432" stroke="#f87171" stroke-width="1.8" stroke-dasharray="4,3"/>
+
+    <g transform="translate(24, 434)">
+      <rect width="517" height="108" rx="10" fill="url(#redGrad)" stroke="#f87171" stroke-width="1.3"/>
+      <text x="18" y="26" font-family="system-ui, sans-serif" font-size="12.5" font-weight="800" fill="#E6ECFF">Resilience Layer: Exponential Backoff + Dead Letter Queue (DLQ)</text>
+      <text x="18" y="50" font-family="ui-monospace, monospace" font-size="10.5" fill="#fecaca">Retry 1 (2s) → Retry 2 (8s) → Retry 3 (30s) → Still failing? Move to DLQ Tray!</text>
+      <text x="18" y="72" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">• Prevents poison-pill messages from blocking healthy orders in the main queue</text>
+      <text x="18" y="90" font-family="ui-monospace, monospace" font-size="10" fill="#34d399">• Idempotency key ensures customer never receives duplicate SMS/emails</text>
+    </g>
+  </g>
+</svg>

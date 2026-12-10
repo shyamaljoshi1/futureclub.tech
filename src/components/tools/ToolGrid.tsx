@@ -1,10 +1,10 @@
 import React from 'react';
-import type { Tool } from '@/types/content';
+import type { ToolAdapter } from '@/lib/data';
 import { ToolCard } from './ToolCard';
 import { AdSlot } from '@/components/ads/AdSlot';
 
 interface ToolGridProps {
-  tools: Tool[];
+  tools: ToolAdapter[];
   showAdAfterIndex?: number;
   adSlotId?: string;
 }
@@ -20,9 +20,9 @@ export const ToolGrid: React.FC<ToolGridProps> = ({
   const remainingBatch = tools.slice(showAdAfterIndex);
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       {/* First Batch */}
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
         {firstBatch.map((tool) => (
           <ToolCard key={tool.id} tool={tool} />
         ))}
@@ -35,7 +35,7 @@ export const ToolGrid: React.FC<ToolGridProps> = ({
 
       {/* Remaining Batch */}
       {remainingBatch.length > 0 && (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3">
           {remainingBatch.map((tool) => (
             <ToolCard key={tool.id} tool={tool} />
           ))}

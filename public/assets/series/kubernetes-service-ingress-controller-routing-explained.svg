@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad26" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D12"/>
+      <stop offset="55%" stop-color="#111318"/>
+      <stop offset="100%" stop-color="#07090D"/>
+    </linearGradient>
+    <linearGradient id="signalBlue26" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2B59FF"/>
+      <stop offset="100%" stop-color="#1D4ED8"/>
+    </linearGradient>
+    <pattern id="grid26" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E6ECFF" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad26)"/>
+  <rect width="1200" height="675" fill="url(#grid26)"/>
+
+  <circle cx="200" cy="180" r="270" fill="#2B59FF" opacity="0.14" filter="blur(85px)"/>
+  <circle cx="920" cy="330" r="300" fill="#2B59FF" opacity="0.12" filter="blur(90px)"/>
+  <circle cx="950" cy="540" r="190" fill="#10B981" opacity="0.09" filter="blur(70px)"/>
+
+  <!-- LEFT COLUMN -->
+  <g transform="translate(60, 48)">
+    <rect width="312" height="32" rx="16" fill="#131B2E" stroke="#2B59FF" stroke-width="1.2"/>
+    <circle cx="16" cy="16" r="4.5" fill="#10B981"/>
+    <text x="28" y="21" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">LOCALHOST TO PRODUCTION • EP 26</text>
+
+    <text x="0" y="74" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#E6ECFF" letter-spacing="-0.5">
+      "Service Aur Ingress:
+    </text>
+    <text x="0" y="114" font-family="system-ui, sans-serif" font-size="34" font-weight="900" fill="#E6ECFF" letter-spacing="-0.5">
+      Traffic Ko Raasta!"
+    </text>
+    <text x="0" y="150" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#9DB7FF" letter-spacing="-0.2">
+      ClusterIP DNS, Ingress &amp; cert-manager TLS
+    </text>
+
+    <text x="0" y="180" font-family="system-ui, sans-serif" font-size="14" font-weight="600" fill="#94A3B8">
+      Stable extension numbers for ephemeral Pod IPs
+    </text>
+
+    <!-- Problem Box -->
+    <g transform="translate(0, 202)">
+      <rect width="475" height="76" rx="8" fill="#1A1219" stroke="#F43F5E" stroke-width="1.4" stroke-dasharray="4,3"/>
+      <text x="16" y="24" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#FDA4AF" letter-spacing="1">PROBLEM #26 SOLVED: EPHEMERAL POD IPS</text>
+      <text x="16" y="45" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#E6ECFF">
+        Backend Pod 3 baar restart hua, IP 3 baar badla—
+      </text>
+      <text x="16" y="63" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700" fill="#A7F3D0">
+        phir bhi frontend ko backend mil gaya! (Service DNS)
+      </text>
+    </g>
+
+    <!-- 3 Rules -->
+    <g transform="translate(0, 306)">
+      <text x="0" y="0" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1">EXTENSION NUMBER &amp; RECEPTION — 3 RULES</text>
+
+      <g transform="translate(0, 16)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">1</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Service (ClusterIP): <tspan font-weight="500" fill="#94A3B8">Fixed DNS http://backend-svc:5000</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 52)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">2</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Label Selectors: <tspan font-weight="500" fill="#94A3B8">Routes only to Ready Pods dynamically</tspan>
+        </text>
+      </g>
+
+      <g transform="translate(0, 88)">
+        <rect width="24" height="24" rx="12" fill="#13224A" stroke="#2B59FF" stroke-width="1.2"/>
+        <text x="12" y="16" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF">3</text>
+        <text x="34" y="16" font-family="system-ui, sans-serif" font-size="13" font-weight="700" fill="#E6ECFF">
+          Ingress + TLS: <tspan font-weight="500" fill="#94A3B8">Ep 9 Nginx Receptionist + cert-manager</tspan>
+        </text>
+      </g>
+    </g>
+
+    <!-- Terminal Pill -->
+    <g transform="translate(0, 444)">
+      <rect width="475" height="42" rx="8" fill="#111318" stroke="#2B59FF" stroke-opacity="0.5" stroke-width="1.2"/>
+      <circle cx="16" cy="21" r="4" fill="#EF4444"/>
+      <circle cx="28" cy="21" r="4" fill="#F59E0B"/>
+      <circle cx="40" cy="21" r="4" fill="#10B981"/>
+      <text x="56" y="25" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" fill="#9DB7FF">
+        https://bhukkadbites.in -&gt; Ingress -&gt; ClusterIP -&gt; Pods
+      </text>
+    </g>
+
+    <text x="0" y="534" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#64748B">
+      @thefutureguyy.ai • Comment "INGRESS" • BhukkadBites Series
+    </text>
+  </g>
+
+  <!-- RIGHT COLUMN: Ep 9 Nginx Receptionist Evolved into K8s Ingress + Services -->
+  <g transform="translate(570, 42)">
+    <rect width="570" height="590" rx="14" fill="#111318" stroke="#1E293B" stroke-width="1.5"/>
+
+    <text x="22" y="30" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#9DB7FF" letter-spacing="1.2">
+      KUBERNETES INGRESS &amp; SERVICE ROUTING ARCHITECTURE
+    </text>
+
+    <!-- Step 1: External HTTPS + cert-manager -->
+    <g transform="translate(22, 46)">
+      <rect width="318" height="58" rx="8" fill="#0B0D12" stroke="#334155" stroke-width="1.2"/>
+      <text x="14" y="22" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800" fill="#E6ECFF">EXTERNAL USERS (HTTPS :443)</text>
+      <text x="14" y="42" font-family="ui-monospace, monospace" font-size="10.5" fill="#34D399">https://bhukkadbites.in/  |  /api/orders</text>
+
+      <rect x="332" y="0" width="194" height="58" rx="8" fill="#062B23" stroke="#10B981" stroke-width="1.2"/>
+      <text x="344" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#34D399">cert-manager TLS</text>
+      <text x="344" y="42" font-family="ui-monospace, monospace" font-size="10" fill="#A7F3D0">Auto Let's Encrypt Renew</text>
+    </g>
+
+    <line x1="285" y1="104" x2="285" y2="128" stroke="#2B59FF" stroke-width="2"/>
+    <polygon points="280,126 285,136 290,126" fill="#2B59FF"/>
+
+    <!-- Step 2: Nginx Ingress Controller (Ep 9 Receptionist) -->
+    <g transform="translate(22, 138)">
+      <rect width="526" height="96" rx="10" fill="#13224A" stroke="#2B59FF" stroke-width="1.6"/>
+      <rect x="14" y="12" width="166" height="22" rx="4" fill="url(#signalBlue26)"/>
+      <text x="97" y="27" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10" font-weight="800" fill="#E6ECFF">INGRESS CONTROLLER</text>
+      <text x="192" y="28" font-family="system-ui, sans-serif" font-size="13" font-weight="800" fill="#E6ECFF">
+        MAIN RECEPTION (NGINX FROM EP 9!)
+      </text>
+      <text x="14" y="54" font-family="ui-monospace, monospace" font-size="11" fill="#CBD5E1">
+        path: /     -&gt; frontend-svc:3000   (Web UI)
+      </text>
+      <text x="14" y="74" font-family="ui-monospace, monospace" font-size="11" fill="#34D399">
+        path: /api  -&gt; backend-svc:5000    (REST API + TLS Termination)
+      </text>
+    </g>
+
+    <!-- Arrows to 2 ClusterIP Services -->
+    <line x1="150" y1="234" x2="150" y2="266" stroke="#38BDF8" stroke-width="2"/>
+    <polygon points="145,264 150,274 155,264" fill="#38BDF8"/>
+
+    <line x1="420" y1="234" x2="420" y2="266" stroke="#10B981" stroke-width="2"/>
+    <polygon points="415,264 420,274 425,264" fill="#10B981"/>
+
+    <!-- Step 3: Services (Fixed Extension Numbers) -->
+    <g transform="translate(22, 276)">
+      <!-- Frontend Service -->
+      <rect width="252" height="84" rx="8" fill="#0F1F38" stroke="#38BDF8" stroke-width="1.3"/>
+      <text x="14" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#38BDF8">SERVICE (ClusterIP Extension)</text>
+      <text x="14" y="42" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#E6ECFF">frontend-svc:3000</text>
+      <text x="14" y="60" font-family="ui-monospace, monospace" font-size="10" fill="#94A3B8">VIP: 10.96.40.10 (Never changes)</text>
+      <text x="14" y="74" font-family="ui-monospace, monospace" font-size="9.5" fill="#9DB7FF">selector: app=frontend</text>
+
+      <!-- Backend Service -->
+      <rect x="274" y="0" width="252" height="84" rx="8" fill="#062B23" stroke="#10B981" stroke-width="1.3"/>
+      <text x="288" y="22" font-family="system-ui, sans-serif" font-size="11" font-weight="800" fill="#34D399">SERVICE (ClusterIP Extension)</text>
+      <text x="288" y="42" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800" fill="#E6ECFF">backend-svc:5000</text>
+      <text x="288" y="60" font-family="ui-monospace, monospace" font-size="10" fill="#A7F3D0">VIP: 10.96.88.24 (CoreDNS fixed)</text>
+      <text x="288" y="74" font-family="ui-monospace, monospace" font-size="9.5" fill="#34D399">selector: app=backend</text>
+    </g>
+
+    <!-- Internal frontend -> backend-svc call arrow -->
+    <line x1="274" y1="318" x2="292" y2="318" stroke="#FBBF24" stroke-width="2"/>
+    <polygon points="290,313 298,318 290,323" fill="#FBBF24"/>
+
+    <!-- Arrows from Services down to Pods -->
+    <line x1="150" y1="360" x2="150" y2="392" stroke="#38BDF8" stroke-width="1.8"/>
+    <polygon points="145,390 150,400 155,390" fill="#38BDF8"/>
+
+    <line x1="420" y1="360" x2="420" y2="392" stroke="#10B981" stroke-width="1.8"/>
+    <polygon points="415,390 420,400 425,390" fill="#10B981"/>
+
+    <!-- Step 4: Rotating Ephemeral Pods -->
+    <g transform="translate(22, 402)">
+      <!-- Frontend Pods -->
+      <rect width="252" height="114" rx="8" fill="#0B0D12" stroke="#334155" stroke-width="1.2"/>
+      <text x="14" y="20" font-family="system-ui, sans-serif" font-size="10.5" font-weight="800" fill="#9DB7FF">FRONTEND PODS (app=frontend)</text>
+      <rect x="14" y="30" width="224" height="32" rx="5" fill="#0F1F38" stroke="#38BDF8" stroke-width="1"/>
+      <text x="24" y="50" font-family="ui-monospace, monospace" font-size="10" fill="#E6ECFF">web-a1  IP: 10.244.1.8  (Ready)</text>
+      <rect x="14" y="70" width="224" height="32" rx="5" fill="#0F1F38" stroke="#38BDF8" stroke-width="1"/>
+      <text x="24" y="90" font-family="ui-monospace, monospace" font-size="10" fill="#E6ECFF">web-b2  IP: 10.244.2.5  (Ready)</text>
+
+      <!-- Backend Pods with IP Rotation -->
+      <rect x="274" y="0" width="252" height="114" rx="8" fill="#0B0D12" stroke="#10B981" stroke-width="1.2"/>
+      <text x="288" y="20" font-family="system-ui, sans-serif" font-size="10.5" font-weight="800" fill="#34D399">BACKEND PODS (Rotating IPs!)</text>
+      <rect x="288" y="30" width="224" height="32" rx="5" fill="#1A1219" stroke="#F43F5E" stroke-width="1" stroke-dasharray="3,2"/>
+      <text x="298" y="50" font-family="ui-monospace, monospace" font-size="10" fill="#FB7185">Old IPs: .14 -&gt; .29 -&gt; .41 (Died)</text>
+      <rect x="288" y="70" width="224" height="32" rx="5" fill="#062B23" stroke="#34D399" stroke-width="1.2"/>
+      <text x="298" y="90" font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#34D399">api-x9  IP: 10.244.3.77 (Auto-synced)</text>
+    </g>
+
+    <!-- Bottom Endpoints Strip -->
+    <g transform="translate(22, 532)">
+      <rect width="526" height="40" rx="6" fill="#0B0D12" stroke="#2B59FF" stroke-opacity="0.5" stroke-width="1"/>
+      <text x="263" y="25" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="700" fill="#9DB7FF">
+        EndpointSlice auto-updates kube-proxy on every Pod restart!
+      </text>
+    </g>
+  </g>
+</svg>
